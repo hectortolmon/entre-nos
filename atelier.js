@@ -54,7 +54,7 @@ $('ambient').onclick=async()=>{if(ambientTimer!==null||ctx){silence();return}try
 document.addEventListener('visibilitychange',()=>{if(document.hidden)silence()});window.addEventListener('pagehide',()=>{silence();stopSolo();stopCustom();stopMini();$('printGrid').replaceChildren()});
 $('language').onclick=()=>{lang=1-lang;paintLang()};
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>show(b.dataset.tab));
-window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+window.addEventListener('hashchange',()=>{const name=location.hash.slice(1);if(['solo','studio','mini','guide'].includes(name))show(name)});
 $('ritual').onchange=()=>{stopSolo();clearMessage('soloMessage')};
 $('soloStart').onclick=()=>{solo=shuffle(prompts[$('ritual').value]||prompts.present).slice(0,5);sp=0;clearMessage('soloMessage');paintSolo()};
 $('soloNext').onclick=$('soloSkip').onclick=advanceSolo;$('soloEnd').onclick=stopSolo;
