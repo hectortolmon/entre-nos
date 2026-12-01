@@ -27,3 +27,7 @@ Consulta [el informe RC1](investigacion/SIGNATURE-V40-RC1.md) y [el protocolo de
 ## First Moment — tutorial de portada
 
 Guía inicial opcional de cinco pasos con carta de demostración, botón para omitir, acceso repetible y persistencia local de una sola marca. No cambia la selección de edad, consentimiento ni partidas guardadas. Se sincronizan los recursos offline con el asistente de configuración y la expansión ya existentes. RC5 se mantiene como integración separada.
+
+## Identidad y arranque · revisión 408
+
+Nombre explícito de aplicación y Apple Web App, metadatos de SinGuion, manifiesto e iconos versionados, caché sincronizada con todos los recursos actualmente referenciados y actualizador que verifica la revisión. La URL histórica y claves locales se conservan para no romper enlaces ni partidas. La interfaz instalada puede necesitar renovación del acceso directo por parte del sistema operativo. No se ha cambiado el repositorio ni el dominio.
