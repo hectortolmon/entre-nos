@@ -1,8 +1,11 @@
 /* SinGuion: shared server-only commercial helpers. No secrets in client JavaScript. */
 export const PRODUCTS=Object.freeze({
-  core:{sku:'core',name:'SinGuion Completo · edición de lanzamiento',price:99,grants:['core']},
-  expansion_01:{sku:'expansion_01',name:'SinGuion · expansión 01',price:39,grants:['expansion_01']},
-  launch_pass:{sku:'launch_pass',name:'SinGuion · Pase Total de lanzamiento',price:149,grants:['core','expansion_01','launch_pass']}
+  core:{sku:'core',name:'SinGuion Completo · 11 mazos generales',price:99,grants:['core']},
+  raices:{sku:'raices',name:'SinGuion · RAÍCES',price:39,grants:['raices']},
+  after_dark:{sku:'after_dark',name:'SinGuion · After Dark 18+',price:39,grants:['after_dark']},
+  media_noche:{sku:'media_noche',name:'SinGuion · Media Noche 18+',price:49,grants:['media_noche']},
+  zona_prohibida:{sku:'zona_prohibida',name:'SinGuion · Zona Prohibida · parejas 18+',price:39,grants:['zona_prohibida']},
+  launch_pass:{sku:'launch_pass',name:'SinGuion · Pase Total de lanzamiento',price:149,grants:['core','raices','after_dark','media_noche','zona_prohibida','launch_pass']}
 });
 export const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 export const allowedSkus=env=>new Set(String(env.COMMERCE_ALLOWED_SKUS||'').split(',').map(x=>x.trim()).filter(x=>Object.hasOwn(PRODUCTS,x)));
