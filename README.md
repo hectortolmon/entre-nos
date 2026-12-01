@@ -23,3 +23,7 @@ Consulta [el informe RC1](investigacion/SIGNATURE-V40-RC1.md) y [el protocolo de
 ## V4.0 RC4 — Content & Intelligence
 
 [Auditoría de similitud](investigacion/SIMILITUD-V40-RC4.csv). El motor evita, cuando hay alternativas, pares léxicamente similares durante las cinco cartas anteriores; conserva los filtros de contexto y la intensidad máxima. Se refuerza la validación de partidas guardadas. No se eliminaron cartas ni se afirma validación semántica humana.
+
+## First Moment — tutorial de portada
+
+Guía inicial opcional de cinco pasos con carta de demostración, botón para omitir, acceso repetible y persistencia local de una sola marca. No cambia la selección de edad, consentimiento ni partidas guardadas. Se sincronizan los recursos offline con el asistente de configuración y la expansión ya existentes. RC5 se mantiene como integración separada.
