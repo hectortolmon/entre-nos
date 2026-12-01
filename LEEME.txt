@@ -1,0 +1,11 @@
+ENTRE NOS V1.0 — Vallarta / Navidad / Año Nuevo
+
+PUBLICACIÓN:
+1. Extrae el ZIP. Sube los archivos contenidos directamente a la raíz del repositorio, no el ZIP ni una carpeta que los contenga. Conserva los nombres.
+2. Confirma los cambios en main. En Settings > Pages, Source = Deploy from a branch; Branch = main, /(root), Save.
+3. Abre https://hectortolmon.github.io/entre-nos/ cuando GitHub indique que está publicado.
+4. Para usar sin Internet, visita el enlace conectado, espera el indicador “Sin conexión disponible” y prueba en modo avión. En Safari puedes añadirlo a la pantalla de inicio; es opcional. La caché puede borrarse por el navegador; no se garantiza almacenamiento permanente.
+
+CARTAS: 420 originales, 14 barajas de 30. 90 de ellas en tres barajas 18+; 30 de ocasiones especiales. Las barajas para adultos requieren consentimiento. No se guardan respuestas; nombres opcionales y progreso se almacenan solo en el navegador.
+
+ARCHIVOS: index.html, style.css, app.js, cards.js, manifest.webmanifest, sw.js, cuatro iconos. No hay dependencias externas ni conexión a IA. Para editar la biblioteca, modificar cards.js o generar una nueva versión a partir del código fuente. Cuando se actualice el juego, cambiar CACHE en sw.js.
