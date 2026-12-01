@@ -1,0 +1,79 @@
+name: SinGuion - Preparar D1 y R2 privados (manual)
+run-name: "SinGuion datos seguros · ${{ github.actor }}"
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: singuion-cloudflare-provision
+  cancel-in-progress: false
+
+jobs:
+  provision-stage:
+    name: Crear datos y enlazar Pages (sin pagos)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_SETUP_TOKEN: ${{ secrets.CLOUDFLARE_SETUP_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      PAYMENTS_ENABLED: "false"
+
+    steps:
+      - name: Comprobar acceso de preparación
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "${CLOUDFLARE_SETUP_TOKEN:-}" ]]; then
+            echo "::error::Falta CLOUDFLARE_SETUP_TOKEN. Usa un token restringido a tu cuenta, con Pages Edit, D1 Write y Workers R2 Storage Write. Nunca lo compartas en el chat."
+            exit 1
+          fi
+          if [[ -z "${CLOUDFLARE_API_TOKEN:-}" || -z "${CLOUDFLARE_ACCOUNT_ID:-}" ]]; then
+            echo "::error::Faltan los secretos existentes CLOUDFLARE_API_TOKEN o CLOUDFLARE_ACCOUNT_ID."
+            exit 1
+          fi
+
+      - name: Leer candidato comercial de SinGuion
+        uses: actions/checkout@v4
+        with:
+          ref: comercial-mercadopago-rc6-20261201
+          persist-credentials: false
+
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Comprobar sintaxis del instalador
+        run: node --check scripts/provision-cloudflare.mjs
+
+      - name: Crear y validar D1 / R2 / bindings de Pages
+        run: node scripts/provision-cloudflare.mjs
+
+      - name: Preparar el sitio (sin secretos ni bases de datos en archivos públicos)
+        run: node scripts/build-pages.mjs
+
+      - name: Redesplegar Pages para aplicar los nuevos bindings
+        env:
+          CLOUDFLARE_SETUP_TOKEN: ""
+        shell: bash
+        run: |
+          set -euo pipefail
+          npx --yes wrangler@4 pages deploy dist \
+            --project-name singuion-atelier-stage \
+            --branch comercial-mercadopago-rc6-20261201 \
+            --commit-hash "$(git rev-parse HEAD)"
+
+      - name: Confirmación de alcance
+        if: success()
+        shell: bash
+        run: |
+          {
+            echo ""
+            echo "✅ D1 y R2 preparados y vinculados al proyecto de pruebas."
+            echo "La página actual en GitHub Pages no se modificó."
+            echo "⛔ No se activaron ventas, ni se subieron los paquetes premium."
+            echo "⚠️ El contenido premium del juego histórico continúa público; falta migración segura antes de vender."
+          } >> "$GITHUB_STEP_SUMMARY"
