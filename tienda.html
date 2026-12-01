@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="tienda.css?v=1">
 <script defer src="commerce-config.js?v=1"></script>
 <script defer src="tienda.js?v=1"></script>
+<script defer src="tienda-preview.js?v=1"></script>
 </head>
 <body>
 <main class="shell shop-shell">
@@ -25,30 +26,82 @@
 </section>
 <section class="shop-grid" aria-label="Ediciones disponibles y previstas">
 <article class="shop-card">
-<div class="eyebrow">EMPIEZA AQUÍ</div><h2>Primera conexión</h2>
+<div class="eyebrow">PRIMERA CONEXIÓN · SIN COSTO</div><h2>SinGuion Gratis</h2>
 <div class="shop-price">Gratis</div>
-<p>Descubre las reglas y prueba el juego con una primera selección de cartas.</p>
+<p>30 cartas de introducción entre hielo, amistad, conexión y humor; tutorial y partidas de prueba. <strong>El acceso reducido aún está en preparación:</strong> el juego público actual sigue abierto.</p>
 <a class="shop-action" href="./">Jugar ahora ↗</a>
 </article>
 <article class="shop-card highlighted">
-<div class="eyebrow">COMPRA ÚNICA · PROPUESTA</div><h2>SinGuion Completo</h2>
+<div class="eyebrow">JUEGO PRINCIPAL · COMPRA ÚNICA</div><h2>SinGuion Completo</h2>
 <div class="shop-price">$99 <small>MXN</small></div>
-<p>Acceso al contenido principal de la edición de lanzamiento. La selección definitiva de mazos se publicará antes de venderlo.</p>
+<p><strong>770 cartas en 11 mazos generales + 47 dinámicas especiales.</strong> Hielo, amistad, conexión, emociones, recuerdos, amor, futuro, dilemas, humor, retos y momentos.</p>
 <button type="button" class="shop-action" data-sku="core" disabled>Disponible próximamente</button>
 </article>
-<article class="shop-card">
-<div class="eyebrow">EDICIONES ADICIONALES · PROPUESTA</div><h2>Expansiones</h2>
-<div class="shop-price">$39 <small>MXN · desde</small></div>
-<p>Paquetes independientes. Su catálogo y disponibilidad dependerán de la revisión de contenido y del procesador de pago.</p>
-<button type="button" class="shop-action" data-sku="expansion_01" disabled>Por definir</button>
+</section>
+<section class="shop-expansion-head" aria-label="Presentación de expansiones">
+<p class="eyebrow">EXPANSIONES · SE VENDEN POR SEPARADO</p>
+<h2>Elige tu propia historia.</h2>
+<p>Cada expansión tiene <strong>tres cartas de prueba gratuitas</strong>. Pruébalas antes de decidir: no hace falta registrarse para la vista previa.</p>
+</section>
+<section class="shop-grid" aria-label="Expansiones y pruebas gratuitas">
+<article class="shop-card shop-expansion">
+<div class="eyebrow">EXPANSIÓN INDIVIDUAL · COMPRA ÚNICA</div><h2>RAÍCES</h2>
+<div class="shop-price">$39 <small>MXN</small></div>
+<p class="shop-stat">300 cartas y 32 especiales · Todas las generaciones</p><p>Historias familiares, recuerdos, tradiciones, emociones y conversaciones que unen.</p>
+<button type="button" class="shop-preview-button" data-preview="raices">✧ Probar 3 cartas</button>
+<button type="button" class="shop-action" data-sku="raices" disabled>Disponible próximamente</button>
 </article>
-<article class="shop-card">
-<div class="eyebrow">PAQUETE · PROPUESTA</div><h2>Pase Total</h2>
-<div class="shop-price">$149 <small>MXN</small></div>
-<p>Paquete de lanzamiento con contenido especificado antes de habilitar la venta. No incluye automáticamente futuras expansiones.</p>
-<button type="button" class="shop-action" data-sku="launch_pass" disabled>Disponible próximamente</button>
+<article class="shop-card shop-expansion">
+<div class="eyebrow">EXPANSIÓN INDIVIDUAL · COMPRA ÚNICA</div><h2>After Dark · 18+</h2>
+<div class="shop-price">$39 <small>MXN</small></div>
+<p class="shop-stat">210 cartas · Coqueteo para adultos</p><p>Coqueteo, humor con doble sentido y verdad o atrevimiento. Para parejas o grupos adultos.</p>
+<button type="button" class="shop-preview-button" data-preview="after_dark">✧ Probar 3 cartas</button>
+<button type="button" class="shop-action" data-sku="after_dark" disabled>Disponible próximamente</button>
+</article>
+<article class="shop-card shop-expansion">
+<div class="eyebrow">EXPANSIÓN INDIVIDUAL · COMPRA ÚNICA</div><h2>Media Noche · 18+</h2>
+<div class="shop-price">$49 <small>MXN</small></div>
+<p class="shop-stat">306 cartas y 32 especiales · Intimidad y complicidad</p><p>Atracción, miradas, cercanía, deseos, confesiones, límites y retos de complicidad.</p>
+<button type="button" class="shop-preview-button" data-preview="media_noche">✧ Probar 3 cartas</button>
+<button type="button" class="shop-action" data-sku="media_noche" disabled>Disponible próximamente</button>
+</article>
+<article class="shop-card shop-expansion">
+<div class="eyebrow">EXPANSIÓN INDIVIDUAL · COMPRA ÚNICA</div><h2>Zona Prohibida · Parejas 18+</h2>
+<div class="shop-price">$39 <small>MXN</small></div>
+<p class="shop-stat">76 cartas · Exclusiva para parejas adultas</p><p>Deseos y fantasías compartidas, límites, confianza y conversaciones íntimas a puerta cerrada.</p>
+<button type="button" class="shop-preview-button" data-preview="zona_prohibida">✧ Probar 3 cartas</button>
+<button type="button" class="shop-action" data-sku="zona_prohibida" disabled>Disponible próximamente</button>
 </article>
 </section>
+<section class="shop-pass" aria-labelledby="passTitle">
+<div>
+<p class="eyebrow">ELIGE TODO · PASE TOTAL DE LANZAMIENTO</p>
+<h2 id="passTitle">Cada historia, una sola compra.</h2>
+<p>Incluye <strong>SinGuion Completo, RAÍCES, After Dark, Media Noche y Zona Prohibida</strong>: 1,773 cartas y dinámicas disponibles en el catálogo actual. No incluye futuras expansiones ni es una suscripción.</p>
+</div>
+<div class="shop-pass-buy">
+<p class="shop-compare"><s>$265 MXN por separado</s> · Ahorra $116</p>
+<div class="shop-price">$149 <small>MXN</small></div>
+<button type="button" class="shop-action" data-sku="launch_pass" disabled>Disponible próximamente</button>
+</div>
+</section>
+<dialog id="shopPreview" class="shop-preview-dialog" aria-labelledby="previewTitle">
+<div class="shop-dialog-header">
+<div><p class="eyebrow">PRUEBA SIN COSTO · 3 CARTAS</p><h2 id="previewTitle"></h2></div>
+<button type="button" id="previewClose" class="shop-dialog-close" aria-label="Cerrar vista previa">✕</button>
+</div>
+<div id="previewAge" class="shop-age" hidden>
+<p>Esta expansión tiene contenido exclusivamente para adultos. Las cartas de muestra no autorizan ninguna interacción física y siempre puedes pasar.</p>
+<button type="button" id="previewConfirmAge" class="shop-preview-button">Soy mayor de 18 años y quiero ver la muestra</button>
+<button type="button" id="previewDecline" class="shop-link">Volver a la tienda</button>
+</div>
+<div id="previewContent">
+<p class="shop-preview-count" id="previewCount" aria-live="polite"></p>
+<article class="shop-preview-card"><p class="eyebrow" id="previewDeck"></p><p class="shop-preview-text" id="previewText"></p><p class="shop-preview-note">Muestra original de la expansión · Siempre puedes pasar</p></article>
+<div class="shop-preview-nav"><button type="button" id="previewPrev" class="shop-preview-button">← Anterior</button><button type="button" id="previewNext" class="shop-preview-button">Siguiente →</button></div>
+<p id="previewEnd" class="shop-preview-end" hidden>Ya conociste tres cartas. Cuando habilitemos las compras podrás adquirir el mazo completo.</p>
+</div>
+</dialog>
 <section class="shop-account" aria-labelledby="accountTitle">
 <div>
 <p class="eyebrow">MIS COMPRAS</p>
