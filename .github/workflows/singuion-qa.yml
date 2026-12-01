@@ -1,0 +1,34 @@
+name: SinGuion QA
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Static and simulated tests
+        run: node tests/atelier-rc3.cjs
+      - name: Install browser tools
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium webkit
+      - name: Run real headless browser tests
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/singuion-server.log 2>&1 &
+          for i in {1..15}; do
+            if curl --fail --silent http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node tests/browser-rc5.cjs http://127.0.0.1:8765/

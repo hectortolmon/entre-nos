@@ -23,3 +23,7 @@ Consulta [el informe RC1](investigacion/SIGNATURE-V40-RC1.md) y [el protocolo de
 ## V4.0 RC4 — Content & Intelligence
 
 [Auditoría de similitud](investigacion/SIMILITUD-V40-RC4.csv). El motor evita, cuando hay alternativas, pares léxicamente similares durante las cinco cartas anteriores; conserva los filtros de contexto y la intensidad máxima. Se refuerza la validación de partidas guardadas. No se eliminaron cartas ni se afirma validación semántica humana.
+
+## V4.0 RC5 — Quality Assurance candidate
+
+Teclado, accesibilidad defensiva, fallback offline en errores temporales, y prueba de navegador preparada para Chromium/WebKit. La publicación final exige resultados reales, verificación de licencias, revisión marcaria y piloto. No se afirma que RC5 esté certificada.
