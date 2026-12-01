@@ -1,0 +1,14 @@
+{
+  "total": 1310,
+  "original": 1000,
+  "family": 310,
+  "adult": 210,
+  "priority": {
+    "prioritaria": 76,
+    "especializada": 605,
+    "ordinaria": 629
+  },
+  "specific": 576,
+  "general": 734,
+  "sources": 30
+}
