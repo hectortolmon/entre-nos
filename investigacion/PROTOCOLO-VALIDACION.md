@@ -18,3 +18,6 @@ Si el piloto justifica continuar: preregistrar hipótesis, elegir medidas valida
 
 ## 5. Registro
 Campos en la matriz: experto y puntuaciones pendientes; no confundir clasificación automatizada con evaluación experta. El registro de participantes nunca se guarda en GitHub público. 
+
+## Ampliación Midnight V2.9
+Añadir revisión por especialista en sexualidad y diversidad LGBTQ+; evaluar sesgo heteronormativo, lenguaje, presión grupal y privacidad. Propuesta de entrevistas cognitivas y piloto adulto independiente, con grupos de 2, 3–6 y 7–16; incluir diversidad de orientaciones y tipos de vínculo sin obligar a revelar identidad. No reclutar menores, no registrar confesiones, no pedir acciones físicas ni sexuales. Obtener consentimiento individual y posibilidad de detenerse. No se ha iniciado reclutamiento.
