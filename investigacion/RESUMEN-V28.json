@@ -1,0 +1,188 @@
+{
+  "total": 1350,
+  "original": 1040,
+  "family": 310,
+  "adult": 250,
+  "priority": {
+    "prioritaria": 137,
+    "especializada": 592,
+    "ordinaria": 621
+  },
+  "specific": 619,
+  "general": 731,
+  "sources": 38,
+  "adultReview": {
+    "consent": 41,
+    "intimate": 36,
+    "gratitude": 7,
+    "play": 81,
+    "flirt": 45
+  },
+  "revisedAdult": 4,
+  "adultContext": {
+    "groupLight": 100,
+    "groupBold": 63,
+    "coupleOnly": 87,
+    "privateExtreme": 40
+  },
+  "contextReviewedExisting": 210,
+  "editedCards": 144,
+  "editOperations": 154,
+  "editedOriginal": 109,
+  "editedFamily": 35,
+  "editedAdult": 26,
+  "openingQueBefore": 1004,
+  "openingQueAfter": 953,
+  "byDeck": [
+    {
+      "deck": "hielo",
+      "name": "Romper el hielo",
+      "cards": 70,
+      "edited": 4
+    },
+    {
+      "deck": "amistad",
+      "name": "Amistad y complicidad",
+      "cards": 70,
+      "edited": 6
+    },
+    {
+      "deck": "conexion",
+      "name": "Conexión emocional",
+      "cards": 70,
+      "edited": 7
+    },
+    {
+      "deck": "vulnerabilidad",
+      "name": "Sin armadura",
+      "cards": 70,
+      "edited": 13
+    },
+    {
+      "deck": "recuerdos",
+      "name": "Recuerdos y confesiones",
+      "cards": 70,
+      "edited": 11
+    },
+    {
+      "deck": "amor",
+      "name": "Amor y relaciones",
+      "cards": 70,
+      "edited": 9
+    },
+    {
+      "deck": "futuro",
+      "name": "Sueños y futuro",
+      "cards": 70,
+      "edited": 8
+    },
+    {
+      "deck": "dilemas",
+      "name": "¿Y si…?",
+      "cards": 70,
+      "edited": 4
+    },
+    {
+      "deck": "humor",
+      "name": "Sin solemnidad",
+      "cards": 70,
+      "edited": 5
+    },
+    {
+      "deck": "retos",
+      "name": "Atrévete a conectar",
+      "cards": 70,
+      "edited": 8
+    },
+    {
+      "deck": "afterdark",
+      "name": "After Dark · 18+",
+      "cards": 70,
+      "edited": 3
+    },
+    {
+      "deck": "sinverguenza",
+      "name": "Sin vergüenza · 18+",
+      "cards": 70,
+      "edited": 8
+    },
+    {
+      "deck": "verdad",
+      "name": "Verdad o atrevimiento · 18+",
+      "cards": 70,
+      "edited": 11
+    },
+    {
+      "deck": "momentos",
+      "name": "Momentos especiales",
+      "cards": 70,
+      "edited": 5
+    },
+    {
+      "deck": "puertacerrada",
+      "name": "A puerta cerrada · 18+",
+      "cards": 40,
+      "edited": 4
+    },
+    {
+      "deck": "fam-raices",
+      "name": "Nuestras raíces",
+      "cards": 30,
+      "edited": 5
+    },
+    {
+      "deck": "fam-infancia",
+      "name": "Cuando éramos pequeños",
+      "cards": 30,
+      "edited": 8
+    },
+    {
+      "deck": "fam-album",
+      "name": "El álbum invisible",
+      "cards": 30,
+      "edited": 2
+    },
+    {
+      "deck": "fam-generaciones",
+      "name": "Entre generaciones",
+      "cards": 30,
+      "edited": 3
+    },
+    {
+      "deck": "fam-sostiene",
+      "name": "Lo que nos sostiene",
+      "cards": 30,
+      "edited": 7
+    },
+    {
+      "deck": "fam-sentimos",
+      "name": "También sentimos",
+      "cards": 30,
+      "edited": 0
+    },
+    {
+      "deck": "fam-risas",
+      "name": "Sin dejar de reír",
+      "cards": 30,
+      "edited": 0
+    },
+    {
+      "deck": "fam-querernos",
+      "name": "Nuestra manera de querernos",
+      "cards": 30,
+      "edited": 2
+    },
+    {
+      "deck": "fam-diferente",
+      "name": "Podemos hacerlo diferente",
+      "cards": 30,
+      "edited": 1
+    },
+    {
+      "deck": "fam-legado",
+      "name": "El legado",
+      "cards": 30,
+      "edited": 5
+    }
+  ]
+}

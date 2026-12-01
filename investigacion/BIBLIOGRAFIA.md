@@ -44,3 +44,7 @@ Consulta: 1 diciembre 2026. Revisión narrativa focalizada de registros, resúme
 - RESP23: The benefits (and costs) of sexual responsiveness in romantic relationships (2023). https://pubmed.ncbi.nlm.nih.gov/37423039/
 - Mallory (2022), metaanálisis de 93 estudios: https://pmc.ncbi.nlm.nih.gov/articles/PMC9153093/. Calidad de comunicación tuvo asociación más fuerte con satisfacción que frecuencia y autorrevelación; predominio transversal, diversidad limitada. No demuestra causalidad ni eficacia de cartas.
 Consulta de resúmenes y revisión del texto disponible de Mallory (2022); no es una revisión sistemática propia.
+
+## V2.8 — seguridad emocional y revisión editorial
+- **SAMHSA**. Trauma-Informed Approaches and Programs. https://www.samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs. Principios de seguridad, voz y elección adaptados editorialmente a un juego; no se afirma que el juego sea una intervención clínica informada por trauma certificada.
+Se reconsultaron las páginas de Fivush (2008), Mallory (2022) y UNICEF sobre comunicación adolescente; no se completó una revisión sistemática ni se certificó la exactitud de todas las referencias históricas.
