@@ -21,3 +21,6 @@
 .adult-notice{color:#e6bbab;font-size:12px;line-height:1.55;margin:12px 0;padding:10px 13px;border-left:2px solid #c9785a;background:#241825;border-radius:5px}
 
 .adult-settings{margin-top:16px;padding:16px;border:1px solid #a15f75;border-radius:12px;background:linear-gradient(135deg,#381e32,#1b111e)}.adult-settings .chip.active{background:#67364e;border-color:#e3a47f}.playing[data-deck='puertacerrada']{background:radial-gradient(ellipse at 50% 35%,#51283f,#170d17 90%);border-color:#d3a083}
+
+/* MIDNIGHT */
+.tile.midnight-tile{grid-column:1/-1;background:radial-gradient(ellipse at 85% 0,#a65c7240,transparent 67%),linear-gradient(120deg,#422035,#211222);border-color:#b17a81}.tile.midnight-tile.active{border-color:#e2b38e;box-shadow:inset 0 0 22px #c9785a28}.midnight-tile .tileicon{color:#e3b691}.midnight-settings{padding:17px;margin:0 0 18px;border:1px solid #946072;border-radius:12px;background:linear-gradient(135deg,#382031,#1e141f)}.midnight-settings .chip.active{background:#693d51;border-color:#d7b383}.playing[data-deck^="mid-"]{border-color:#ba8481;background:radial-gradient(ellipse at 50% 38%,color-mix(in srgb,var(--card) 68%,#1d1020),#160c19 91%)}.playing[data-deck^="mid-"] .symbol{color:#ecc2a4}
