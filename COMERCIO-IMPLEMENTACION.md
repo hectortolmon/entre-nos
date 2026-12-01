@@ -3,7 +3,9 @@
 Rama `comercial-mercadopago-rc6-20261201`. Esta rama no cambia la web pública que sale desde `main`. Los precios son propuestas y no están activos.
 
 ## Ya implementado (sin activar cobros)
-- Catálogo responsive `tienda.html` (Gratis; Completo $99 MXN; expansiones desde $39 MXN; Pase Total $149 MXN).
+- Catálogo responsive `tienda.html`: Gratis 30; Completo $99 MXN; RAÍCES $39; After Dark $39; Media Noche $49; Zona Prohibida $39; Pase Total de lanzamiento $149 MXN.
+- Prueba real de exactamente tres cartas originales por expansión en `tienda-preview.js`. En los paquetes 18+ se requiere confirmación de edad antes de la muestra (no equivale a verificación robusta de mayoría de edad).
+- Las cuatro expansiones se compran de manera independiente; el pase agrupa los cinco SKUs comerciales de lanzamiento, sin suscripción ni futuras expansiones.
 - `commerce-config.js` desactivado. Inicio de sesión por enlace temporal de Supabase, solo tras configuración.
 - API de servidor Cloudflare Pages Functions: creación de preferencia Checkout Pro, consulta de licencias y webhook firmado con verificación posterior contra API de Mercado Pago.
 - Base de datos D1 en `commerce-schema.sql`, licencias por pedido y SKU.
@@ -37,3 +39,28 @@ Rama `comercial-mercadopago-rc6-20261201`. Esta rama no cambia la web pública q
 La instalación desde Chrome/Safari conserva origen y service worker de la web pública. La tienda de esta rama no aparece automáticamente en el icono instalado hasta que se publique en su hosting. A veces hay que abrir `actualizar.html` en el navegador, cerrar y reabrir la PWA o reinstalar el acceso directo si cambió el icono/nombre; no sirve para instalar una rama privada desde una URL de GitHub Pages.
 
 **Estado real:** diseño y bases de API preparados; no existen cobros reales, cuentas ni pasarela conectada. La app sigue gratuita en la web pública.
+
+## Catálogo y segregación prevista (referencia del código en main RC6)
+
+| Edición | Archivos/mazos actuales | Cantidad | PVP propuesto |
+|---|---|---:|---:|
+| Gratuita Primera Conexión | `hielo-001..012`, `amistad-001..006`, `conexion-001..006`, `humor-001..006` | 30 (subconjunto de Completo) | Gratis |
+| Completo | 11 mazos no adultos de `cards.js` y `special-general` | 770+47=817 | $99 |
+| RAÍCES | 10 mazos `fam-*` de `family.js` y `special-family` | 300+32=332 | $39 |
+| After Dark | `afterdark`, `sinverguenza`, `verdad` | 210 | $39 |
+| Media Noche | 7 mazos `mid-*` base (210), 8 mazos extra en `midnight-expansion.js` (96), `special-midnight` (32) | 306+32=338 | $49 |
+| Zona Prohibida | `puertacerrada` y `pareja-zone` | 40+36=76 | $39 |
+| Pase Total lanzamiento | Los 5 SKUs anteriores, sin dobles contabilizaciones | 1,773 cartas y dinámicas | $149 (vs $265 por separado) |
+
+- Los 30 naipes gratuitos NO son contenido extra fuera de los 770 generales: se incluyen al comprar Completo. Conteo del Pase Total: 817 + 332 + 210 + 338 + 76 = 1773.
+- Expansiones independientes: no exigir que el comprador de RAÍCES, After Dark, Media Noche o Zona Prohibida compre Completo antes; el motor debe permitir jugar con cada expansión de forma independiente.
+- Las cartas de muestra visibles son públicas por decisión explícita. No dejan al navegador descargar el resto de la expansión en el modelo futuro. Mientras `cards.js` y los demás bancos sigan públicos, NO EXISTE protección real de la compra.
+- En el frontend, mostrar claramente compras de por vida para la edición adquirida; los paquetes futuros requieren compra separada. No se promete mantenimiento perpetuo del servidor.
+- Mantener consentimiento libre por participante, controles 18+ y posibilidad de pasar siempre. La confirmación de edad del diálogo de muestra es solo una barrera de UX; implementar controles apropiados antes del comercio.
+
+### QA obligatorio del nuevo catálogo
+- 4 botones `Probar 3 cartas`, cada uno con exactamente 3 textos distintos que existen en los archivos principales.
+- En las expansiones 18+, el diálogo inicia detrás de un aviso, nunca expone el contenido hasta el clic de confirmación.
+- Botones de compra y login deshabilitados por defecto en la rama hasta la configuración y autorización del proveedor; no se crean transacciones desde `tienda-preview.js`.
+- Probar en 320, 360 y 390 px que el diálogo y las tarjetas no se desborden, y con lector de pantalla/teclado.
+- El Pase Total otorga un permiso por cada expansión y uno para el paquete, sin desbloquear paquetes futuros.
