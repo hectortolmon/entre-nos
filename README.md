@@ -15,3 +15,7 @@ Juego web de conexión y conversación en español. Identidad provisional, sin a
 RC2 no equivale a versión final. Verificar portada a 320/360/390/412/768/1440 px, zoom 200%, Safari iOS, Chrome Android, teclado, lector de pantalla, temporizador, instalación y actualización offline, consentimiento y contenido por edad, investigación marcaria oficial y piloto independiente. El sitio usa fuentes web externas si están disponibles. No es una herramienta terapéutica.
 
 Consulta [el informe RC1](investigacion/SIGNATURE-V40-RC1.md) y [el protocolo de investigación](investigacion/RESEARCH-V35-PILOT.md).
+
+## V4.0 RC3 — Atelier Studio
+
+[Informe y auditoría](investigacion/ATELIER-V40-RC3.md). Nuevo Atelier independiente: A solas, Deck Studio, Play Lab, tutorial, instalación, ambiente sonoro y opción EN para el Atelier. Los bancos principales permanecen intactos. RC3 es un candidato pendiente de pruebas reales y protección de marca.
