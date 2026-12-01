@@ -32,3 +32,15 @@ Consulta: 1 diciembre 2026. Revisión narrativa focalizada de registros, resúme
 - **FAMREV** — Valdivieso-Mora et al. (2016). Systematic review of familism and mental health outcomes in Latino population. https://pmc.ncbi.nlm.nih.gov/articles/PMC5078495/. Alcance: revisión; distinguir apoyo, obligación y referentes.
 - **COS** — Terwee et al. (2018). COSMIN content validity methodology. https://pubmed.ncbi.nlm.nih.gov/29550964/. Alcance: Delphi para instrumentos de medición; aquí adaptación editorial, no certificación.
 - **LYNN** — Lynn (1986). Determination and quantification of content validity. https://pubmed.ncbi.nlm.nih.gov/3640358/. Alcance: metodología de jueces; no resultados propios.
+
+## Ampliación V2.7: deseo, autonomía y erotismo
+
+- DES18: Maintaining Sexual Desire in Long-Term Relationships: A Systematic Review and Conceptual Model (2018). https://pubmed.ncbi.nlm.nih.gov/29521522/
+- NOV19: Broadening your horizons: Self-expanding activities promote desire and satisfaction in established romantic relationships (2019). https://pubmed.ncbi.nlm.nih.gov/30265020/
+- AUTSEX: When a Partner Supports Your Sexual Autonomy (online 2024). https://pubmed.ncbi.nlm.nih.gov/39345096/
+- FANT24: A Content Analysis of Reasons for Disclosing Sexual Fantasies and Partner Responses (2024). https://pubmed.ncbi.nlm.nih.gov/38315824/
+- OTHER24: Does Too Much Closeness Dampen Desire? (2024). https://doi.org/10.1177/09637214231211542
+- DIFF24: It's an ongoing discussion about desire (2024). https://pubmed.ncbi.nlm.nih.gov/38605513/
+- RESP23: The benefits (and costs) of sexual responsiveness in romantic relationships (2023). https://pubmed.ncbi.nlm.nih.gov/37423039/
+- Mallory (2022), metaanálisis de 93 estudios: https://pmc.ncbi.nlm.nih.gov/articles/PMC9153093/. Calidad de comunicación tuvo asociación más fuerte con satisfacción que frecuencia y autorrevelación; predominio transversal, diversidad limitada. No demuestra causalidad ni eficacia de cartas.
+Consulta de resúmenes y revisión del texto disponible de Mallory (2022); no es una revisión sistemática propia.

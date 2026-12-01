@@ -1,0 +1,29 @@
+{
+  "total": 1350,
+  "original": 1040,
+  "family": 310,
+  "adult": 250,
+  "priority": {
+    "prioritaria": 116,
+    "especializada": 605,
+    "ordinaria": 629
+  },
+  "specific": 631,
+  "general": 719,
+  "sources": 37,
+  "adultReview": {
+    "consent": 41,
+    "intimate": 36,
+    "gratitude": 7,
+    "play": 81,
+    "flirt": 45
+  },
+  "revisedAdult": 4,
+  "adultContext": {
+    "groupLight": 100,
+    "groupBold": 69,
+    "coupleOnly": 81,
+    "privateExtreme": 40
+  },
+  "contextReviewedExisting": 210
+}

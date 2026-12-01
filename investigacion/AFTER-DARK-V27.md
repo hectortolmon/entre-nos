@@ -22,3 +22,5 @@ Se revisaron los 210 textos preexistentes para su distribución contextual. Una 
 - Mallory (2022), metaanálisis de 93 estudios: https://pmc.ncbi.nlm.nih.gov/articles/PMC9153093/. Calidad de comunicación tuvo asociación más fuerte con satisfacción que frecuencia y autorrevelación; predominio transversal, diversidad limitada. No demuestra causalidad ni eficacia de cartas.
 
 Los 40 textos nuevos son originales, preguntas de reflexión y comunicación no gráfica. No se programaron actos sexuales ni retos físicos. La separación por público es una decisión editorial conservadora, no una clasificación clínica validada. Revisión independiente y pilotaje pendientes.
+
+La matriz vigente es MATRIZ-1350.csv; MATRIZ-1310.csv queda como registro histórico. El nivel 3 selecciona la baraja A puerta cerrada por defecto, con combinación manual opcional. Las 1,100 cartas no adultas conservan su clasificación preliminar previa; el cotejo humano exhaustivo y la evaluación externa siguen pendientes.
