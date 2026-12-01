@@ -44,3 +44,5 @@
 .cover-art{height:calc(clamp(108px,21vw,170px) * 1.86 + 24px)}.cover-art .front{box-shadow:0 12px 26px #0007}.special-panel .chips>span.chip{display:inline-flex;align-items:center;min-height:36px;border-color:#b6936466;cursor:default}#setup>section{min-width:0}@media(max-width:360px){.cover-art{height:235px}}
 
 .special-settings h3{font:600 14px/1.5 Manrope,sans-serif;color:#f5e3c4;margin:18px 0 8px}.special-settings .chips{flex-wrap:wrap}#energySettings[hidden]{display:none!important}
+
+@media(max-width:420px){.actions{gap:8px}.actions button{min-width:0;white-space:normal;overflow-wrap:anywhere}.gamehead .textbtn{white-space:normal}}.special-settings .hint{line-height:1.6}
