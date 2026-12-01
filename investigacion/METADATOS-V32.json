@@ -1,0 +1,87 @@
+{
+  "total": 1645,
+  "playable": 1605,
+  "closing": 40,
+  "clusters": 40,
+  "fallback": 298,
+  "tags": {
+    "horizontes": 59,
+    "pequenos_descubrimientos": 116,
+    "pequenas_victorias": 51,
+    "constelaciones": 83,
+    "arte_de_acompanar": 157
+  },
+  "untagged": 1212,
+  "dimensions": {
+    "emotionalDepth": {
+      "1": 740,
+      "2": 436,
+      "3": 311,
+      "4": 132,
+      "5": 26
+    },
+    "personalExposure": {
+      "1": 1149,
+      "2": 294,
+      "3": 139,
+      "4": 50,
+      "5": 13
+    },
+    "sensitivity": {
+      "1": 1438,
+      "2": 2,
+      "3": 118,
+      "4": 68,
+      "5": 19
+    },
+    "playfulness": {
+      "1": 1127,
+      "2": 242,
+      "3": 113,
+      "4": 121,
+      "5": 42
+    }
+  },
+  "clusterCounts": {
+    "amistad_pertenencia": 55,
+    "amor_vinculo": 87,
+    "apoyo_cuidado": 82,
+    "atraccion_fisica": 42,
+    "autoimagen_identidad": 34,
+    "cierre_reflexion": 17,
+    "comida_gustos": 22,
+    "conflictos_acuerdos": 29,
+    "consentimiento_limites": 39,
+    "coqueteo_citas": 87,
+    "deseo_erotismo": 19,
+    "dinamica_all": 4,
+    "dinamica_duo": 1,
+    "diversidad_relacional": 15,
+    "dolor_adversidad": 5,
+    "duelo_ausencias": 11,
+    "eleccion_baraja": 15,
+    "emociones": 41,
+    "escucha_comunicacion": 94,
+    "familia_origen": 38,
+    "fantasias": 4,
+    "generaciones": 21,
+    "gratitud": 54,
+    "habilidades_aficiones": 34,
+    "humor_anecdotas": 91,
+    "improvisacion_ficcion": 186,
+    "infancia": 50,
+    "lugares_entorno": 13,
+    "metas_futuro": 47,
+    "miedos_futuro": 16,
+    "musica_arte": 28,
+    "pequenas_victorias": 24,
+    "planes_aventuras": 32,
+    "preferencias_cotidianas": 90,
+    "primer_amor": 3,
+    "privacidad": 13,
+    "recuerdos_anecdotas": 97,
+    "sexualidad_comunicacion": 29,
+    "tradiciones_rituales": 58,
+    "valores_legado": 18
+  }
+}
