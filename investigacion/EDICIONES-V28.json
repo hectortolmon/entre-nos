@@ -1,0 +1,4070 @@
+[
+  {
+    "id": "hielo-037",
+    "before": {
+      "id": "hielo-037",
+      "deck": "hielo",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué habilidad inútil presumes con orgullo?"
+    },
+    "after": {
+      "id": "hielo-037",
+      "deck": "hielo",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si tuvieras que enseñar un truco de cinco minutos, ¿cuál sería?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "hielo-054",
+    "before": {
+      "id": "hielo-054",
+      "deck": "hielo",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué actividad disfrutas hacer sin mirar el reloj?"
+    },
+    "after": {
+      "id": "hielo-054",
+      "deck": "hielo",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿En qué lugar te gusta estar aunque no tengas nada planeado?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "amistad-062",
+    "before": {
+      "id": "amistad-062",
+      "deck": "amistad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué te cuesta pedir incluso a tus amistades cercanas?"
+    },
+    "after": {
+      "id": "amistad-062",
+      "deck": "amistad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué promesa pequeña te gustaría poder hacerle a una amistad sin sentirte sobrecargado?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "conexion-041",
+    "before": {
+      "id": "conexion-041",
+      "deck": "conexion",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué diferencia hay entre tener compañía y sentirse acompañado?"
+    },
+    "after": {
+      "id": "conexion-041",
+      "deck": "conexion",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Recuerda una ocasión en que alguien te acompañó sin tener que decir mucho. ¿Qué hizo la diferencia?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "amistad-043",
+    "before": {
+      "id": "amistad-043",
+      "deck": "amistad",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué hace cómodo un silencio entre amigos?"
+    },
+    "after": {
+      "id": "amistad-043",
+      "deck": "amistad",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué actividad disfrutarías con un amigo sin necesidad de conversar?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "amistad-047",
+    "before": {
+      "id": "amistad-047",
+      "deck": "amistad",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué amistad inesperada te enseñó a juzgar menos?"
+    },
+    "after": {
+      "id": "amistad-047",
+      "deck": "amistad",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué amistad comenzó de una forma que jamás habrías imaginado?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "amistad-056",
+    "before": {
+      "id": "amistad-056",
+      "deck": "amistad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué conversación pendiente entre amistades vale la pena retomar?"
+    },
+    "after": {
+      "id": "amistad-056",
+      "deck": "amistad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué tema nuevo te gustaría explorar con alguien que conoces desde hace años?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "recuerdos-044",
+    "before": {
+      "id": "recuerdos-044",
+      "deck": "recuerdos",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué travesura inocente te hizo sentir muy audaz?"
+    },
+    "after": {
+      "id": "recuerdos-044",
+      "deck": "recuerdos",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuenta una vez que una regla inventada por ti hizo más divertido un juego."
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "recuerdos-045",
+    "before": {
+      "id": "recuerdos-045",
+      "deck": "recuerdos",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué celebración salió bien pese a todos los imprevistos?"
+    },
+    "after": {
+      "id": "recuerdos-045",
+      "deck": "recuerdos",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cuál fue la celebración más sencilla que resultó sorprendentemente emotiva?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "recuerdos-052",
+    "before": {
+      "id": "recuerdos-052",
+      "deck": "recuerdos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué despedida te enseñó a valorar la presencia?"
+    },
+    "after": {
+      "id": "recuerdos-052",
+      "deck": "recuerdos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué objeto te recuerda una etapa que terminó y qué significado tiene ahora?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "futuro-043",
+    "before": {
+      "id": "futuro-043",
+      "deck": "futuro",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué espacio de tu vida quisieras simplificar?"
+    },
+    "after": {
+      "id": "futuro-043",
+      "deck": "futuro",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Imagina que recuperas una hora libre cada día. ¿Qué harías con ella?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "futuro-051",
+    "before": {
+      "id": "futuro-051",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué significa para ti tener una vida suficientemente buena?"
+    },
+    "after": {
+      "id": "futuro-051",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué tres cosas te gustaría que nunca faltaran en una semana normal de tu futuro?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "futuro-045",
+    "before": {
+      "id": "futuro-045",
+      "deck": "futuro",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué tradición nueva te gustaría iniciar este año?"
+    },
+    "after": {
+      "id": "futuro-045",
+      "deck": "futuro",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué fecha inventarías para celebrar algo que normalmente pasa inadvertido?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "dilemas-045",
+    "before": {
+      "id": "dilemas-045",
+      "deck": "dilemas",
+      "level": 2,
+      "type": "Dilema",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Viajar con alguien que improvisa o con quien planea cada parada?"
+    },
+    "after": {
+      "id": "dilemas-045",
+      "deck": "dilemas",
+      "level": 2,
+      "type": "Dilema",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Elegir un destino entre todos o sortearlo y descubrirlo juntos? ¿Por qué?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "dilemas-069",
+    "before": {
+      "id": "dilemas-069",
+      "deck": "dilemas",
+      "level": 4,
+      "type": "Dilema",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Revivir una conversación que te hizo sentir querido o descubrir la que todavía falta?"
+    },
+    "after": {
+      "id": "dilemas-069",
+      "deck": "dilemas",
+      "level": 4,
+      "type": "Dilema",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Escuchar una historia de alguien querido que no conocías o descubrir un objeto de su juventud? ¿Por qué?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "humor-061",
+    "before": {
+      "id": "humor-061",
+      "deck": "humor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué cosa hiciste para impresionar que terminó en carcajadas?"
+    },
+    "after": {
+      "id": "humor-061",
+      "deck": "humor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué frase ensayaste mil veces y acabaste diciendo de una manera completamente distinta?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "humor-052",
+    "before": {
+      "id": "humor-052",
+      "deck": "humor",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué te ha pasado por fingir que entendías algo?"
+    },
+    "after": {
+      "id": "humor-052",
+      "deck": "humor",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué instrucción sencilla entendiste al revés y qué ocurrió?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "retos-048",
+    "before": {
+      "id": "retos-048",
+      "deck": "retos",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cada persona elige un objeto cotidiano y defiende por qué merece un premio."
+    },
+    "after": {
+      "id": "retos-048",
+      "deck": "retos",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Elijan dos objetos cotidianos e inventen un producto absurdo que los combine."
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "momentos-046",
+    "before": {
+      "id": "momentos-046",
+      "deck": "momentos",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "¿Qué plato navideño merece su propia fiesta?"
+    },
+    "after": {
+      "id": "momentos-046",
+      "deck": "momentos",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "Diseña un menú navideño de tres platillos inesperados. ¿Cuál sería el más divertido de probar?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "momentos-008",
+    "before": {
+      "id": "momentos-008",
+      "deck": "momentos",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "reconectar",
+      "text": "¿Qué momento cotidiano que compartimos te gustaría guardar en una fotografía mental?"
+    },
+    "after": {
+      "id": "momentos-008",
+      "deck": "momentos",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "reconectar",
+      "text": "Si guardáramos un objeto de esta etapa en una caja, ¿qué elegirías y por qué?"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "afterdark-033",
+    "before": {
+      "id": "afterdark-033",
+      "deck": "afterdark",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué canción pondrías para crear un ambiente de coqueteo elegante?",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "afterdark-033",
+      "deck": "afterdark",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué ambiente de una cita te parece encantador aunque no tenga nada de elegante?",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "afterdark-037",
+    "before": {
+      "id": "afterdark-037",
+      "deck": "afterdark",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué aroma te trae un recuerdo romántico agradable?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "afterdark-037",
+      "deck": "afterdark",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué detalle de una primera impresión te hizo sentir curiosidad por conocer mejor a alguien?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "afterdark-055",
+    "before": {
+      "id": "afterdark-055",
+      "deck": "afterdark",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué importancia tiene el sentido del humor en la química entre personas?",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "afterdark-055",
+      "deck": "afterdark",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué tipo de conversación espontánea disfrutas en una cita?",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "sinverguenza-038",
+    "before": {
+      "id": "sinverguenza-038",
+      "deck": "sinverguenza",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué nombre absurdo le pondrías a un perfume supuestamente irresistible?",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-038",
+      "deck": "sinverguenza",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventa el nombre de una agencia ficticia que arregle citas desastrosas.",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "sinverguenza-057",
+    "before": {
+      "id": "sinverguenza-057",
+      "deck": "sinverguenza",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué intento de cumplido terminó sonando extrañísimo?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-057",
+      "deck": "sinverguenza",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué frase de una cita podría convertirse en título de una comedia?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "verdad-035",
+    "before": {
+      "id": "verdad-035",
+      "deck": "verdad",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Describe tu estilo de coqueteo como pronóstico del tiempo.",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "verdad-035",
+      "deck": "verdad",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Describe tu manera de ligar como si fuera el menú de un restaurante imaginario.",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "verdad-048",
+    "before": {
+      "id": "verdad-048",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Improvisa una frase de ligue que termine con la palabra calcetín.",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "verdad-048",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventa el eslogan más cursi para una tienda de paraguas.",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "fam-raices-009",
+    "before": {
+      "id": "fam-raices-009",
+      "deck": "fam-raices",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué oficio o habilidad te enseñó alguien de la familia?",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-raices-009",
+      "deck": "fam-raices",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué cosa de la vida diaria se hacía de otra manera antes de que nacieras?",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "fam-generaciones-013",
+    "before": {
+      "id": "fam-generaciones-013",
+      "deck": "fam-generaciones",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué habilidad de una persona mayor te gustaría aprender?",
+      "construct": "Apertura conversacional",
+      "dimension": "Escuchar perspectivas distintas",
+      "refs": [
+        "KOE",
+        "UNI"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre escuchar perspectivas distintas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-generaciones-013",
+      "deck": "fam-generaciones",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué oficio de otra época te gustaría ver en acción?",
+      "construct": "Apertura conversacional",
+      "dimension": "Escuchar perspectivas distintas",
+      "refs": [
+        "KOE",
+        "UNI"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre escuchar perspectivas distintas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "fam-legado-016",
+    "before": {
+      "id": "fam-legado-016",
+      "deck": "fam-legado",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué cosa te gustaría enseñar a una generación futura?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-legado-016",
+      "deck": "fam-legado",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué juego o receta enseñarías con tu propia versión?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Redundancia conceptual o formato repetitivo: introducir una experiencia distinta."
+  },
+  {
+    "id": "hielo-057",
+    "before": {
+      "id": "hielo-057",
+      "deck": "hielo",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué artículo de papelería te produce alegría inexplicable?"
+    },
+    "after": {
+      "id": "hielo-057",
+      "deck": "hielo",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué útil escolar o de oficina te gusta comprar aunque ya tengas suficientes?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "hielo-067",
+    "before": {
+      "id": "hielo-067",
+      "deck": "hielo",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cómo nombrarías una etapa bonita de tu vida?"
+    },
+    "after": {
+      "id": "hielo-067",
+      "deck": "hielo",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si una etapa feliz de tu vida fuera un capítulo de un libro, ¿cómo se llamaría?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "amistad-034",
+    "before": {
+      "id": "amistad-034",
+      "deck": "amistad",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué cualidad de las personas presentes te inspira curiosidad?"
+    },
+    "after": {
+      "id": "amistad-034",
+      "deck": "amistad",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué afición de alguien presente te gustaría conocer mejor?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "conexion-037",
+    "before": {
+      "id": "conexion-037",
+      "deck": "conexion",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué pregunta te ayuda a salir del piloto automático?"
+    },
+    "after": {
+      "id": "conexion-037",
+      "deck": "conexion",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué pregunta te hace detenerte y pensar en cómo estás de verdad?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "conexion-052",
+    "before": {
+      "id": "conexion-052",
+      "deck": "conexion",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué has aprendido sobre la diferencia entre atención y presencia?"
+    },
+    "after": {
+      "id": "conexion-052",
+      "deck": "conexion",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cuándo has notado que alguien estaba contigo de verdad, aunque no dijera mucho?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "conexion-058",
+    "before": {
+      "id": "conexion-058",
+      "deck": "conexion",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué tipo de curiosidad te hace sentir respetado?"
+    },
+    "after": {
+      "id": "conexion-058",
+      "deck": "conexion",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cómo notas que una pregunta nace del interés y no del chisme?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "conexion-064",
+    "before": {
+      "id": "conexion-064",
+      "deck": "conexion",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué silencio te gustaría aprender a acompañar?"
+    },
+    "after": {
+      "id": "conexion-064",
+      "deck": "conexion",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuando alguien se queda callado, ¿qué te ayuda a respetar su momento?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "conexion-066",
+    "before": {
+      "id": "conexion-066",
+      "deck": "conexion",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué diferencia encuentras entre solucionar y validar una emoción?"
+    },
+    "after": {
+      "id": "conexion-066",
+      "deck": "conexion",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuando cuentas algo que te preocupa, ¿qué diferencia notas entre recibir un consejo y que te escuchen primero?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "conexion-070",
+    "before": {
+      "id": "conexion-070",
+      "deck": "conexion",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué gesto concreto nos ayudaría a sentirnos más presentes?"
+    },
+    "after": {
+      "id": "conexion-070",
+      "deck": "conexion",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Elige un gesto sencillo que podamos hacer para escucharnos mejor hoy."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "vulnerabilidad-009",
+    "before": {
+      "id": "vulnerabilidad-009",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué haces para recuperar tu centro cuando todo parece demasiado?"
+    },
+    "after": {
+      "id": "vulnerabilidad-009",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuando tienes demasiadas cosas en la cabeza, ¿qué te ayuda a recuperar la calma?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "vulnerabilidad-040",
+    "before": {
+      "id": "vulnerabilidad-040",
+      "deck": "vulnerabilidad",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué significado ha cambiado para ti la palabra éxito?"
+    },
+    "after": {
+      "id": "vulnerabilidad-040",
+      "deck": "vulnerabilidad",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cómo ha cambiado tu idea de lo que significa tener éxito?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "vulnerabilidad-048",
+    "before": {
+      "id": "vulnerabilidad-048",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué parte de ti requiere paciencia en esta etapa?"
+    },
+    "after": {
+      "id": "vulnerabilidad-048",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿En qué situación te gustaría tratarte con más paciencia?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "vulnerabilidad-057",
+    "before": {
+      "id": "vulnerabilidad-057",
+      "deck": "vulnerabilidad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué has aprendido a aceptar sin encontrar todavía una respuesta?"
+    },
+    "after": {
+      "id": "vulnerabilidad-057",
+      "deck": "vulnerabilidad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Hay algo que has aprendido a dejar abierto, aunque todavía no tengas una respuesta?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "vulnerabilidad-070",
+    "before": {
+      "id": "vulnerabilidad-070",
+      "deck": "vulnerabilidad",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué permiso te gustaría darte para vivir con más tranquilidad?"
+    },
+    "after": {
+      "id": "vulnerabilidad-070",
+      "deck": "vulnerabilidad",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué harías de otra manera si no sintieras que debes demostrar nada?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "recuerdos-020",
+    "before": {
+      "id": "recuerdos-020",
+      "deck": "recuerdos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué recuerdo te recuerda que eres capaz de empezar de nuevo?"
+    },
+    "after": {
+      "id": "recuerdos-020",
+      "deck": "recuerdos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué momento te recuerda que alguna vez pudiste empezar de nuevo?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "recuerdos-066",
+    "before": {
+      "id": "recuerdos-066",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué versión de una anécdota propia ya puedes contar sin juzgarte?"
+    },
+    "after": {
+      "id": "recuerdos-066",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué historia de tu pasado cuentas hoy con menos dureza hacia ti?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "amor-006",
+    "before": {
+      "id": "amor-006",
+      "deck": "amor",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué te hace pensar que una persona tiene responsabilidad afectiva?"
+    },
+    "after": {
+      "id": "amor-006",
+      "deck": "amor",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué hace alguien para demostrar que se toma en serio los sentimientos de la otra persona?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "amor-018",
+    "before": {
+      "id": "amor-018",
+      "deck": "amor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué significa para ti una relación equilibrada?"
+    },
+    "after": {
+      "id": "amor-018",
+      "deck": "amor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cómo sería un día normal en una relación que se siente equilibrada?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "amor-053",
+    "before": {
+      "id": "amor-053",
+      "deck": "amor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué te hace sentir que tu manera de querer tiene valor?"
+    },
+    "after": {
+      "id": "amor-053",
+      "deck": "amor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué gesto te hace sentir que tu forma de demostrar cariño es apreciada?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "amor-066",
+    "before": {
+      "id": "amor-066",
+      "deck": "amor",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué compromiso afectivo te importa más que una promesa solemne?"
+    },
+    "after": {
+      "id": "amor-066",
+      "deck": "amor",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué acción cotidiana vale para ti más que una gran promesa de amor?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "futuro-013",
+    "before": {
+      "id": "futuro-013",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué significa para ti tener una vida suficiente?"
+    },
+    "after": {
+      "id": "futuro-013",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué cosas sencillas hacen que sientas que tienes una buena vida?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "futuro-019",
+    "before": {
+      "id": "futuro-019",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué habilidad emocional te gustaría practicar el próximo año?"
+    },
+    "after": {
+      "id": "futuro-019",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué te gustaría practicar más: pedir ayuda, expresar emociones o escuchar? ¿Por qué?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "futuro-022",
+    "before": {
+      "id": "futuro-022",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué experiencia te gustaría que planearamos como pareja?"
+    },
+    "after": {
+      "id": "futuro-022",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué experiencia te gustaría que planeáramos como pareja?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "futuro-068",
+    "before": {
+      "id": "futuro-068",
+      "deck": "futuro",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué pequeña acción podemos realizar esta semana por nuestra conexión?"
+    },
+    "after": {
+      "id": "futuro-068",
+      "deck": "futuro",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué plan pequeño podríamos hacer esta semana para convivir más?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "humor-066",
+    "before": {
+      "id": "humor-066",
+      "deck": "humor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué versión de ti sería la peor participante de un reality show?"
+    },
+    "after": {
+      "id": "humor-066",
+      "deck": "humor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si entraras a un concurso de televisión, ¿qué prueba te haría reír de tus propios intentos?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "retos-060",
+    "before": {
+      "id": "retos-060",
+      "deck": "retos",
+      "level": 3,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Completen cada quien la frase Últimamente estoy aprendiendo a…"
+    },
+    "after": {
+      "id": "retos-060",
+      "deck": "retos",
+      "level": 3,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Completa, si quieres: «Últimamente estoy aprendiendo a…»."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "retos-062",
+    "before": {
+      "id": "retos-062",
+      "deck": "retos",
+      "level": 4,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventen una cápsula del tiempo verbal con tres recuerdos que conservarían."
+    },
+    "after": {
+      "id": "retos-062",
+      "deck": "retos",
+      "level": 4,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Imaginen una caja del tiempo: cada persona elige un recuerdo que guardaría dentro."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "momentos-021",
+    "before": {
+      "id": "momentos-021",
+      "deck": "momentos",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "nuevo",
+      "text": "¿Qué canción sería la cortinilla final del año que termina?"
+    },
+    "after": {
+      "id": "momentos-021",
+      "deck": "momentos",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "nuevo",
+      "text": "¿Qué canción pondrías en los créditos finales del año que termina?"
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "fam-generaciones-016",
+    "before": {
+      "id": "fam-generaciones-016",
+      "deck": "fam-generaciones",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué tema te gustaría hablar con alguien de otra edad sin que nadie tenga que ganar?",
+      "construct": "Apertura conversacional",
+      "dimension": "Escuchar perspectivas distintas",
+      "refs": [
+        "KOE",
+        "UNI"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre escuchar perspectivas distintas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-generaciones-016",
+      "deck": "fam-generaciones",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿De qué te gustaría platicar con alguien de otra edad sin que nadie tenga que ganar la discusión?",
+      "construct": "Apertura conversacional",
+      "dimension": "Escuchar perspectivas distintas",
+      "refs": [
+        "KOE",
+        "UNI"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre escuchar perspectivas distintas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "fam-sostiene-020",
+    "before": {
+      "id": "fam-sostiene-020",
+      "deck": "fam-sostiene",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué tipo de compañía agradecerías durante una transición?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-sostiene-020",
+      "deck": "fam-sostiene",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "Cuando estás pasando por un cambio importante, ¿qué compañía te hace bien?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "fam-sostiene-021",
+    "before": {
+      "id": "fam-sostiene-021",
+      "deck": "fam-sostiene",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué recurso familiar te ayudó a adaptarte a un cambio importante?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-sostiene-021",
+      "deck": "fam-sostiene",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué ayuda concreta podrías agradecer cuando tu vida cambia mucho?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "fam-sostiene-029",
+    "before": {
+      "id": "fam-sostiene-029",
+      "deck": "fam-sostiene",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué formas de apoyo comunitario han sido importantes para tu familia?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-sostiene-029",
+      "deck": "fam-sostiene",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué personas o lugares fuera de la familia les han brindado apoyo?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "fam-querernos-023",
+    "before": {
+      "id": "fam-querernos-023",
+      "deck": "fam-querernos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué expectativa de disponibilidad te gustaría conversar con calma?",
+      "construct": "Rituales de pertenencia",
+      "dimension": "Reconocimiento y conexión cotidiana",
+      "refs": [
+        "FIE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre reconocimiento y conexión cotidiana.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-querernos-023",
+      "deck": "fam-querernos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿En qué momentos prefieres que respetemos tu tiempo y tus propios planes?",
+      "construct": "Rituales de pertenencia",
+      "dimension": "Reconocimiento y conexión cotidiana",
+      "refs": [
+        "FIE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre reconocimiento y conexión cotidiana.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "fam-legado-022",
+    "before": {
+      "id": "fam-legado-022",
+      "deck": "fam-legado",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué historia de esfuerzo merece recordarse sin romantizar las dificultades?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-legado-022",
+      "deck": "fam-legado",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué historia de esfuerzo de tu familia quisieras contar tal como fue, incluyendo lo bueno y lo complicado?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "fam-legado-028",
+    "before": {
+      "id": "fam-legado-028",
+      "deck": "fam-legado",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué significa construir un legado que no sea material?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-legado-028",
+      "deck": "fam-legado",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué te gustaría dejar a las próximas generaciones que no se pueda comprar?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Naturalidad oral, concreción y corrección lingüística."
+  },
+  {
+    "id": "vulnerabilidad-016",
+    "before": {
+      "id": "vulnerabilidad-016",
+      "deck": "vulnerabilidad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué miedo se disfraza de perfeccionismo en tu vida?"
+    },
+    "after": {
+      "id": "vulnerabilidad-016",
+      "deck": "vulnerabilidad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si alguna vez te exigiste demasiado, ¿qué te habría ayudado a bajar esa exigencia?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "vulnerabilidad-042",
+    "before": {
+      "id": "vulnerabilidad-042",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué emoción escondes detrás de una sonrisa por costumbre?"
+    },
+    "after": {
+      "id": "vulnerabilidad-042",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué emoción te cuesta mostrar en compañía, si te apetece hablar de ella?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "vulnerabilidad-046",
+    "before": {
+      "id": "vulnerabilidad-046",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué has aprendido de un fracaso que ya puedes mirar con ternura?"
+    },
+    "after": {
+      "id": "vulnerabilidad-046",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si quieres, cuenta un proyecto que no salió bien. ¿Qué habría hecho más llevadero ese momento?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "vulnerabilidad-047",
+    "before": {
+      "id": "vulnerabilidad-047",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué recuerdo difícil quisieras que alguien escuchara sin juzgar, si deseas compartirlo?"
+    },
+    "after": {
+      "id": "vulnerabilidad-047",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Sin tener que contar un recuerdo difícil, ¿cómo te gustaría que alguien te escuchara si decidieras hablar de él?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "vulnerabilidad-059",
+    "before": {
+      "id": "vulnerabilidad-059",
+      "deck": "vulnerabilidad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué quisieras perdonarte con el tiempo?"
+    },
+    "after": {
+      "id": "vulnerabilidad-059",
+      "deck": "vulnerabilidad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué te ayudaría a ser menos duro contigo al recordar una decisión pasada?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "vulnerabilidad-065",
+    "before": {
+      "id": "vulnerabilidad-065",
+      "deck": "vulnerabilidad",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué tristeza te enseñó a reconocer mejor el cariño?"
+    },
+    "after": {
+      "id": "vulnerabilidad-065",
+      "deck": "vulnerabilidad",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "En días tristes, ¿qué forma de cariño agradeces, si te apetece contarlo?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "vulnerabilidad-067",
+    "before": {
+      "id": "vulnerabilidad-067",
+      "deck": "vulnerabilidad",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué herida prefieres cuidar con espacio en vez de preguntas?"
+    },
+    "after": {
+      "id": "vulnerabilidad-067",
+      "deck": "vulnerabilidad",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cómo te gustaría avisar que hay un tema del que prefieres no hablar?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "vulnerabilidad-069",
+    "before": {
+      "id": "vulnerabilidad-069",
+      "deck": "vulnerabilidad",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué te ha sostenido en un momento que parecía demasiado largo?"
+    },
+    "after": {
+      "id": "vulnerabilidad-069",
+      "deck": "vulnerabilidad",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuando una etapa se siente larga o complicada, ¿qué apoyo podría hacerte bien?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "amistad-029",
+    "before": {
+      "id": "amistad-029",
+      "deck": "amistad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué aprendiste al perder una amistad importante?"
+    },
+    "after": {
+      "id": "amistad-029",
+      "deck": "amistad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si alguna amistad terminó y te apetece hablar de ello, ¿qué te gustaría que se comprendiera de esa experiencia?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "recuerdos-030",
+    "before": {
+      "id": "recuerdos-030",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué experiencia difícil te dio una perspectiva que hoy valoras?"
+    },
+    "after": {
+      "id": "recuerdos-030",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si quieres, recuerda una etapa complicada. ¿Qué te habría gustado recibir de quienes te rodeaban?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "recuerdos-053",
+    "before": {
+      "id": "recuerdos-053",
+      "deck": "recuerdos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué gesto de alguien te alegró en una época triste?"
+    },
+    "after": {
+      "id": "recuerdos-053",
+      "deck": "recuerdos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si te apetece, recuerda un gesto amable que recibiste durante un día triste."
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "recuerdos-061",
+    "before": {
+      "id": "recuerdos-061",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué momento de soledad te enseñó algo sobre la compañía?"
+    },
+    "after": {
+      "id": "recuerdos-061",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué forma de compañía aprecias cuando deseas estar con alguien sin hablar mucho?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "recuerdos-063",
+    "before": {
+      "id": "recuerdos-063",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué recuerdo triste se ha vuelto menos pesado con el tiempo?"
+    },
+    "after": {
+      "id": "recuerdos-063",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si hay un recuerdo triste que quieres compartir, ¿qué te gustaría que los demás comprendieran de él?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "recuerdos-064",
+    "before": {
+      "id": "recuerdos-064",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué despedida quisieras recordar por lo que sí hubo?"
+    },
+    "after": {
+      "id": "recuerdos-064",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si quieres recordar a alguien que ya no está cerca, ¿qué detalle de esa persona te gustaría compartir?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "recuerdos-065",
+    "before": {
+      "id": "recuerdos-065",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué experiencia difícil te enseñó a tratar con más cuidado a los demás?"
+    },
+    "after": {
+      "id": "recuerdos-065",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué gesto de cuidado has aprendido a valorar con el tiempo, sin necesidad de contar cómo lo descubriste?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "dilemas-067",
+    "before": {
+      "id": "dilemas-067",
+      "deck": "dilemas",
+      "level": 4,
+      "type": "Dilema",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Perdonar sin volver a acercarte o volver a acercarte sin tener todo resuelto?"
+    },
+    "after": {
+      "id": "dilemas-067",
+      "deck": "dilemas",
+      "level": 4,
+      "type": "Dilema",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Ante un desacuerdo sin resolver, ¿preferirías tomar distancia o retomar la conversación más adelante? ¿De qué dependería?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "momentos-017",
+    "before": {
+      "id": "momentos-017",
+      "deck": "momentos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "¿Qué ausencia o presencia te ha enseñado a valorar estas fechas, si quieres compartirlo?"
+    },
+    "after": {
+      "id": "momentos-017",
+      "deck": "momentos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "Si estas fechas te recuerdan a alguien que extrañas, puedes contar un detalle bonito o elegir pasar."
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "momentos-056",
+    "before": {
+      "id": "momentos-056",
+      "deck": "momentos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "¿Qué recuerdo de alguien que extrañas te gustaría honrar con cariño?"
+    },
+    "after": {
+      "id": "momentos-056",
+      "deck": "momentos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "Si te apetece recordar a alguien que extrañas, ¿qué costumbre suya te gustaría mencionar?"
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "fam-album-024",
+    "before": {
+      "id": "fam-album-024",
+      "deck": "fam-album",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué momento te recuerda que también hay belleza en etapas imperfectas?",
+      "construct": "Memoria compartida",
+      "dimension": "Narrar recuerdos y perspectivas",
+      "refs": [
+        "FIV08",
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre narrar recuerdos y perspectivas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-album-024",
+      "deck": "fam-album",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Hay algún detalle bonito de una etapa pasada que quieras recordar, sin necesidad de hablar de lo difícil?",
+      "construct": "Memoria compartida",
+      "dimension": "Narrar recuerdos y perspectivas",
+      "refs": [
+        "FIV08",
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre narrar recuerdos y perspectivas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "fam-sostiene-022",
+    "before": {
+      "id": "fam-sostiene-022",
+      "deck": "fam-sostiene",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué enseñanza de una etapa difícil no quisieras perder, si deseas hablar de ella?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-sostiene-022",
+      "deck": "fam-sostiene",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "Si deseas hablar de una etapa difícil, ¿qué apoyo te habría hecho bien entonces?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "fam-sostiene-026",
+    "before": {
+      "id": "fam-sostiene-026",
+      "deck": "fam-sostiene",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué fortaleza has descubierto en alguien al verlo afrontar un imprevisto?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-sostiene-026",
+      "deck": "fam-sostiene",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "adult",
+      "text": "¿Qué gesto de cuidado has visto cuando alguien necesitaba ayuda?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Eliminar presuposiciones de superación, aprendizaje obligatorio o revelación dolorosa."
+  },
+  {
+    "id": "fam-raices-001",
+    "before": {
+      "id": "fam-raices-001",
+      "deck": "fam-raices",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿En qué lugar vivías cuando tenías mi edad?",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-raices-001",
+      "deck": "fam-raices",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Dónde vives ahora? Quienes quieran pueden contar dónde vivían cuando tenían tu edad.",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-raices-003",
+    "before": {
+      "id": "fam-raices-003",
+      "deck": "fam-raices",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué comida aprendiste a preparar de alguien querido?",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-raices-003",
+      "deck": "fam-raices",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué comida te gustaría aprender a preparar con alguien querido?",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-raices-005",
+    "before": {
+      "id": "fam-raices-005",
+      "deck": "fam-raices",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Cómo era la escuela de alguien mayor de nuestra familia?",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-raices-005",
+      "deck": "fam-raices",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Cómo imaginas que era la escuela antes? Quien la recuerde puede contar cómo era.",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-raices-007",
+    "before": {
+      "id": "fam-raices-007",
+      "deck": "fam-raices",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué canción escuchaban en casa hace muchos años?",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-raices-007",
+      "deck": "fam-raices",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué canción se escucha en tu casa? Alguien mayor puede compartir una de su infancia.",
+      "construct": "Identidad narrativa",
+      "dimension": "Historias entre generaciones",
+      "refs": [
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre historias entre generaciones.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-infancia-001",
+    "before": {
+      "id": "fam-infancia-001",
+      "deck": "fam-infancia",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué juguete te gustaba usar una y otra vez?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-infancia-001",
+      "deck": "fam-infancia",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Con qué juguete te gusta o te gustaba jugar una y otra vez?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-infancia-003",
+    "before": {
+      "id": "fam-infancia-003",
+      "deck": "fam-infancia",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué merienda te encantaba cuando eras pequeño o pequeña?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-infancia-003",
+      "deck": "fam-infancia",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué merienda te gusta o te gustaba mucho de pequeño?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-infancia-006",
+    "before": {
+      "id": "fam-infancia-006",
+      "deck": "fam-infancia",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué cuento te gustaba escuchar antes de dormir?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-infancia-006",
+      "deck": "fam-infancia",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué cuento te gusta escuchar o contar antes de dormir?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-infancia-007",
+    "before": {
+      "id": "fam-infancia-007",
+      "deck": "fam-infancia",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué era lo más divertido de un día sin clases?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-infancia-007",
+      "deck": "fam-infancia",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué es lo más divertido de un día sin clases?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-infancia-008",
+    "before": {
+      "id": "fam-infancia-008",
+      "deck": "fam-infancia",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué prenda te encantaba usar aunque estuviera viejita?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-infancia-008",
+      "deck": "fam-infancia",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Tienes o recuerdas una prenda que te encantaba usar?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-infancia-009",
+    "before": {
+      "id": "fam-infancia-009",
+      "deck": "fam-infancia",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué animal te gustaba imitar cuando eras pequeño?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-infancia-009",
+      "deck": "fam-infancia",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué animal te divierte imitar?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-infancia-011",
+    "before": {
+      "id": "fam-infancia-011",
+      "deck": "fam-infancia",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué creías de niño que ahora te parece muy gracioso?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-infancia-011",
+      "deck": "fam-infancia",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué idea curiosa tenías antes y después descubriste que era diferente?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-infancia-020",
+    "before": {
+      "id": "fam-infancia-020",
+      "deck": "fam-infancia",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué recuerdo de una tarde en casa contarías a alguien más joven?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-infancia-020",
+      "deck": "fam-infancia",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué recuerdo de una tarde en casa te gustaría contar a alguien de otra edad?",
+      "construct": "Memoria autobiográfica",
+      "dimension": "Evocar experiencias concretas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre evocar experiencias concretas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-album-011",
+    "before": {
+      "id": "fam-album-011",
+      "deck": "fam-album",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué momento recuerdas diferente de como lo cuenta otra persona?",
+      "construct": "Memoria compartida",
+      "dimension": "Narrar recuerdos y perspectivas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre narrar recuerdos y perspectivas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-album-011",
+      "deck": "fam-album",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Hay un momento que tú recuerdes de manera distinta a otra persona?",
+      "construct": "Memoria compartida",
+      "dimension": "Narrar recuerdos y perspectivas",
+      "refs": [
+        "FIV08"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre narrar recuerdos y perspectivas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-legado-010",
+    "before": {
+      "id": "fam-legado-010",
+      "deck": "fam-legado",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué plan te gustaría repetir cuando seas mayor?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-legado-010",
+      "deck": "fam-legado",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué plan te gustaría repetir dentro de unos años?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-generaciones-010",
+    "before": {
+      "id": "fam-generaciones-010",
+      "deck": "fam-generaciones",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué podríamos aprender unos de otros esta tarde?",
+      "construct": "Apertura conversacional",
+      "dimension": "Escuchar perspectivas distintas",
+      "refs": [
+        "KOE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre escuchar perspectivas distintas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-generaciones-010",
+      "deck": "fam-generaciones",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "Enseñen, si quieren, una palabra, un juego o un truco sencillo que otra persona no conozca.",
+      "construct": "Apertura conversacional",
+      "dimension": "Escuchar perspectivas distintas",
+      "refs": [
+        "KOE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre escuchar perspectivas distintas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-sostiene-006",
+    "before": {
+      "id": "fam-sostiene-006",
+      "deck": "fam-sostiene",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué persona te ha ayudado a encontrar una cosa perdida?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-sostiene-006",
+      "deck": "fam-sostiene",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Cómo te gusta que te ayuden cuando no encuentras algo?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-sostiene-007",
+    "before": {
+      "id": "fam-sostiene-007",
+      "deck": "fam-sostiene",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué aprendiste cuando una torre o dibujo no salió como esperabas?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-sostiene-007",
+      "deck": "fam-sostiene",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "Cuando un dibujo o una construcción no sale como querías, ¿qué te gustaría intentar después?",
+      "construct": "Recursos familiares",
+      "dimension": "Apoyo, adaptación y cooperación",
+      "refs": [
+        "WAL"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre apoyo, adaptación y cooperación.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-querernos-005",
+    "before": {
+      "id": "fam-querernos-005",
+      "deck": "fam-querernos",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué favor pequeño podrías hacer sin que nadie te lo pida?",
+      "construct": "Rituales de pertenencia",
+      "dimension": "Reconocimiento y conexión cotidiana",
+      "refs": [
+        "FIE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre reconocimiento y conexión cotidiana.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-querernos-005",
+      "deck": "fam-querernos",
+      "level": 1,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Qué gesto amable te gustaría hacer por alguien cuando tengas ganas?",
+      "construct": "Rituales de pertenencia",
+      "dimension": "Reconocimiento y conexión cotidiana",
+      "refs": [
+        "FIE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre reconocimiento y conexión cotidiana.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "fam-diferente-007",
+    "before": {
+      "id": "fam-diferente-007",
+      "deck": "fam-diferente",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Cómo puedes avisar que prefieres no recibir un abrazo?",
+      "construct": "Comunicación abierta",
+      "dimension": "Autonomía, escucha y acuerdos",
+      "refs": [
+        "KOE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre autonomía, escucha y acuerdos.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-diferente-007",
+      "deck": "fam-diferente",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Cómo puedes decir que no quieres un abrazo? Los demás pueden practicar responder «está bien».",
+      "construct": "Comunicación abierta",
+      "dimension": "Autonomía, escucha y acuerdos",
+      "refs": [
+        "KOE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre autonomía, escucha y acuerdos.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Ajuste intergeneracional: permitir responder desde la edad actual, sin asumir experiencias."
+  },
+  {
+    "id": "humor-048",
+    "before": {
+      "id": "humor-048",
+      "deck": "humor",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué mensaje enviaste al chat equivocado que ahora puedes contar?"
+    },
+    "after": {
+      "id": "humor-048",
+      "deck": "humor",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuenta, si quieres, una confusión de chat sin leer mensajes reales ni identificar a otras personas."
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "humor-068",
+    "before": {
+      "id": "humor-068",
+      "deck": "humor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué historia graciosa de alguien aquí te gustaría volver a escuchar con su permiso?"
+    },
+    "after": {
+      "id": "humor-068",
+      "deck": "humor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué anécdota propia te gustaría volver a contar porque hizo reír al grupo?"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "retos-017",
+    "before": {
+      "id": "retos-017",
+      "deck": "retos",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Propón una foto divertida; solo participen quienes quieran aparecer y no la compartan sin permiso."
+    },
+    "after": {
+      "id": "retos-017",
+      "deck": "retos",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventen una pose para una foto imaginaria. No hace falta usar la cámara."
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "retos-020",
+    "before": {
+      "id": "retos-020",
+      "deck": "retos",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Hazle a alguien una pregunta que nunca le hayas hecho, respetando su derecho a pasar."
+    },
+    "after": {
+      "id": "retos-020",
+      "deck": "retos",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Propón una pregunta ligera a quien quiera recibirla; puede elegir pasar."
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "retos-041",
+    "before": {
+      "id": "retos-041",
+      "deck": "retos",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cada persona describe una anécdota graciosa en diez palabras; después cuéntenla completa."
+    },
+    "after": {
+      "id": "retos-041",
+      "deck": "retos",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Quien quiera, resume una anécdota graciosa en diez palabras. Los demás pueden preguntar por un detalle."
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "retos-061",
+    "before": {
+      "id": "retos-061",
+      "deck": "retos",
+      "level": 4,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cada persona ofrece un cumplido sobre una acción concreta de alguien, sin comentar su aspecto."
+    },
+    "after": {
+      "id": "retos-061",
+      "deck": "retos",
+      "level": 4,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Ofrece un cumplido sobre una acción concreta a alguien que quiera recibirlo."
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "sinverguenza-001",
+    "before": {
+      "id": "sinverguenza-001",
+      "deck": "sinverguenza",
+      "level": 2,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Confiesa el mensaje de ligue más cursi que recuerdes, sin identificar a nadie.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-001",
+      "deck": "sinverguenza",
+      "level": 2,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si te apetece, inventa o recuerda un mensaje de ligue cursi, sin mostrar conversaciones ni identificar a nadie.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "sinverguenza-047",
+    "before": {
+      "id": "sinverguenza-047",
+      "deck": "sinverguenza",
+      "level": 3,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué mensaje coqueto habrías querido revisar una segunda vez antes de enviar?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-047",
+      "deck": "sinverguenza",
+      "level": 3,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventa una versión cómica de un mensaje coqueto que alguien podría lamentar haber enviado.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "sinverguenza-052",
+    "before": {
+      "id": "sinverguenza-052",
+      "deck": "sinverguenza",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué señal interpretaste mal y después te dio risa?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-052",
+      "deck": "sinverguenza",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cómo resolverías con humor un malentendido romántico sin dar por hecho el interés de nadie?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "sinverguenza-060",
+    "before": {
+      "id": "sinverguenza-060",
+      "deck": "sinverguenza",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué teoría disparatada inventaste para explicar por qué alguien no contestaba?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-060",
+      "deck": "sinverguenza",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Cuál sería la explicación más absurda de que un personaje ficticio tarde en responder un mensaje?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "verdad-018",
+    "before": {
+      "id": "verdad-018",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Si alguien acepta, mantengan contacto visual diez segundos y después cuenten si les dio risa.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "after": {
+      "id": "verdad-018",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Si otra persona acepta expresamente, intercambien una mirada breve; cualquiera puede detenerse. También pueden inventar una escena ficticia.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "verdad-019",
+    "before": {
+      "id": "verdad-019",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Haz un cumplido coqueto a alguien que quiera recibirlo, sin comentarios sobre su cuerpo.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "after": {
+      "id": "verdad-019",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Si alguien quiere recibirlo, dile un cumplido coqueto sobre su estilo o personalidad; si no, inventa uno para un personaje.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "verdad-028",
+    "before": {
+      "id": "verdad-028",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Cada integrante de la pareja puede elegir un gesto de cariño no sexual que quiera recibir; el otro puede aceptar o pasar.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "after": {
+      "id": "verdad-028",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Si ambos quieren, cada quien puede nombrar un gesto de cariño no sexual que disfruta. No hace falta realizarlo.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "verdad-045",
+    "before": {
+      "id": "verdad-045",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuenta una anécdota coqueta que puedas compartir sin exponer a terceros.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "verdad-045",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuenta una anécdota coqueta propia, real o inventada, sin datos que identifiquen a terceros.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "verdad-052",
+    "before": {
+      "id": "verdad-052",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Si alguien acepta, intercambien un cumplido sincero sobre sus cualidades.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "after": {
+      "id": "verdad-052",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Si alguien acepta recibir un cumplido, reconozcan una cualidad sin comparaciones. También pueden pasar.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "puertacerrada-017",
+    "before": {
+      "id": "puertacerrada-017",
+      "deck": "puertacerrada",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "adultTier": 3,
+      "adultContext": "couple",
+      "construct": "Imaginación y privacidad",
+      "refs": [
+        "FANT24",
+        "AUTSEX",
+        "SEX"
+      ],
+      "text": "¿Qué diferencia hay para ti entre una fantasía privada y algo que quisieras conversar en pareja?"
+    },
+    "after": {
+      "id": "puertacerrada-017",
+      "deck": "puertacerrada",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "adultTier": 3,
+      "adultContext": "couple",
+      "construct": "Imaginación y privacidad",
+      "refs": [
+        "FANT24",
+        "AUTSEX",
+        "SEX"
+      ],
+      "text": "¿Cómo distingues una fantasía que prefieres guardar para ti de una que elegirías conversar en pareja?"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "puertacerrada-025",
+    "before": {
+      "id": "puertacerrada-025",
+      "deck": "puertacerrada",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "adultTier": 3,
+      "adultContext": "couple",
+      "construct": "Comunicación íntima",
+      "refs": [
+        "SEX",
+        "RESP23",
+        "AUTSEX"
+      ],
+      "text": "¿Qué conversación sobre nuestra vida sexual has pospuesto porque no encontrabas las palabras?"
+    },
+    "after": {
+      "id": "puertacerrada-025",
+      "deck": "puertacerrada",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "adultTier": 3,
+      "adultContext": "couple",
+      "construct": "Comunicación íntima",
+      "refs": [
+        "SEX",
+        "RESP23",
+        "AUTSEX"
+      ],
+      "text": "¿Hay algún tema de sexualidad que quisieras conversar algún día, sin obligación de mencionarlo ahora?"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "puertacerrada-029",
+    "before": {
+      "id": "puertacerrada-029",
+      "deck": "puertacerrada",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "adultTier": 3,
+      "adultContext": "couple",
+      "construct": "Comunicación íntima",
+      "refs": [
+        "SEX",
+        "RESP23",
+        "AUTSEX"
+      ],
+      "text": "¿Qué diferencia hay para ti entre complacer por gusto y hacerlo por compromiso?"
+    },
+    "after": {
+      "id": "puertacerrada-029",
+      "deck": "puertacerrada",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "adultTier": 3,
+      "adultContext": "couple",
+      "construct": "Comunicación íntima",
+      "refs": [
+        "SEX",
+        "RESP23",
+        "AUTSEX"
+      ],
+      "text": "¿Cómo distingues una elección que haces con gusto de una que sientes que debes hacer por compromiso?"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "puertacerrada-035",
+    "before": {
+      "id": "puertacerrada-035",
+      "deck": "puertacerrada",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "adultTier": 3,
+      "adultContext": "couple",
+      "construct": "Autonomía y confianza",
+      "refs": [
+        "AUTSEX",
+        "RESP23",
+        "DIFF24"
+      ],
+      "text": "¿Qué diferencia encuentras entre una invitación y una expectativa que pesa?"
+    },
+    "after": {
+      "id": "puertacerrada-035",
+      "deck": "puertacerrada",
+      "level": 5,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "adultTier": 3,
+      "adultContext": "couple",
+      "construct": "Autonomía y confianza",
+      "refs": [
+        "AUTSEX",
+        "RESP23",
+        "DIFF24"
+      ],
+      "text": "¿Qué frase podríamos acordar para detener una conversación íntima de inmediato, sin dar explicaciones?"
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "fam-legado-014",
+    "before": {
+      "id": "fam-legado-014",
+      "deck": "fam-legado",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué conocimiento de tu familia te gustaría registrar en un audio o cuaderno?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-legado-014",
+      "deck": "fam-legado",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "teen",
+      "text": "¿Qué conocimiento familiar te gustaría conservar por escrito o en un audio, solo si quienes participan dan permiso?",
+      "construct": "Continuidad y significado",
+      "dimension": "Valores elegidos y tradiciones futuras",
+      "refs": [
+        "FIE",
+        "FIV11"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre valores elegidos y tradiciones futuras.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Privacidad, consentimiento específico y alternativas de participación."
+  },
+  {
+    "id": "vulnerabilidad-047",
+    "before": {
+      "id": "vulnerabilidad-047",
+      "deck": "vulnerabilidad",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Sin tener que contar un recuerdo difícil, ¿cómo te gustaría que alguien te escuchara si decidieras hablar de él?"
+    },
+    "after": {
+      "id": "vulnerabilidad-047",
+      "deck": "vulnerabilidad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Sin tener que contar un recuerdo difícil, ¿cómo te gustaría que alguien te escuchara si decidieras hablar de él?"
+    },
+    "reason": "Aumentar nivel por sensibilidad emocional."
+  },
+  {
+    "id": "recuerdos-053",
+    "before": {
+      "id": "recuerdos-053",
+      "deck": "recuerdos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si te apetece, recuerda un gesto amable que recibiste durante un día triste."
+    },
+    "after": {
+      "id": "recuerdos-053",
+      "deck": "recuerdos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Si te apetece, recuerda un gesto amable que recibiste durante un día triste."
+    },
+    "reason": "Aumentar nivel por tristeza."
+  },
+  {
+    "id": "momentos-017",
+    "before": {
+      "id": "momentos-017",
+      "deck": "momentos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "Si estas fechas te recuerdan a alguien que extrañas, puedes contar un detalle bonito o elegir pasar."
+    },
+    "after": {
+      "id": "momentos-017",
+      "deck": "momentos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "Si estas fechas te recuerdan a alguien que extrañas, puedes contar un detalle bonito o elegir pasar."
+    },
+    "reason": "Duelo y ausencias no deben aparecer en nivel 3."
+  },
+  {
+    "id": "momentos-056",
+    "before": {
+      "id": "momentos-056",
+      "deck": "momentos",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "Si te apetece recordar a alguien que extrañas, ¿qué costumbre suya te gustaría mencionar?"
+    },
+    "after": {
+      "id": "momentos-056",
+      "deck": "momentos",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "navidad",
+      "text": "Si te apetece recordar a alguien que extrañas, ¿qué costumbre suya te gustaría mencionar?"
+    },
+    "reason": "Duelo y ausencias no deben aparecer en nivel 3."
+  },
+  {
+    "id": "retos-026",
+    "before": {
+      "id": "retos-026",
+      "deck": "retos",
+      "level": 3,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Propón una cita nueva y escucha cómo la adaptaría tu pareja."
+    },
+    "after": {
+      "id": "retos-026",
+      "deck": "retos",
+      "level": 3,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Propón una cita nueva y escucha cómo la adaptaría tu pareja."
+    },
+    "reason": "Pregunta dirigida a pareja."
+  },
+  {
+    "id": "futuro-022",
+    "before": {
+      "id": "futuro-022",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué experiencia te gustaría que planeáramos como pareja?"
+    },
+    "after": {
+      "id": "futuro-022",
+      "deck": "futuro",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué experiencia te gustaría que planeáramos como pareja?"
+    },
+    "reason": "Pregunta dirigida a pareja."
+  },
+  {
+    "id": "futuro-029",
+    "before": {
+      "id": "futuro-029",
+      "deck": "futuro",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué sueño individual te gustaría que yo apoyara mejor?"
+    },
+    "after": {
+      "id": "futuro-029",
+      "deck": "futuro",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué sueño individual te gustaría que yo apoyara mejor?"
+    },
+    "reason": "Pregunta dirigida a pareja."
+  },
+  {
+    "id": "amor-012",
+    "before": {
+      "id": "amor-012",
+      "deck": "amor",
+      "level": 2,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Dile a tu pareja tres cosas concretas que aprecias de su compañía."
+    },
+    "after": {
+      "id": "amor-012",
+      "deck": "amor",
+      "level": 2,
+      "type": "Reto",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Dile a tu pareja tres cosas concretas que aprecias de su compañía."
+    },
+    "reason": "Reto dirigido a pareja."
+  },
+  {
+    "id": "amor-059",
+    "before": {
+      "id": "amor-059",
+      "deck": "amor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué hacemos bien al resolver desacuerdos?"
+    },
+    "after": {
+      "id": "amor-059",
+      "deck": "amor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué hacemos bien al resolver desacuerdos?"
+    },
+    "reason": "Desacuerdos de una pareja concreta."
+  },
+  {
+    "id": "amor-060",
+    "before": {
+      "id": "amor-060",
+      "deck": "amor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué pequeña costumbre podríamos comenzar para sentirnos cercanos?"
+    },
+    "after": {
+      "id": "amor-060",
+      "deck": "amor",
+      "level": 3,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué pequeña costumbre podríamos comenzar para sentirnos cercanos?"
+    },
+    "reason": "Propuesta para el vínculo de pareja."
+  },
+  {
+    "id": "amor-064",
+    "before": {
+      "id": "amor-064",
+      "deck": "amor",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué cambio en nuestra manera de comunicarnos agradecerías?"
+    },
+    "after": {
+      "id": "amor-064",
+      "deck": "amor",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué cambio en nuestra manera de comunicarnos agradecerías?"
+    },
+    "reason": "Comunicación de la pareja presente."
+  },
+  {
+    "id": "amor-069",
+    "before": {
+      "id": "amor-069",
+      "deck": "amor",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Cómo podríamos expresar más cariño en días difíciles?"
+    },
+    "after": {
+      "id": "amor-069",
+      "deck": "amor",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Cómo podríamos expresar más cariño en días difíciles?"
+    },
+    "reason": "Propuesta para el vínculo de pareja."
+  },
+  {
+    "id": "dilemas-020",
+    "before": {
+      "id": "dilemas-020",
+      "deck": "dilemas",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventa un dilema imposible y deja que el grupo lo resuelva."
+    },
+    "after": {
+      "id": "dilemas-020",
+      "deck": "dilemas",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventa un dilema imposible y deja que el grupo lo resuelva."
+    },
+    "reason": "Es una actividad creativa, no una elección binaria."
+  },
+  {
+    "id": "sinverguenza-038",
+    "before": {
+      "id": "sinverguenza-038",
+      "deck": "sinverguenza",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventa el nombre de una agencia ficticia que arregle citas desastrosas.",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-038",
+      "deck": "sinverguenza",
+      "level": 2,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventa el nombre de una agencia ficticia que arregle citas desastrosas.",
+      "adultTier": 1,
+      "adultContext": "group"
+    },
+    "reason": "Consigna creativa, no pregunta."
+  },
+  {
+    "id": "verdad-045",
+    "before": {
+      "id": "verdad-045",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuenta una anécdota coqueta propia, real o inventada, sin datos que identifiquen a terceros.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "verdad-045",
+      "deck": "verdad",
+      "level": 3,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cuenta una anécdota coqueta propia, real o inventada, sin datos que identifiquen a terceros.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Narración voluntaria, no reto."
+  },
+  {
+    "id": "verdad-054",
+    "before": {
+      "id": "verdad-054",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Reto",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cada quien describe la diferencia entre un coqueteo divertido y uno incómodo.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "verdad-054",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Pregunta",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Cada quien describe la diferencia entre un coqueteo divertido y uno incómodo.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "reason": "Reflexión y no ejecución."
+  },
+  {
+    "id": "fam-generaciones-010",
+    "before": {
+      "id": "fam-generaciones-010",
+      "deck": "fam-generaciones",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "Enseñen, si quieren, una palabra, un juego o un truco sencillo que otra persona no conozca.",
+      "construct": "Apertura conversacional",
+      "dimension": "Escuchar perspectivas distintas",
+      "refs": [
+        "KOE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre escuchar perspectivas distintas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-generaciones-010",
+      "deck": "fam-generaciones",
+      "level": 2,
+      "type": "Reto",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "Enseñen, si quieren, una palabra, un juego o un truco sencillo que otra persona no conozca.",
+      "construct": "Apertura conversacional",
+      "dimension": "Escuchar perspectivas distintas",
+      "refs": [
+        "KOE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre escuchar perspectivas distintas.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Dinámica participativa."
+  },
+  {
+    "id": "fam-diferente-007",
+    "before": {
+      "id": "fam-diferente-007",
+      "deck": "fam-diferente",
+      "level": 2,
+      "type": "Pregunta",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Cómo puedes decir que no quieres un abrazo? Los demás pueden practicar responder «está bien».",
+      "construct": "Comunicación abierta",
+      "dimension": "Autonomía, escucha y acuerdos",
+      "refs": [
+        "KOE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre autonomía, escucha y acuerdos.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "after": {
+      "id": "fam-diferente-007",
+      "deck": "fam-diferente",
+      "level": 2,
+      "type": "Reto",
+      "audience": "family",
+      "occasion": "all",
+      "band": "base",
+      "text": "¿Cómo puedes decir que no quieres un abrazo? Los demás pueden practicar responder «está bien».",
+      "construct": "Comunicación abierta",
+      "dimension": "Autonomía, escucha y acuerdos",
+      "refs": [
+        "KOE"
+      ],
+      "intent": "Abrir una conversación voluntaria sobre autonomía, escucha y acuerdos.",
+      "precaution": "Pasar siempre permitido; sin interpretar ni exigir respuestas."
+    },
+    "reason": "Práctica verbal voluntaria."
+  },
+  {
+    "id": "sinverguenza-047",
+    "before": {
+      "id": "sinverguenza-047",
+      "deck": "sinverguenza",
+      "level": 3,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "Inventa una versión cómica de un mensaje coqueto que alguien podría lamentar haber enviado.",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-047",
+      "deck": "sinverguenza",
+      "level": 3,
+      "type": "Confesión",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "Inventa una versión cómica de un mensaje coqueto que alguien podría lamentar haber enviado.",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Privacidad: mensaje íntimo y autorrevelación."
+  },
+  {
+    "id": "sinverguenza-056",
+    "before": {
+      "id": "sinverguenza-056",
+      "deck": "sinverguenza",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué escena de tu vida amorosa tendría música de circo?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-056",
+      "deck": "sinverguenza",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué escena de tu vida amorosa tendría música de circo?",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Relato de vida amorosa, exposición grupal innecesaria."
+  },
+  {
+    "id": "sinverguenza-062",
+    "before": {
+      "id": "sinverguenza-062",
+      "deck": "sinverguenza",
+      "level": 5,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué anécdota romántica te costó contar y ahora disfrutas narrar?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "sinverguenza-062",
+      "deck": "sinverguenza",
+      "level": 5,
+      "type": "Confesión",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué anécdota romántica te costó contar y ahora disfrutas narrar?",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Anécdota íntima que antes costaba contar."
+  },
+  {
+    "id": "verdad-023",
+    "before": {
+      "id": "verdad-023",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué es algo que te resulta atractivo pero que no esperabas que te gustara?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "verdad-023",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué es algo que te resulta atractivo pero que no esperabas que te gustara?",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Preferencias personales íntimas."
+  },
+  {
+    "id": "verdad-024",
+    "before": {
+      "id": "verdad-024",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué momento de coqueteo recuerdas por la complicidad y no por el resultado?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "verdad-024",
+      "deck": "verdad",
+      "level": 4,
+      "type": "Confesión",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué momento de coqueteo recuerdas por la complicidad y no por el resultado?",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Recuerdos románticos privados."
+  },
+  {
+    "id": "verdad-065",
+    "before": {
+      "id": "verdad-065",
+      "deck": "verdad",
+      "level": 5,
+      "type": "Confesión",
+      "audience": "all",
+      "occasion": "all",
+      "text": "¿Qué momento de cercanía recuerdas por la confianza que sentiste?",
+      "adultTier": 2,
+      "adultContext": "group"
+    },
+    "after": {
+      "id": "verdad-065",
+      "deck": "verdad",
+      "level": 5,
+      "type": "Confesión",
+      "audience": "couple",
+      "occasion": "all",
+      "text": "¿Qué momento de cercanía recuerdas por la confianza que sentiste?",
+      "adultTier": 2,
+      "adultContext": "couple"
+    },
+    "reason": "Recuerdos de cercanía privada."
+  },
+  {
+    "id": "cierre-014",
+    "before": {
+      "text": "¿Qué te sorprendió para bien de este encuentro?"
+    },
+    "after": {
+      "text": "¿Hubo algo que te sorprendiera en este encuentro, o algo que prefieras dejar para otra ocasión?"
+    },
+    "reason": "Cierre sin exigir gratitud ni experiencia positiva."
+  },
+  {
+    "id": "cierre-016",
+    "before": {
+      "text": "¿Qué hizo que este rato valiera la pena, incluso si hubo silencios?"
+    },
+    "after": {
+      "text": "¿Con qué sensación te vas, aunque haya sido un encuentro difícil o simplemente tranquilo?"
+    },
+    "reason": "Cierre sin exigir gratitud ni experiencia positiva."
+  },
+  {
+    "id": "cierre-018",
+    "before": {
+      "text": "¿Qué le deseas a cada persona que compartió este momento contigo?"
+    },
+    "after": {
+      "text": "Si quieres, comparte un buen deseo para alguien de aquí, o para ti."
+    },
+    "reason": "Cierre sin exigir gratitud ni experiencia positiva."
+  },
+  {
+    "id": "fam-cierre-001",
+    "before": {
+      "text": "¿Qué cosa bonita descubriste de alguien hoy?"
+    },
+    "after": {
+      "text": "¿Descubriste algo nuevo de alguien hoy? Si quieres, cuéntalo."
+    },
+    "reason": "Cierre sin exigir gratitud ni experiencia positiva."
+  },
+  {
+    "id": "fam-cierre-010",
+    "before": {
+      "text": "¿Qué recuerdo bonito podemos guardar de hoy?"
+    },
+    "after": {
+      "text": "¿Hay algún momento de hoy que quieras recordar? También puedes pasar."
+    },
+    "reason": "Cierre sin exigir gratitud ni experiencia positiva."
+  }
+]
