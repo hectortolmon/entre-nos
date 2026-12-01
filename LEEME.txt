@@ -1,4 +1,4 @@
-ENTRE NOS V1.0 — Vallarta / Navidad / Año Nuevo
+ENTRE NOS V2.0 — Reconectar / Navidad / Año Nuevo
 
 PUBLICACIÓN:
 1. Extrae el ZIP. Sube los archivos contenidos directamente a la raíz del repositorio, no el ZIP ni una carpeta que los contenga. Conserva los nombres.
