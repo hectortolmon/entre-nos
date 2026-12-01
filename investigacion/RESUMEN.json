@@ -8,7 +8,15 @@
     "especializada": 605,
     "ordinaria": 629
   },
-  "specific": 576,
-  "general": 734,
-  "sources": 30
+  "specific": 591,
+  "general": 719,
+  "sources": 30,
+  "adultReview": {
+    "consent": 41,
+    "intimate": 36,
+    "gratitude": 7,
+    "play": 81,
+    "flirt": 45
+  },
+  "revisedAdult": 4
 }
