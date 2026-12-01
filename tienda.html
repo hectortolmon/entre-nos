@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e0a14">
+<meta name="description" content="SinGuion Atelier: descubre el juego gratuito y las ediciones especiales. Tienda en preparación.">
+<title>Ediciones · SinGuion Atelier</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=405">
+<link rel="stylesheet" href="tienda.css?v=1">
+<script defer src="commerce-config.js?v=1"></script>
+<script defer src="tienda.js?v=1"></script>
+</head>
+<body>
+<main class="shell shop-shell">
+<header class="shop-top">
+<a href="./" class="shop-brand" aria-label="Volver a SinGuion"><img src="icon.svg" alt="" width="38" height="38"> <span>SIN✧GUION <small>ATELIER</small></span></a>
+<a class="shop-back" href="./">← Volver al juego</a>
+</header>
+<section class="shop-hero">
+<p class="eyebrow">THE ART OF HUMAN CONNECTION · EDICIONES</p>
+<h1>La mejor noche <em>no necesita guion.</em></h1>
+<p>Empieza gratis. Elige tus experiencias favoritas. Sin mensualidades ni renovaciones automáticas.</p>
+<div class="shop-status" id="shopStatus" role="status" aria-live="polite">La tienda está en preparación. Aún no aceptamos pagos.</div>
+</section>
+<section class="shop-grid" aria-label="Ediciones disponibles y previstas">
+<article class="shop-card">
+<div class="eyebrow">EMPIEZA AQUÍ</div><h2>Primera conexión</h2>
+<div class="shop-price">Gratis</div>
+<p>Descubre las reglas y prueba el juego con una primera selección de cartas.</p>
+<a class="shop-action" href="./">Jugar ahora ↗</a>
+</article>
+<article class="shop-card highlighted">
+<div class="eyebrow">COMPRA ÚNICA · PROPUESTA</div><h2>SinGuion Completo</h2>
+<div class="shop-price">$99 <small>MXN</small></div>
+<p>Acceso al contenido principal de la edición de lanzamiento. La selección definitiva de mazos se publicará antes de venderlo.</p>
+<button type="button" class="shop-action" data-sku="core" disabled>Disponible próximamente</button>
+</article>
+<article class="shop-card">
+<div class="eyebrow">EDICIONES ADICIONALES · PROPUESTA</div><h2>Expansiones</h2>
+<div class="shop-price">$39 <small>MXN · desde</small></div>
+<p>Paquetes independientes. Su catálogo y disponibilidad dependerán de la revisión de contenido y del procesador de pago.</p>
+<button type="button" class="shop-action" data-sku="expansion_01" disabled>Por definir</button>
+</article>
+<article class="shop-card">
+<div class="eyebrow">PAQUETE · PROPUESTA</div><h2>Pase Total</h2>
+<div class="shop-price">$149 <small>MXN</small></div>
+<p>Paquete de lanzamiento con contenido especificado antes de habilitar la venta. No incluye automáticamente futuras expansiones.</p>
+<button type="button" class="shop-action" data-sku="launch_pass" disabled>Disponible próximamente</button>
+</article>
+</section>
+<section class="shop-account" aria-labelledby="accountTitle">
+<div>
+<p class="eyebrow">MIS COMPRAS</p>
+<h2 id="accountTitle">Tus experiencias, en tu cuenta.</h2>
+<p>Cuando habilitemos la tienda, podrás acceder con tu correo y recuperar los mazos adquiridos en otro dispositivo.</p>
+</div>
+<form id="shopLogin" autocomplete="on">
+<label for="shopEmail">Correo electrónico</label>
+<input id="shopEmail" name="email" autocomplete="email" type="email" required placeholder="tu@correo.com" disabled>
+<button id="shopLoginButton" class="shop-action" type="submit" disabled>Acceder con enlace seguro</button>
+</form>
+<p class="shop-message" id="shopAccountStatus" role="status" aria-live="polite">Inicio de sesión desactivado durante la preparación.</p>
+<button id="shopLogout" type="button" class="shop-link" hidden>Cerrar sesión</button>
+</section>
+<section class="shop-notes">
+<h2>Una compra, sin sorpresas.</h2>
+<p>El acceso se activará únicamente cuando el servidor confirme un pago aprobado. No pedimos ni guardamos números de tarjeta. Puedes revisar las <a href="terminos.html">condiciones del juego</a> y el <a href="privacidad.html">aviso actual de privacidad</a>; ambos deberán actualizarse para la venta comercial antes de activar compras.</p>
+<p>Las expansiones 18+ permanecen sujetas a revisión y autorización expresa del proveedor de pagos. La compra no modifica las reglas de consentimiento del juego.</p>
+</section>
+<footer>SinGuion Atelier · Versión comercial en desarrollo · Sin cobros habilitados.</footer>
+</main>
+</body></html>
