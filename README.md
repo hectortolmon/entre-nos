@@ -31,3 +31,7 @@ Guía inicial opcional de cinco pasos con carta de demostración, botón para om
 ## Identidad y arranque · revisión 408
 
 Nombre explícito de aplicación y Apple Web App, metadatos de SinGuion, manifiesto e iconos versionados, caché sincronizada con todos los recursos actualmente referenciados y actualizador que verifica la revisión. La URL histórica y claves locales se conservan para no romper enlaces ni partidas. La interfaz instalada puede necesitar renovación del acceso directo por parte del sistema operativo. No se ha cambiado el repositorio ni el dominio.
+
+## Corrección real de iconos · revisión 409
+
+Los tres PNG anteriores contenían el logotipo ENTRE NOS. Se sustituyeron por rasterizaciones del emblema vectorial existente de SinGuion (gradientes aproximados, sin cambio del SVG). Se publican también con nombres nuevos, incluida variante maskable con margen seguro. Se conserva el ID del manifiesto, el origen y las claves de partidas. El sistema operativo puede conservar iconos instalados hasta renovar el acceso directo. No se afirma verificación en dispositivo físico.
