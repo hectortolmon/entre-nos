@@ -79,6 +79,13 @@ if (!bucket) {
 }
 if (!bucket || bucket.name!==bucketName) throw Error('Bucket R2 inesperado.');
 report('✅ R2 encontrado o creado ('+bucketName+').');
+// Fail closed if an already-existing bucket is public. Do not revoke any
+// previously configured domain without the account owner's explicit request.
+const managed=await api('GET',root+'/r2/buckets/'+bucketName+'/domains/managed');
+const custom=await api('GET',root+'/r2/buckets/'+bucketName+'/domains/custom');
+if(managed?.enabled===true || (custom?.domains||[]).some(d=>d.enabled===true))
+  throw Error('R2 YA ES PUBLICO: dominio r2.dev o dominio personalizado habilitado. No se vinculara contenido premium.');
+report('🔒 Confirmado por Cloudflare: R2 sin acceso público por dominios.');
 // Preserve other existing binding entries, never touch any secret or payment flags.
 const current=pages.deployment_configs?.production||{};
 const d1map={...(current.d1_databases||{}), DB:{id:db.uuid}};
