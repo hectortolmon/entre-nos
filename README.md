@@ -19,3 +19,7 @@ Consulta [el informe RC1](investigacion/SIGNATURE-V40-RC1.md) y [el protocolo de
 ## V4.0 RC3 — Atelier Studio
 
 [Informe y auditoría](investigacion/ATELIER-V40-RC3.md). Nuevo Atelier independiente: A solas, Deck Studio, Play Lab, tutorial, instalación, ambiente sonoro y opción EN para el Atelier. Los bancos principales permanecen intactos. RC3 es un candidato pendiente de pruebas reales y protección de marca.
+
+## V4.0 RC4 — Content & Intelligence
+
+[Auditoría de similitud](investigacion/SIMILITUD-V40-RC4.csv). El motor evita, cuando hay alternativas, pares léxicamente similares durante las cinco cartas anteriores; conserva los filtros de contexto y la intensidad máxima. Se refuerza la validación de partidas guardadas. No se eliminaron cartas ni se afirma validación semántica humana.
