@@ -46,3 +46,10 @@
 .special-settings h3{font:600 14px/1.5 Manrope,sans-serif;color:#f5e3c4;margin:18px 0 8px}.special-settings .chips{flex-wrap:wrap}#energySettings[hidden]{display:none!important}
 
 @media(max-width:420px){.actions{gap:8px}.actions button{min-width:0;white-space:normal;overflow-wrap:anywhere}.gamehead .textbtn{white-space:normal}}.special-settings .hint{line-height:1.6}
+
+/* V4.0 RC2 — cover in normal grid flow; no overlap with headline. */
+.cover-art{--cover-w:clamp(102px,21vw,170px);display:grid;grid-template:1fr / 1fr;place-items:center;position:relative;height:auto;min-height:calc(var(--cover-w)*1.95 + 24px);padding:20px 0 28px;margin:0 auto 18px;overflow:visible;isolation:isolate}
+.cover-art .cover-card{grid-area:1/1;position:relative;inset:auto;width:var(--cover-w);min-width:0;aspect-ratio:.69;max-height:none}
+.cover-art .left{transform:translateX(-40%) rotate(-18deg);z-index:0}.cover-art .right{transform:translateX(40%) rotate(18deg);z-index:1}.cover-art .front{z-index:2}
+.welcome h1{line-height:1.08;padding:0 .08em .08em;overflow-wrap:break-word}.welcome>.eyebrow{margin-top:6px;letter-spacing:.11em}.welcome .quick-choice{width:100%;max-width:420px;margin:18px auto 0}.quick-choice .wide{margin-top:8px}.top{flex-wrap:wrap}.status{flex:0 1 auto;max-width:100%;overflow-wrap:anywhere}.tile,.deck,.chip,.actions button{min-width:0;overflow-wrap:anywhere}.tiles,.deckgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.deck>span:last-child{min-width:0}.playing .between{flex-wrap:wrap}.playing .tag{white-space:normal}.textbtn{min-height:44px}.playing h2{line-height:1.17}.shell>section:focus{outline:none}.shell>section:focus-visible{outline:2px solid #e3a47f;outline-offset:4px}
+@media(min-width:768px){.deckgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:480px){.welcome h1{font-size:clamp(37px,10.8vw,55px)}.welcome{padding-top:18px}.cover-art{min-height:calc(var(--cover-w)*1.95 + 24px)}.playing h2{font-size:clamp(25px,7.6vw,38px)}.actions .primary,.actions .secondary{flex:1 1 auto}}@media(max-width:350px){.deckgrid,.tiles{grid-template-columns:1fr}.cover-art{--cover-w:100px}.top{gap:8px}.status{font-size:11px}}
