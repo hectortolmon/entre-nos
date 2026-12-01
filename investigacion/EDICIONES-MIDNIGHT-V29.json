@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mid-chispa-018",
+    "before": "Si quieres, cuenta una conversación que te hizo cambiar una primera impresión.",
+    "after": "Si quieres, cuenta una conversación que te hizo cambiar una primera impresión, sin identificar a nadie.",
+    "comment": "Revisión editorial de privacidad, no presuposiciones y variedad."
+  },
+  {
+    "id": "mid-confesiones-022",
+    "before": "¿Has cambiado de opinión sobre exclusividad? Comparte solo lo que quieras.",
+    "after": "¿Qué significa exclusividad para ti, si quieres hablar del tema? No es necesario revelar tus acuerdos actuales.",
+    "comment": "Revisión editorial de privacidad, no presuposiciones y variedad."
+  },
+  {
+    "id": "mid-confesiones-024",
+    "before": "¿Qué tema de sexualidad te resulta más fácil conversar hoy que antes?",
+    "after": "¿Qué tema de sexualidad te gustaría que pudiera conversarse con naturalidad, sin contar tu propia experiencia?",
+    "comment": "Revisión editorial de privacidad, no presuposiciones y variedad."
+  },
+  {
+    "id": "mid-caos-026",
+    "before": "Describe con metáforas gastronómicas la química entre dos personajes de una comedia.",
+    "after": "Inventa el titular de una columna de consejos sobre citas cuyo mensaje sea que nadie tiene que interpretar señales confusas.",
+    "comment": "Revisión editorial de privacidad, no presuposiciones y variedad."
+  },
+  {
+    "id": "mid-bajollave-018",
+    "before": "¿Qué te gustaría que se entendiera de las distintas maneras de sentir atracción?",
+    "after": "¿Qué suposición sobre la orientación o las preferencias de otra persona preferirías que nunca se hiciera?",
+    "comment": "Revisión editorial de privacidad, no presuposiciones y variedad."
+  },
+  {
+    "id": "mid-retos-023",
+    "before": "Inventen una historia de misterio donde el secreto final sea que todos fueron a la fiesta por los postres.",
+    "after": "Inventen una historia de una noche de fiesta que cambia de rumbo tres veces, cada persona aporta un giro que no involucre a alguien real.",
+    "comment": "Revisión editorial de privacidad, no presuposiciones y variedad."
+  }
+]

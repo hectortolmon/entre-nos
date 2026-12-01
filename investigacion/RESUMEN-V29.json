@@ -1,0 +1,30 @@
+{
+  "total": 1570,
+  "playable": 1530,
+  "closing": 40,
+  "decks": 32,
+  "midnight": {
+    "playable": 210,
+    "closing": 10,
+    "decks": 7,
+    "types": {
+      "Pregunta": 74,
+      "Dilema": 37,
+      "Reto": 64,
+      "Confesión": 35
+    },
+    "tiers": [
+      70,
+      140,
+      210
+    ],
+    "priority": {
+      "prioritaria": 95,
+      "especializada": 125,
+      "ordinaria": 0
+    },
+    "edited": 6
+  },
+  "newReferences": 13,
+  "existingLibrary": 1350
+}
