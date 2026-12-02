@@ -89,3 +89,30 @@
 #setup #compactWarning{color:#f0ccac;margin-top:9px}
 #setup .compact-options>summary{min-height:76px}
 @media(max-width:360px){#setup .compact-essential{padding:12px}#setup .compact-ready{padding:14px}}
+/* Quiet Play: keep attention on the current card. */
+#game .gamehead{flex-wrap:wrap;gap:6px 12px;margin:16px 0 10px}
+#game .gamehead button{min-height:44px}
+#game .responsive-game-controls>.actions:not(.minor){margin:12px 0;align-items:stretch}
+#game .responsive-game-controls>.actions:not(.minor) button{min-height:48px}
+#game .responsive-game-controls>.actions:not(.minor) #next{flex:2 1 110px}
+#game .responsive-game-controls>.actions:not(.minor) #skip{flex:1 1 100px}
+#game #prev{flex:0 0 48px}
+#game .quiet-tools{margin-top:10px;border:1px solid #92705855;border-radius:13px;padding:0 12px}
+#game .quiet-tools>summary,#game #sharedAnswers>summary{cursor:pointer;min-height:44px;padding:12px 0;color:#e7c19e;font-size:13px;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+#game .quiet-tools>summary::-webkit-details-marker,#game #sharedAnswers>summary::-webkit-details-marker{display:none}
+#game .quiet-tools>summary::after,#game #sharedAnswers>summary::after{content:"+";font-size:18px}
+#game .quiet-tools[open]>summary::after,#game #sharedAnswers[open]>summary::after{content:"−"}
+#game .quiet-tools[open]>.quiet-inner,#game #sharedAnswers[open]>.quiet-inner{animation:sg-quiet-enter 240ms ease-out both}
+#game .quiet-inner .rhythm-tools{margin:4px 0 10px}
+#game #sharedAnswers{padding:0 12px;margin:8px 0;background:transparent;border:1px solid #92705855;border-radius:13px}
+#game #sharedAnswers .quiet-inner{padding-bottom:10px}
+#game #sharedAnswers #answerProgress{font-size:12px}
+#game .quiet-tools>summary:focus-visible,#game #sharedAnswers>summary:focus-visible{outline:2px solid #e3b998}
+#game #finish{display:block;margin:6px auto;min-height:44px}
+#game[data-little="yes"] #playing h2{font-size:clamp(29px,6.8vw,48px);line-height:1.24;text-wrap:balance}
+#game[data-little="yes"] #playing .target{font-size:13px;letter-spacing:.04em;text-transform:none}
+#game[data-little="yes"] #playing{background:radial-gradient(ellipse at 50% 30%,#526048,#22291f 90%);border-color:#b9a87b}
+#game[data-little="yes"] #playing .symbol{color:#f1d8ad}
+@keyframes sg-quiet-enter{from{opacity:.4;translate:0 5px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){#game .quiet-tools *,#game #sharedAnswers *{animation:none!important;transition:none!important}}
+html[data-signature-motion="off"] #game .quiet-tools *,html[data-signature-motion="off"] #game #sharedAnswers *{animation:none!important;transition:none!important}
