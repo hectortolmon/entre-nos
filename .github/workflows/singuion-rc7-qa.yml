@@ -18,7 +18,7 @@ jobs:
           node-version: '22'
       - name: Static and simulated original checks
         run: |
-          node tests/atelier-rc3.cjs
+          node tests/atelier-release.cjs
           node tests/signature-art-live.cjs
           node tests/rc7-safety.cjs
       - name: Install browsers
