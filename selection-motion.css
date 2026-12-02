@@ -1,0 +1,18 @@
+/* Signature Selection — visible response, never a layout shift. */
+#setup button.tile,#setup button.chip,#setup button.deck,#setup button.mood-card,#welcome #welcomeWizard button,#welcome #wizardAge button,#welcome #wizardGroup button{transition:background-color 220ms ease,border-color 220ms ease,box-shadow 220ms ease,transform 140ms ease}
+#setup button.tile:active:not(:disabled),#setup button.chip:active:not(:disabled),#setup button.deck:active:not(:disabled),#setup button.mood-card:active:not(:disabled),#welcome #wizardAge button:active,#welcome #wizardGroup button:active{transform:scale(.975)}
+#setup button[data-sg-choice-feedback="selected"]{animation:sg-choice-confirm 460ms cubic-bezier(.2,.75,.25,1) both}
+#setup button[data-sg-choice-feedback="removed"]{animation:sg-choice-remove 260ms ease-out both}
+#setup button[data-sg-choice-feedback="selected"] .tileicon svg,#setup button[data-sg-choice-feedback="selected"] .deck-icon svg{animation:sg-emblem-confirm 460ms cubic-bezier(.2,.75,.25,1) both}
+#setup .compact-block[open]>.compact-body{animation:sg-open 280ms cubic-bezier(.2,.7,.2,1) both}
+#setup .compact-block>summary::after{transition:transform 200ms ease,color 200ms ease}
+#setup .compact-block[open]>summary::after{transform:rotate(180deg);color:#f3d4af}
+#setup [data-sg-summary-feedback="yes"]{animation:sg-summary-update 360ms ease-out both}
+#welcome [data-sg-panel-feedback="yes"],#setup[data-sg-panel-feedback="yes"]{animation:sg-open 340ms cubic-bezier(.2,.7,.2,1) both}
+@keyframes sg-choice-confirm{0%{transform:scale(.975);box-shadow:0 0 0 0 #e3a47f00}35%{transform:scale(1.012);box-shadow:0 0 0 2px #edbd96aa,inset 0 0 20px #edbd962b}100%{transform:scale(1);box-shadow:0 0 0 0 #e3a47f00}}
+@keyframes sg-choice-remove{0%{opacity:.72;transform:scale(.98)}100%{opacity:1;transform:scale(1)}}
+@keyframes sg-emblem-confirm{0%{opacity:.68;transform:scale(.96)}48%{opacity:1;transform:scale(1.085);filter:drop-shadow(0 0 7px #edbd9670)}100%{opacity:1;transform:scale(1)}}
+@keyframes sg-open{from{opacity:.28;translate:0 8px}to{opacity:1;translate:0 0}}
+@keyframes sg-summary-update{0%{opacity:.6}50%{color:#f6d5ac}100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){#setup *,#welcome *{animation:none!important;transition:none!important;transform:none!important;translate:none!important}}
+html[data-signature-motion="off"] #setup *,html[data-signature-motion="off"] #welcome *{animation:none!important;transition:none!important}
