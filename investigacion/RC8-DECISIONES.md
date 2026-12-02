@@ -27,3 +27,8 @@ El CSV registra metadatos existentes, no una revisión de cada texto. Los 32 ví
 
 ## Pendiente
 Homologar códigos, ampliar bibliografía de 2020–2026, revisar individualmente las cartas (especialmente menores y 18+), identificar contacto/proximidad/fantasía con revisión humana, aplicar y probar retiro de consentimiento a mitad de partida, nuevas mecánicas de escucha y respuesta libre, modo tranquilo, protocolo piloto y QA real. No publicar en main hasta revisar la rama candidata.
+
+## Revisión 428
+- Escucha Atelier: invitación opcional cada tercera posición si la carta es pregunta no adulta de profundidad ≥3; sin registros, turnos nuevos ni obligación de responder. Hipótesis de diseño por pilotar.
+- Peques: alternativa visible de respuesta verbal, gesto, señalamiento, dibujo imaginario o pasar. No añade cartas.
+- En retos adultos, «Solo conversar» sustituye el texto de la propuesta por una pregunta general sobre adaptación, sin registrar la elección. El control de retiro del acuerdo termina inmediatamente la partida sin cierre adulto; no verifica consentimiento real. La eliminación de la sesión guardada se comprueba y se avisa si falla.
