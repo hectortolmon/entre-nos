@@ -64,3 +64,28 @@
   #setup{max-width:740px}
 }
 @media(max-width:599px){#setup .compact-ready{padding:16px}#setup .compact-options>summary{font-size:15px}#game #playing{min-height:clamp(285px,47dvh,470px)}}
+
+/* Essential choices remain visible; customization is always optional. */
+#setup>.hero{padding:18px 0 8px}
+#setup>.hero h1{font-size:clamp(32px,6vw,48px);margin:8px 0}
+#setup>.hero .count{display:none}
+#setup .compact-essential{border:1px solid #a17d604f;border-radius:16px;background:#241a2b;padding:14px 16px;margin:12px 0}
+#setup .compact-essential h2{font-size:14px;font-weight:700;letter-spacing:.03em;color:#f1d8bb;margin:0 0 10px}
+#setup .essential-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#setup .essential-row strong{font-size:13px;color:#f5e3d1}
+#setup .essential-row p,#setup .essential-consent p{font-size:12px;color:#d2bfcb;margin:3px 0;line-height:1.5}
+#setup .essential-row .textbtn{min-height:44px}
+#setup .essential-consent{border-top:1px solid #92705855;padding-top:10px;margin-top:8px}
+#setup .essential-consent .check{margin:10px 0 2px;min-height:44px;align-items:center;font-size:13px}
+#setup .essential-consent #adultLabel input{flex:none}
+#setup .compact-essential #familySettings{margin:10px 0;padding:12px;border-radius:12px}
+#setup .compact-essential #familySettings h2{margin:8px 0}
+#setup .compact-essential #familySettings .eyebrow{font-size:10px}
+#setup .compact-options-copy{display:block;min-width:0}
+#setup .compact-options-copy small{margin-top:4px;font-size:12px;line-height:1.45}
+#setup .compact-ready{padding:18px;box-shadow:none}
+#setup .compact-ready h2{font-size:clamp(27px,5vw,36px)}
+#setup #compactSummary{font-size:13px}
+#setup #compactWarning{color:#f0ccac;margin-top:9px}
+#setup .compact-options>summary{min-height:76px}
+@media(max-width:360px){#setup .compact-essential{padding:12px}#setup .compact-ready{padding:14px}}
