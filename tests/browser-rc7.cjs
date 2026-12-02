@@ -20,7 +20,7 @@ const base=new URL(process.argv[2]||'http://127.0.0.1:8765/');
    await p.locator('#liveOpen').click();await p.locator('#liveDialog[open]').waitFor();await p.locator('#liveLight').click();assert.ok((await p.locator('#liveStatus').innerText()).trim());await p.locator('#liveClose').click();
    const q=await p.locator('#progress').innerText();await p.locator('#skip').click();await p.waitForFunction(old=>document.getElementById('progress').textContent!==old,q);
    const overflow=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);assert.equal(overflow,false);
-   await p.locator('#finishNow').click();await p.locator('#end').waitFor();
+   await p.locator('#quietTools>summary').click();await p.locator('#finishNow').click();await p.locator('#end').waitFor();
    await p.goto(base.href);await p.locator('#wizardAdults').click();await p.locator('#wizardFriends').click();await p.locator('#wizardVibe [data-vibe="flirt"]').click();
    await p.locator('#essentialChoices').waitFor();assert.equal(await p.locator('#compact-options').getAttribute('open'),null);assert.equal(await p.locator('#adult').isVisible(),true);assert.equal(await p.locator('#adult').isChecked(),false);
    await p.locator('#adult').click();await p.locator('#consent[open]').waitFor();await p.locator('#cancelAdult').click();assert.equal(await p.locator('#adult').isChecked(),false);
