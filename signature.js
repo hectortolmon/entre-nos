@@ -1,14 +1,14 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id),KEY='singuion-signature-prefs-v1';
 const media=()=>window.matchMedia?.('(prefers-reduced-motion: reduce)').matches===true;
-let pref={motion:true,haptic:false};try{const p=JSON.parse(localStorage.getItem(KEY)||'null');if(p)pref={motion:p.motion!==false,haptic:p.haptic===true}}catch{}
+let pref={motion:true,haptic:false,calm:false};try{const p=JSON.parse(localStorage.getItem(KEY)||'null');if(p)pref={motion:p.motion!==false,haptic:p.haptic===true,calm:p.calm===true}}catch{}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(pref))}catch{}}
-function reduced(){return !pref.motion||media()}
-function sync(){document.documentElement.dataset.signatureMotion=pref.motion?'on':'off';if($('signatureMotion'))$('signatureMotion').checked=pref.motion;if($('signatureHaptic'))$('signatureHaptic').checked=pref.haptic}
+function calm(){return pref.calm===true&&!!$('game')}function reduced(){return calm()||!pref.motion||media()}
+function sync(){const quiet=calm();document.documentElement.dataset.signatureCalm=quiet?'on':'off';document.documentElement.dataset.signatureMotion=pref.motion&&!quiet?'on':'off';for(const id of ['signatureCalm','setupCalm'])if($(id))$(id).checked=pref.calm;if($('signatureMotion')){$('signatureMotion').checked=pref.motion&&!quiet;$('signatureMotion').disabled=quiet}if($('signatureHaptic')){$('signatureHaptic').checked=pref.haptic&&!quiet;$('signatureHaptic').disabled=quiet}}function setCalm(value){pref.calm=value===true;sync();save();if(calm()&&typeof navigator.vibrate==='function')try{navigator.vibrate(0)}catch{}window.dispatchEvent(new CustomEvent('singuion:calm-change'))}
 function palette(id='',adult=false,special=false){if(adult===true)return 'midnight';if(id.startsWith('fam-')||id==='special-family')return 'family';if(special===true||id.startsWith('special-')||['humor','retos','dilemas'].includes(id))return 'play';if(['hielo','amistad'].includes(id))return 'ice';if(['conexion','amor','vulnerabilidad','recuerdos','futuro','momentos'].includes(id))return 'connection';return 'signature'}
 function setScene(scene){document.body.dataset.signature=scene}
 function decorate(info){const el=$('playing');if(!el)return;const scene=palette(info.id,info.adult,info.special);el.dataset.signature=scene;el.dataset.special=info.special?'yes':'no';setScene(scene)}
-function tactile(special=false){if(pref.haptic&&typeof navigator.vibrate==='function'&&!document.hidden){try{navigator.vibrate(special?[16,25,16]:10)}catch{}}}
+function tactile(special=false){if(!calm()&&pref.haptic&&typeof navigator.vibrate==='function'&&!document.hidden){try{navigator.vibrate(special?[16,25,16]:10)}catch{}}}
 let stage=0,expanded=false,panels=[],stageButtons=[],back=null,next=null,summary=null,deckHelp=null,more=null,setup=null;
 const labels=['Personas','Ambiente','Mazos','Ritmo','Jugar'];
 const titles=['¿Quiénes comparten este momento?','Elijan su ambiente.','¿Qué historias quieren descubrir?','Su partida, sus reglas.','Ahora sí, sin guion.'];
@@ -28,9 +28,9 @@ summary=el('div','sig-summary');panels[4].append(summary,start,resume);start.cla
 const grid=$('decks');grid.classList.add('sig-deck-grid');deckHelp=el('p','sig-deck-help');grid.before(deckHelp);more=addButton('Explorar todos los mazos','secondary wide sig-deck-more',()=>{expanded=!expanded;refreshDecks()});grid.after(more);
 const footer=el('div','sig-actions');back=addButton('← Anterior','secondary',()=>go(stage-1));next=addButton('Continuar ↗','primary',()=>{if(stage===4){if(!start.disabled)start.click()}else go(stage+1)});footer.append(back,next);panels[4].after(footer);go(0,false)}
 function screen(name){if(name==='setup'){expanded=false;go(0,false)}if(name==='welcome'||name==='setup'||name==='end')setScene('signature');if(name==='closing'){setScene('closing');document.querySelector('.closing-card')?.setAttribute('data-signature','closing')}}
-function init(){sync();const ambient=el('div','sig-ambient');ambient.setAttribute('aria-hidden','true');document.body.prepend(ambient);const cover=document.querySelector('.cover-art');cover?.classList.add('sig-first');if(cover)setTimeout(()=>cover.classList.remove('sig-first'),900);if(!document.getElementById('compactSummary'))initSetup();
+function init(){sync();for(const id of ['signatureCalm','setupCalm'])$(id)?.addEventListener('change',()=>setCalm($(id).checked));const ambient=el('div','sig-ambient');ambient.setAttribute('aria-hidden','true');document.body.prepend(ambient);const cover=document.querySelector('.cover-art');cover?.classList.add('sig-first');if(cover)setTimeout(()=>cover.classList.remove('sig-first'),900);if(!document.getElementById('compactSummary'))initSetup();
 const dialog=$('signatureDialog');if(dialog){$('signaturePrefs').addEventListener('click',()=>{sync();if(typeof dialog.showModal==='function')dialog.showModal()});$('signatureClose').addEventListener('click',()=>dialog.close());$('signatureMotion').addEventListener('change',()=>{pref.motion=$('signatureMotion').checked;sync();save()});$('signatureHaptic').addEventListener('change',()=>{pref.haptic=$('signatureHaptic').checked;save()});}
 const solo=$('soloCard');if(solo){solo.dataset.signature='solo';$('miniCard')?.setAttribute('data-signature','play');const fromHash=()=>setScene(location.hash==='#mini'?'play':'solo');fromHash();window.addEventListener('hashchange',fromHash);document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>setScene(b.dataset.tab==='mini'?'play':'solo')))}}
-window.SinGuionSignature={reduced,palette,decorate,tactile,screen,refresh,go};
+window.SinGuionSignature={calm,reduced,palette,decorate,tactile,screen,refresh,go};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();

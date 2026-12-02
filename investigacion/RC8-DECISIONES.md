@@ -39,3 +39,10 @@ Homologar códigos, ampliar bibliografía de 2020–2026, revisar individualment
 - 11 fichas prioritarias, seis nuevas cotejadas por DOI y página de publicación (2015, 2024, 2025, 2026). Transferencia indirecta; ninguna carta validada. Los candidatos históricos no se cuentan como equivalencias confirmadas.
 - Fichas nuevas: constructo, cluster, evidencia, respuesta opcional, intensidad y revisión provisional. El inventario enlaza además las 32 Peques anteriores al cluster sin modificar las cartas originales.
 - 1865 cartas jugables; 44 Peques. La ejecución real 46972253689 falló por un selector ambiguo («5 cartas»/«15 cartas»); se corrigió el selector y se añadió prueba de ciencia offline. Nueva ejecución pendiente de comprobar.
+
+
+## RC8.3 · revisión 430
+- RC8.2: ejecución real [46974307034](https://github.com/hectortolmon/entre-nos/actions/runs/46974307034) completada con éxito: Chromium/WebKit a 320, 390, 768 y 1440 px, más caso offline en Chromium. No es ensayo con personas ni auditoría de accesibilidad.
+- Modo tranquilo opcional, disponible en Más opciones y Ambiente. Pausa reloj de partida, suprime sonido, vibración y movimiento, ofrece minijuegos Flash sin cuenta regresiva. Al desactivar, recupera preferencias anteriores y tiempo restante. Se conserva el catálogo y los permisos. Alcance: juego principal.
+- Ritmo ligero explícito: se conserva durante la sesión, se priorizan cartas admitidas de intensidad <=2 y se solicita permiso antes de revelar nuevas cartas que excedan ese ritmo. Más profundo solo selecciona un paso de intensidad y exposición, dentro del conjunto original. El jugador puede pasar siempre. No inferimos emociones ni automatizamos acuerdos grupales.
+- Referencias añadidas: RC8-ACCESS26 y RC8-SDT24. WCAG 2.2 se registra por separado como estándar técnico. Son transferencias de evidencia, no una validación de SinGuion. Quedan 19 códigos históricos no homologados.

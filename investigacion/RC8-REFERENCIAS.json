@@ -1,5 +1,5 @@
 {
-  "version": "RC8.2",
+  "version": "RC8.3",
   "date": "2026-12-02",
   "scope": "Metadatos bibliográficos comprobados en páginas de publicación o PubMed; sin evaluación formal del riesgo de sesgo.",
   "inventory": {
@@ -13,7 +13,7 @@
     "earlyYears": 44,
     "adultChallenges": 139,
     "uniqueIds": 1865,
-    "verifiedNewSources": 11,
+    "verifiedNewSources": 13,
     "withEvidenceCluster": 80,
     "newEditorialCards": 48
   },
@@ -127,6 +127,26 @@
       "area": "Juego simbólico",
       "grade": "indirecta",
       "application": "Inspira representación y co-creación; no valida cartas ni hitos del desarrollo."
+    },
+    {
+      "id": "RC8-ACCESS26",
+      "year": 2026,
+      "title": "Neurodivergent-Focused Game Accessibility: A Systematic Literature Review",
+      "doi": "10.3390/disabilities6010018",
+      "url": "https://www.mdpi.com/2673-7272/6/1/18",
+      "area": "Accesibilidad y neurodivergencia",
+      "grade": "indirecta, revisión sistemática",
+      "application": "48 estudios; apoya opciones sensoriales y de tiempo. Predominan estudios de autismo y discapacidad intelectual; no generalizar a toda neurodivergencia. Priorizar codiseño y pruebas con participantes."
+    },
+    {
+      "id": "RC8-SDT24",
+      "year": 2024,
+      "title": "Self-Determination Theory and HCI Games Research: Unfulfilled Promises and Unquestioned Paradigms",
+      "doi": "10.1145/3673230",
+      "url": "https://researcher.itu.dk/en/publications/self-determination-theory-and-hci-games-research-unfulfilled-prom/",
+      "area": "Autonomía y diseño de juegos",
+      "grade": "indirecta, revisión crítica",
+      "application": "Informa el control voluntario del ritmo, sin asumir que la autonomía por sí sola produce conexión o bienestar."
     }
   ],
   "legacyCodes": [
@@ -397,6 +417,14 @@
         "RC8-MALLORY22"
       ],
       "status": "candidato por tema; equivalencia no confirmada"
+    }
+  ],
+  "designStandards": [
+    {
+      "id": "RC8-WCAG22",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "scope": "Criterios 2.2.1 y 2.3.3 como orientación de diseño; no se declara conformidad WCAG sin auditoría completa."
     }
   ]
 }
