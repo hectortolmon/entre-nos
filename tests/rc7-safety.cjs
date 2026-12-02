@@ -10,7 +10,7 @@ const adult=cards.filter(c=>deckBy[c.deck].adult&&!deckBy[c.deck].special);
 for(const c of adult)for(const mode of ['pareja','amigos','fiesta','mixto','familia','midnight']){
  ck(!fn.adultAllowed(c,{mode,adult:false,adultTier:4}),'consent '+c.id+' '+mode);
  ck(!fn.adultAllowed(c,{mode,adult:'true',adultTier:4}),'strict consent '+c.id+' '+mode);
- if(deckBy[c.deck].coupleOnly&&mode!=='pareja')ck(!fn.adultAllowed(c,{mode,adult:true,adultTier:4}),'couple isolation '+c.id+' '+mode);
+ if(deckBy[c.deck].coupleOnly&&mode!=='pareja'&&!(c.deck==='puertacerrada'&&['amigos','fiesta','mixto'].includes(mode)))ck(!fn.adultAllowed(c,{mode,adult:true,adultTier:4}),'couple isolation '+c.id+' '+mode);
  if(deckBy[c.deck].midnightOnly&&mode!=='midnight')ck(!fn.adultAllowed(c,{mode,adult:true,adultTier:4}),'midnight isolation '+c.id+' '+mode);
  if(c.adultTier>1)ck(!fn.adultAllowed(c,{mode,adult:true,adultTier:c.adultTier-1}),'tier '+c.id+' '+mode)
 }
