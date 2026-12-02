@@ -39,3 +39,7 @@ Los tres PNG anteriores contenían el logotipo ENTRE NOS. Se sustituyeron por ra
 ## RC7 — The Art of Feeling
 
 Candidato: capa Signature (paletas contextuales, animaciones breves, tonos originales opcionales, vibración opt-in y movimiento reducido), navegación de cinco etapas conservando los controles existentes, mazos activos primero, opciones avanzadas y resumen. Sin cambio a contenido ni reglas de consentimiento. Pruebas de navegador pendientes.
+
+## RC7.2 — Signature Art & Live Experience
+
+[Inventory and scope](investigacion/SIGNATURE-ART-LIVE-RC7.md). Dedicated SVG emblems for every deck; original artwork protected; live menu changes next card only inside already selected session. Browser QA pending.

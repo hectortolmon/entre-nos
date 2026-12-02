@@ -24,6 +24,7 @@ const base=new URL(process.argv[2]||'http://127.0.0.1:8765/');
    assert.match(await p.locator('.sig-summary').innerText(),/Mazos/);
    await p.locator('.sig-actions .primary').click();await p.locator('#game').waitFor();assert.equal(await p.locator('#playing').getAttribute('data-signature'),'family');
    await p.locator('#signaturePrefs').click();await p.locator('#signatureDialog[open]').waitFor();await p.locator('#signatureMotion').uncheck();assert.equal(await p.locator('html').getAttribute('data-signature-motion'),'off');await p.locator('#signatureClose').click();
+   await p.locator('#liveOpen').click();await p.locator('#liveDialog[open]').waitFor();await p.locator('#liveLight').click();assert.ok((await p.locator('#liveStatus').innerText()).trim());await p.locator('#liveClose').click();
    const q=await p.locator('#progress').innerText();await p.locator('#skip').click();await p.waitForFunction(old=>document.getElementById('progress').textContent!==old,q);
    const overflow=await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);assert.equal(overflow,false);
    await p.locator('#finishNow').click();await p.locator('#end').waitFor();

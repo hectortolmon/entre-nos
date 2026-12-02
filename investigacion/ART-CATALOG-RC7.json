@@ -1,0 +1,357 @@
+{
+  "version": "RC7.2",
+  "originalArtworkCount": 51,
+  "originalArtwork": {
+    "pareja": "<ellipse cx=\"23\" cy=\"28\" rx=\"16\" ry=\"11\" transform=\"rotate(-36 23 28)\"/><ellipse cx=\"39\" cy=\"36\" rx=\"16\" ry=\"11\" transform=\"rotate(-36 39 36)\"/><path d=\"M45 9v10m-5-5h10\"/>",
+    "amigos": "<circle cx=\"22\" cy=\"25\" r=\"11\"/><circle cx=\"42\" cy=\"25\" r=\"11\"/><circle cx=\"32\" cy=\"43\" r=\"11\"/><path d=\"M32 9v5m-3-2.5h6\"/>",
+    "fiesta": "<path d=\"M12 50 29 17l20 20-37 13ZM19 36l12 12M24 27l18 14M39 17l5-9m7 18 9-3M51 8l3 6 6 3-6 3-3 6-3-6-6-3 6-3z\"/>",
+    "mixto": "<rect x=\"15\" y=\"11\" width=\"30\" height=\"42\" rx=\"3\" transform=\"rotate(-17 30 32)\"/><rect x=\"21\" y=\"11\" width=\"30\" height=\"42\" rx=\"3\" transform=\"rotate(15 36 32)\"/><path d=\"m32 22 9 10-9 10-9-10z\"/>",
+    "hielo": "<path d=\"M32 8v48M11 20l42 24M11 44l42-24M24 12l8 8 8-8M24 52l8-8 8 8M11 29l11-3-3-11M45 49l-3-11 11-3M11 35l11 3-3 11M45 15l-3 11 11 3\"/><circle cx=\"32\" cy=\"32\" r=\"5\"/>",
+    "amistad": "<path d=\"M8 25c8-11 17-12 24 0 7-12 16-11 24 0-8 16-17 23-24 30C25 48 16 41 8 25Z\"/><path d=\"M17 25c5-5 10-4 15 3 5-7 10-8 15-3M32 5v10m-5-5h10\"/>",
+    "conexion": "<circle cx=\"25\" cy=\"32\" r=\"17\"/><circle cx=\"39\" cy=\"32\" r=\"17\"/><path d=\"M32 22q-10 10 0 20 10-10 0-20Z\"/><circle cx=\"32\" cy=\"32\" r=\"2\" fill=\"currentColor\"/>",
+    "vulnerabilidad": "<path d=\"M32 7 53 16v15c0 13-13 22-21 26-8-4-21-13-21-26V16Z\"/><path d=\"m36 13-11 18 13 4-10 17\"/><path d=\"M9 7v9M5 11h8\"/>",
+    "recuerdos": "<path d=\"M46 9A24 24 0 1 0 55 43 22 22 0 0 1 46 9Z\"/><path d=\"M45 19v12m-6-6h12M53 6v8m-4-4h8\"/><circle cx=\"17\" cy=\"39\" r=\"2\"/>",
+    "amor": "<path d=\"M32 52C24 44 7 32 7 20 7 7 25 6 32 20 39 6 57 7 57 20c0 12-17 24-25 32Z\"/><path d=\"M17 23c2-5 8-6 12 2m6 11 8-9\"/>",
+    "futuro": "<path d=\"M6 48h52M12 42a20 20 0 0 1 40 0M32 6v12M9 16l8 8M55 16l-8 8M23 53h18\"/><path d=\"M32 27v15\"/>",
+    "dilemas": "<path d=\"M32 55V30M32 30 13 12m19 18 19-18M13 26V12h14M37 12h14v14\"/><circle cx=\"32\" cy=\"39\" r=\"5\"/>",
+    "humor": "<path d=\"M8 25q12-5 24 2 12-7 24-2v10c0 12-12 20-24 23C20 55 8 47 8 35Z\"/><path d=\"M15 34q5-5 10 0m14 0q5-5 10 0M23 44q9 8 18 0M32 5v12m-6-6h12\"/>",
+    "retos": "<path d=\"m36 5-22 29h16l-3 25 23-31H34Z\"/><path d=\"M12 12v10m-5-5h10M52 44v10m-5-5h10\"/>",
+    "afterdark": "<path d=\"M32 5c5 12 12 17 12 29 5-5 6-8 7-11 8 17 0 34-19 34S5 41 13 25c1 9 5 12 8 14-2-15 5-24 11-34Z\"/><path d=\"M32 33c-8 10-9 16 0 20 9-4 8-10 0-20Z\"/>",
+    "sinverguenza": "<path d=\"M7 17c14-8 21-4 25 4 4-8 11-12 25-4l-5 17c-4 12-16 15-20 2-4 13-16 10-20-2Z\"/><path d=\"M15 26q7-4 12 2-7 5-12-2Zm34 0q-7-4-12 2 7 5 12-2ZM32 45v10\"/>",
+    "verdad": "<path d=\"m32 5 25 27-25 27L7 32Z\"/><path d=\"m32 15 15 17-15 17-15-17Z\"/><path d=\"M32 24v16m-8-8h16\"/>",
+    "momentos": "<circle cx=\"32\" cy=\"32\" r=\"13\"/><circle cx=\"32\" cy=\"32\" r=\"21\" stroke-dasharray=\"1 5\"/><path d=\"M32 3v9m0 40v9M3 32h9m40 0h9M11 11l6 6m30 30 6 6m0-42-6 6M17 47l-6 6\"/>",
+    "all": "<circle cx=\"32\" cy=\"32\" r=\"22\"/><path d=\"M32 14v18l12 7\"/><circle cx=\"32\" cy=\"32\" r=\"2\"/>",
+    "reconectar": "<ellipse cx=\"25\" cy=\"30\" rx=\"17\" ry=\"12\" transform=\"rotate(-35 25 30)\"/><ellipse cx=\"39\" cy=\"38\" rx=\"17\" ry=\"12\" transform=\"rotate(-35 39 38)\"/><path d=\"M47 5v14m-7-7h14\"/>",
+    "navidad": "<path d=\"M32 5 15 26h9L10 43h44L40 26h9ZM32 43v13m-8 0h16\"/><path d=\"M32 18v9m-4-4h8\"/>",
+    "nuevo": "<path d=\"M32 4v56M4 32h56M12 12l40 40M52 12 12 52\"/><circle cx=\"32\" cy=\"32\" r=\"11\"/><circle cx=\"32\" cy=\"32\" r=\"3\" fill=\"currentColor\"/>",
+    "special-frequency": "<path d=\"M4 33h8l5-12 8 25 8-34 8 29 7-15 5 7h7\"/><circle cx=\"32\" cy=\"32\" r=\"29\" stroke-opacity=\".35\"/>",
+    "special-scene": "<rect x=\"9\" y=\"16\" width=\"46\" height=\"37\" rx=\"4\"/><path d=\"M9 23l-2-9 46-9 2 10M20 12l8 6m7-9 8 6M24 32l16 7-16 7z\"/>",
+    "special-guess": "<circle cx=\"23\" cy=\"29\" r=\"13\"/><circle cx=\"41\" cy=\"35\" r=\"13\"/><path d=\"M32 4v10m-5-5h10M14 53l8-5m24 5-8-5\"/>",
+    "special-flash": "<circle cx=\"32\" cy=\"35\" r=\"23\"/><path d=\"M32 12V5m-7 0h14M49 15l5-5M32 22v14l10 5M32 48v3\"/>",
+    "familia": "<path d=\"M32 56V17m0 14L16 18m16 7 15-14M32 40 50 30M32 44 14 32M32 51 20 60m12-9 12 9\"/><ellipse cx=\"15\" cy=\"16\" rx=\"7\" ry=\"10\" transform=\"rotate(-45 15 16)\"/><ellipse cx=\"47\" cy=\"11\" rx=\"6\" ry=\"9\" transform=\"rotate(40 47 11)\"/><ellipse cx=\"51\" cy=\"29\" rx=\"7\" ry=\"10\" transform=\"rotate(55 51 29)\"/>",
+    "fam-raices": "<path d=\"M32 6v42m0-22L15 14m17 18 17-17M32 44 12 57m20-13v15m0-15 20 13\"/><circle cx=\"32\" cy=\"12\" r=\"6\"/>",
+    "fam-infancia": "<path d=\"M9 36 32 9l23 27-23 18Z M32 9v45M9 36h46\"/><path d=\"M32 54q-8 7-14 4\"/>",
+    "fam-album": "<rect x=\"9\" y=\"10\" width=\"46\" height=\"44\" rx=\"4\"/><circle cx=\"24\" cy=\"24\" r=\"5\"/><path d=\"m11 47 13-14 9 9 9-15 12 20\"/>",
+    "fam-generaciones": "<circle cx=\"20\" cy=\"21\" r=\"10\"/><circle cx=\"43\" cy=\"36\" r=\"14\"/><path d=\"M6 55q17-14 29 0m3-41 9 6-7 9\"/>",
+    "fam-sostiene": "<path d=\"M7 36q13-10 25 7 12-17 25-7M10 38v12l22 9 22-9V38M32 6l13 13-13 13-13-13Z\"/>",
+    "fam-sentimos": "<path d=\"M32 55C18 44 7 30 9 19 12 8 26 9 32 20 38 9 52 8 55 19 57 30 46 44 32 55Z\"/><path d=\"M13 32h12l5-9 5 18 5-9h11\"/>",
+    "fam-risas": "<circle cx=\"32\" cy=\"32\" r=\"24\"/><path d=\"M16 35q16 25 32 0M18 23q5-5 10 0m8 0q5-5 10 0\"/>",
+    "fam-querernos": "<path d=\"M7 29 32 8l25 21M13 26v29h38V26M32 47c-8-6-13-11-9-16 4-4 8-1 9 2 1-3 5-6 9-2 4 5-1 10-9 16Z\"/>",
+    "fam-diferente": "<path d=\"M32 57V31m0 9Q9 39 10 15q22 1 22 25m0-9Q54 27 54 6 32 8 32 31\"/>",
+    "fam-legado": "<path d=\"M32 58V13M19 23l13-13 13 13M15 40q17 15 34 0M10 34q-8 17 7 24m37-24q8 17-7 24\"/><circle cx=\"32\" cy=\"8\" r=\"4\"/>",
+    "midnight": "<path d=\"M17 25Q5 19 9 6q5 8 15 10m23 9Q59 19 55 6q-5 8-15 10\"/><ellipse cx=\"25\" cy=\"31\" rx=\"16\" ry=\"11\" transform=\"rotate(-35 25 31)\"/><ellipse cx=\"39\" cy=\"39\" rx=\"16\" ry=\"11\" transform=\"rotate(-35 39 39)\"/><path d=\"M39 52q15 10 19-4m-6 2 6-2-1 6M32 7v10m-5-5h10\"/>",
+    "mid-chispa": "<path d=\"m32 5-20 32h18l-3 22 25-34H34Z\"/>",
+    "mid-confesiones": "<path d=\"M8 14h48v30H32l-13 11V44H8Z M22 25h20m-20 8h13\"/>",
+    "mid-caos": "<path d=\"M10 35q22-30 44 0-22 30-44 0Z M18 33q5-6 10 0m8 0q5-6 10 0M24 42q8 7 16 0\"/>",
+    "mid-dilemas": "<path d=\"M32 57V32L12 12m20 20 20-20M12 26V12h14m12 0h14v14\"/>",
+    "mid-singuion": "<path d=\"M9 32c0-14 13-19 23-6 10-13 23-8 23 6s-13 19-23 6C22 51 9 46 9 32Z\"/>",
+    "mid-bajollave": "<rect x=\"13\" y=\"27\" width=\"38\" height=\"29\" rx=\"4\"/><path d=\"M21 27V18a11 11 0 0 1 22 0v9M32 39v9\"/>",
+    "mid-retos": "<path d=\"M12 17l32-9 9 32-32 9ZM8 33l7 23 26-7\"/><circle cx=\"26\" cy=\"23\" r=\"2\"/><circle cx=\"41\" cy=\"28\" r=\"2\"/>",
+    "puertacerrada": "<path d=\"M17 57V10h30v47M12 57h40M23 15l18 4v35l-18 3Z\"/><circle cx=\"36\" cy=\"36\" r=\"2\"/><path d=\"M50 5v12m-6-6h12\"/>",
+    "special-wild": "<path d=\"M12 15h40v34H12Z M32 20l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z\"/><path d=\"M8 11h48v42H8Z\"/>",
+    "special-all": "<circle cx=\"32\" cy=\"16\" r=\"7\"/><circle cx=\"15\" cy=\"35\" r=\"7\"/><circle cx=\"49\" cy=\"35\" r=\"7\"/><path d=\"M20 47q12 12 24 0M20 23l-3 5m27-5 3 5\"/>",
+    "special-duo": "<ellipse cx=\"23\" cy=\"30\" rx=\"17\" ry=\"11\" transform=\"rotate(-35 23 30)\"/><ellipse cx=\"41\" cy=\"35\" rx=\"17\" ry=\"11\" transform=\"rotate(35 41 35)\"/><path d=\"M32 5v10m-5-5h10\"/>",
+    "special-choice": "<path d=\"M32 55V31L12 12m20 19 20-19M12 25V12h13m14 0h13v13\"/><circle cx=\"32\" cy=\"43\" r=\"5\"/>",
+    "special-roulette": "<circle cx=\"32\" cy=\"32\" r=\"24\"/><circle cx=\"32\" cy=\"32\" r=\"6\"/><path d=\"M32 8v18m0 12v18M8 32h18m12 0h18M15 15l13 13m8 8 13 13M15 49l13-13m8-8 13-13M29 3h6\"/>"
+  },
+  "newArtwork": {
+    "mid-attraction": "<ellipse cx=\"23\" cy=\"32\" rx=\"15\" ry=\"21\" transform=\"rotate(-28 23 32)\"/><ellipse cx=\"41\" cy=\"32\" rx=\"15\" ry=\"21\" transform=\"rotate(28 41 32)\"/><path d=\"M32 17v10m-5-5h10\"/>",
+    "mid-voices": "<path d=\"M8 32h7l6-14 9 29 8-34 8 25 5-6h5\"/><path d=\"M12 12q20-13 40 0M12 52q20 13 40 0\"/>",
+    "mid-proximity": "<path d=\"M26 11A23 23 0 1 0 26 53M38 11A23 23 0 1 1 38 53\"/><circle cx=\"32\" cy=\"32\" r=\"5\"/><path d=\"M32 3v8m0 42v8\"/>",
+    "mid-fantasy": "<path d=\"M32 5 40 23 59 32 40 41 32 59 24 41 5 32 24 23Z\"/><circle cx=\"32\" cy=\"32\" r=\"7\"/><path d=\"M9 10v8m-4-4h8M51 50v8m-4-4h8\"/>",
+    "mid-desire": "<path d=\"M32 7q-19 15-13 28 3 5 8 8-3-12 6-17 3 13 11 18 12-18-12-37Z\"/><path d=\"M32 45q-7 5 0 13 8-6 0-13Z\"/><path d=\"M10 48h10m24 0h10\"/>",
+    "mid-confess": "<rect x=\"7\" y=\"13\" width=\"50\" height=\"36\" rx=\"7\"/><path d=\"m15 49 2 9 12-9M8 16l24 19 24-19\"/><path d=\"M32 8v9m-4-4h8\"/>",
+    "mid-boundaries": "<path d=\"M32 6 55 17v16c0 12-12 21-23 25C21 54 9 45 9 33V17Z\"/><path d=\"M20 32h24M32 20v24\"/><circle cx=\"32\" cy=\"32\" r=\"15\"/>",
+    "mid-whisper": "<path d=\"M9 31q12-17 25-7t21 2M9 41q12-17 25-7t21 2M11 16l8-5m25 41 8-5\"/><circle cx=\"32\" cy=\"10\" r=\"3\"/>",
+    "mid-zone": "<path d=\"M11 57V28a21 21 0 0 1 42 0v29ZM18 57V29a14 14 0 0 1 28 0v28\"/><circle cx=\"32\" cy=\"34\" r=\"5\"/><path d=\"M32 39v10M6 57h52\"/>",
+    "pareja-zone": "<path d=\"M8 57V28a24 24 0 0 1 48 0v29M8 57h48M18 57V28a14 14 0 0 1 28 0v29\"/><ellipse cx=\"28\" cy=\"35\" rx=\"8\" ry=\"10\" transform=\"rotate(-32 28 35)\"/><ellipse cx=\"36\" cy=\"39\" rx=\"8\" ry=\"10\" transform=\"rotate(-32 36 39)\"/><path d=\"M32 8v8m-4-4h8\"/>",
+    "special-general": "<path d=\"M32 5 38 24 57 32 38 40 32 59 26 40 7 32 26 24Z\"/><circle cx=\"32\" cy=\"32\" r=\"18\" stroke-dasharray=\"2 5\"/>",
+    "special-family": "<path d=\"M32 58V16m0 20L15 25m17 5 17-13\"/><path d=\"M8 23q20-5 16 13-18-1-16-13ZM40 19q1-16 18-14-1 16-18 14Z\"/><path d=\"M23 9 32 3l9 6-9 6Z\"/>",
+    "special-midnight": "<path d=\"M43 6A26 26 0 1 0 57 43 24 24 0 0 1 43 6Z\"/><path d=\"M46 16v14m-7-7h14M24 35v12m-6-6h12\"/>",
+    "live-light": "<path d=\"M8 44q12-23 24-12t24-12M8 53q12-23 24-12t24-12\"/><circle cx=\"14\" cy=\"13\" r=\"5\"/>",
+    "live-deep": "<circle cx=\"32\" cy=\"32\" r=\"24\"/><circle cx=\"32\" cy=\"32\" r=\"14\"/><path d=\"M32 4v13m0 30v13M4 32h13m30 0h13\"/><circle cx=\"32\" cy=\"32\" r=\"4\"/>",
+    "live-deck": "<rect x=\"13\" y=\"8\" width=\"31\" height=\"44\" rx=\"5\" transform=\"rotate(-12 28 30)\"/><rect x=\"22\" y=\"13\" width=\"31\" height=\"44\" rx=\"5\" transform=\"rotate(12 37 35)\"/><path d=\"M37 25v12m-6-6h12\"/>",
+    "live-pause": "<circle cx=\"32\" cy=\"32\" r=\"25\"/><path d=\"M26 20v24m12-24v24\"/>",
+    "live-close": "<path d=\"M9 47h46M15 39a17 17 0 0 1 34 0M32 9v12M9 21l7 7m39-7-7 7\"/><path d=\"M23 53h18\"/>"
+  },
+  "deckCoverage": [
+    {
+      "id": "hielo",
+      "name": "Romper el hielo",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "amistad",
+      "name": "Amistad y complicidad",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "conexion",
+      "name": "Conexión emocional",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "vulnerabilidad",
+      "name": "Sin armadura",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "recuerdos",
+      "name": "Recuerdos y confesiones",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "amor",
+      "name": "Amor y relaciones",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "futuro",
+      "name": "Sueños y futuro",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "dilemas",
+      "name": "¿Y si…?",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "humor",
+      "name": "Sin solemnidad",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "retos",
+      "name": "Atrévete a conectar",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "afterdark",
+      "name": "After Dark · 18+",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "sinverguenza",
+      "name": "Sin vergüenza · 18+",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "verdad",
+      "name": "Verdad o atrevimiento · 18+",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "momentos",
+      "name": "Momentos especiales",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "puertacerrada",
+      "name": "A puerta cerrada · 18+",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "mid-chispa",
+      "name": "Chispa peligrosa",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "mid-confesiones",
+      "name": "Confesionario de medianoche",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "mid-caos",
+      "name": "Caos elegante",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "mid-dilemas",
+      "name": "Tentaciones y dilemas",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "mid-singuion",
+      "name": "Sin guion",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "mid-bajollave",
+      "name": "Bajo llave",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "mid-retos",
+      "name": "Retos de medianoche",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "mid-attraction",
+      "name": "Atracción · Medianoche",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "mid-voices",
+      "name": "Voz y miradas · Medianoche",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "mid-proximity",
+      "name": "Cercanía · Medianoche",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "mid-fantasy",
+      "name": "Fantasías · Medianoche",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "mid-desire",
+      "name": "Deseo · Medianoche",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "mid-confess",
+      "name": "Confesiones · Medianoche",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "mid-boundaries",
+      "name": "Límites · Medianoche",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "mid-whisper",
+      "name": "Retos de complicidad · Medianoche",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "mid-zone",
+      "name": "Zona Prohibida · 18+",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "pareja-zone",
+      "name": "🔥 Zona Prohibida · Parejas",
+      "artwork": "new",
+      "special": false
+    },
+    {
+      "id": "fam-raices",
+      "name": "Nuestras raíces",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-infancia",
+      "name": "Cuando éramos pequeños",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-album",
+      "name": "El álbum invisible",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-generaciones",
+      "name": "Entre generaciones",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-sostiene",
+      "name": "Lo que nos sostiene",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-sentimos",
+      "name": "También sentimos",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-risas",
+      "name": "Sin dejar de reír",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-querernos",
+      "name": "Nuestra manera de querernos",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-diferente",
+      "name": "Podemos hacerlo diferente",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "fam-legado",
+      "name": "El legado",
+      "artwork": "original",
+      "special": false
+    },
+    {
+      "id": "special-general",
+      "name": "Special · Atelier",
+      "artwork": "new",
+      "special": true
+    },
+    {
+      "id": "special-family",
+      "name": "Special · RAÍCES",
+      "artwork": "new",
+      "special": true
+    },
+    {
+      "id": "special-midnight",
+      "name": "Special · Medianoche",
+      "artwork": "new",
+      "special": true
+    }
+  ],
+  "sourceBlobs": {
+    "cards.js": "98fa0a6dc3a551bae92992aa1a9389124d3cb41c",
+    "family.js": "21331d449a41816d88baa0845e03e2a103b7dbbd",
+    "special.js": "211c25fd40d6d685d4000ef58a2e0e2d0d10c595",
+    "midnight-expansion.js": "cafee7e2560313407810203fb640b936585658f4",
+    "couple-zone.js": "5ae1db3a6a3f4098d9aa90b997ba78245c44a384",
+    "icon.svg": "ff4bad517a15248c7ce5c0732fcd2cdc153a9100"
+  }
+}

@@ -37,3 +37,6 @@ body[data-signature="closing"]{--sig-accent:#f3d5ad;--sig-glow:#79563d;--sig-bas
 @media(max-width:360px){.sig-steps button{font-size:9px}.sig-actions button{padding-inline:8px}.sig-deck-grid{grid-template-columns:1fr 1fr}.sig-deck-grid .deck{gap:5px;padding:8px}.sig-deck-grid .deck .deck-icon{flex-basis:28px;height:28px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 html[data-signature-motion="off"] *,html[data-signature-motion="off"] *::before,html[data-signature-motion="off"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+
+/* Live controls reuse the private collection's vector language. */
+.live-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.live-grid button{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;white-space:normal}.live-icon{width:42px;height:42px;display:block;color:var(--sig-accent)}.live-icon svg{width:100%;height:100%}.live-dialog select{width:100%;margin:8px 0;padding:12px;border:1px solid #ad846c;border-radius:10px;background:#211522;color:#f5e3d1;font:inherit;min-height:44px}.live-dialog #liveStatus{margin:12px 0;font-size:13px;color:#f2d6b1;line-height:1.5}.signature-dialog:focus-visible{outline:2px solid #f5d3a6}
