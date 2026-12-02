@@ -14,14 +14,14 @@ const FG_PROPOSALS=[
 [1,'A centímetros','Invita a alguien a bailar contigo durante un fragmento de una canción. Elijan juntos la distancia.'],
 [1,'Piel','Propón un abrazo a una persona que también quiera compartirlo.'],
 [1,'Susurros','Ofrece un cumplido al oído, si la otra persona prefiere escucharlo de cerca.'],
-[1,'Instinto','Compartan una fragancia que les guste y el recuerdo que les despierta.'],
-[1,'Entre telas','Elijan una textura de su ropa o de un objeto cercano que les resulte agradable; compártanla con permiso.'],
-[1,'Otra identidad','Improvisen un encuentro elegante entre dos personajes que se conocen por primera vez.'],
+[1,'Instinto','Compartan una fragancia que les guste y el recuerdo que les despierta. Si ambos quieren, terminen con un abrazo.'],
+[1,'Entre telas','Elijan una textura de su ropa o de un objeto cercano que les resulte agradable; compártanla con permiso y, si ambos quieren, tómense de la mano.'],
+[1,'Otra identidad','Improvisen un encuentro elegante entre dos personajes que se conocen por primera vez; elijan si quieren saludarse con un abrazo.'],
 [2,'A centímetros','Invita a alguien a compartir una canción tomados de la mano, si ambos quieren.'],
 [2,'Piel','Ofrece un breve masaje de manos, solo si la otra persona lo elige.'],
-[2,'Susurros','Dile en voz baja a una persona voluntaria qué rasgo de su personalidad te parece atractivo.'],
-[2,'Instinto','Elijan juntos un aroma para ambientar la reunión y disfruten de él un momento.'],
-[2,'Entre telas','Pide permiso para apreciar la textura de una prenda exterior, o elijan una tela de la habitación.'],
+[2,'Susurros','Dile en voz baja a una persona voluntaria qué rasgo de su personalidad te parece atractivo; propón un abrazo si ambos quieren.'],
+[2,'Instinto','Elijan juntos un aroma para ambientar la reunión y disfruten de él un momento, tomados de la mano si les apetece.'],
+[2,'Entre telas','Pide permiso para apreciar la textura de una prenda exterior, o elijan una tela de la habitación; propón compartir un baile si ambos quieren.'],
 [2,'Otra identidad','Inventen un encuentro de película e improvisen una frase de coqueteo; pueden terminar con un saludo de manos.'],
 [3,'A centímetros','Invita a una persona a un baile lento; ambos eligen si quieren acercarse o bailar separados.'],
 [3,'Piel','Propón compartir un beso o un abrazo, únicamente si ambos quieren esa opción concreta.'],
@@ -40,7 +40,7 @@ function fgEligible(cfg,card,deck,age,rhythm){return age==='adult'&&cfg?.adult==
 function fgOptions(cfg){const cap=Math.min(Number(cfg?.adultTier)||1,Number(cfg?.maxCardIntensity)||5);return FG_PROPOSALS.filter(p=>p[0]<=cap)}
 let fgState=null;
 function fgReset(){fgState=null;const panel=$('fgPanel');if(panel)panel.hidden=true}
-function fgRender(c,d){const panel=$('fgPanel');if(!panel)return;fgReset();if(!session||pauseRequired(c)||!fgEligible(session.config,c,d,onboardingAge,session.rhythm)||session.pos%4!==3)return;const options=fgOptions(session.config);if(!options.length)return;fgState={id:c.id,options,index:Math.floor(session.pos/4)%options.length,active:false};panel.hidden=false;fgPaint()}
+function fgRender(c,d){const panel=$('fgPanel');if(!panel)return;fgReset();if(!session||pauseRequired(c)||!fgEligible(session.config,c,d,onboardingAge,session.rhythm)||session.pos%4!==3)return;const options=fgOptions(session.config).sort((a,b)=>b[0]-a[0]);if(!options.length)return;fgState={id:c.id,options,index:Math.floor(session.pos/4)%options.length,active:false};panel.hidden=false;fgPaint()}
 function fgPaint(){if(!fgState)return;const p=fgState.options[fgState.index];$('fgFamily').textContent=p[1];$('fgProposal').textContent=fgState.active?'Disfruten el momento a su ritmo. Pueden detenerse cuando quieran.':p[2];$('fgStart').hidden=fgState.active;$('fgOther').hidden=fgState.active;$('fgReturn').textContent=fgState.active?'Volver a las cartas':'Continuar sin pausa';}
 function fgCurrent(){return !!(session&&fgState&&session.ids[session.pos]===fgState.id&&!pauseRequired(byId[fgState.id])&&fgEligible(session.config,byId[fgState.id],deckBy[byId[fgState.id].deck],onboardingAge,session.rhythm))}
 $('fgStart').onclick=()=>{if(!fgCurrent()||fgState.active)return;fgState.active=true;stopMiniTimer();fgPaint();updateClock()};
