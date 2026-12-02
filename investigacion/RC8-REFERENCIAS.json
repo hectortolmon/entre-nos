@@ -1,5 +1,5 @@
 {
-  "version": "RC8.3",
+  "version": "RC8.4",
   "date": "2026-12-02",
   "scope": "Metadatos bibliográficos comprobados en páginas de publicación o PubMed; sin evaluación formal del riesgo de sesgo.",
   "inventory": {
@@ -13,7 +13,7 @@
     "earlyYears": 44,
     "adultChallenges": 139,
     "uniqueIds": 1865,
-    "verifiedNewSources": 13,
+    "verifiedNewSources": 17,
     "withEvidenceCluster": 80,
     "newEditorialCards": 48
   },
@@ -147,6 +147,45 @@
       "area": "Autonomía y diseño de juegos",
       "grade": "indirecta, revisión crítica",
       "application": "Informa el control voluntario del ritmo, sin asumir que la autonomía por sí sola produce conexión o bienestar."
+    },
+    {
+      "id": "RC8-CNM25",
+      "year": 2025,
+      "title": "Countering the Monogamy-Superiority Myth: A Meta-Analysis of the Differences in Relationship Satisfaction and Sexual Satisfaction as a Function of Relationship Orientation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40126203/",
+      "area": "Diversidad relacional",
+      "grade": "indirecta metaanalítica",
+      "application": "No jerarquizar modelos de relación ni presuponer exclusividad; no implica equivalencia individual ni eficacia del juego."
+    },
+    {
+      "id": "RC8-CNMCOMM25",
+      "year": 2025,
+      "title": "Sexual communication and satisfaction in young adults' monogamous and consensually nonmonogamous relationships",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40354243/",
+      "doi": "10.1037/fam0001356",
+      "area": "Comunicación y diversidad relacional",
+      "grade": "indirecta observacional",
+      "application": "Incluir lenguaje neutral respecto a acuerdos y estructura relacional; no extrapolar automáticamente a grupos de amistades."
+    },
+    {
+      "id": "RC8-MRMS26",
+      "year": 2026,
+      "title": "How Do People Maintain Consensual Non-Monogamy? An International Development and Validation of the Multiple Relationships Maintenance Scale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41840193/",
+      "doi": "10.1007/s10508-025-03334-9",
+      "area": "Acuerdos y diversidad relacional",
+      "grade": "indirecta validación de otro instrumento",
+      "application": "Inspirar preguntas opcionales sobre acuerdos, autonomía y manejo de emociones; no utilizar como escala diagnóstica ni afirmar que SinGuion está validado."
+    },
+    {
+      "id": "RC8-DISCLOSE25",
+      "year": 2025,
+      "title": "Meta-Analyzing People's Self-Disclosure of Sexual Information to Romantic Partners",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39945596/",
+      "doi": "10.1080/00224499.2025.2455543",
+      "area": "Autorrevelación adulta",
+      "grade": "indirecta metaanalítica correlacional",
+      "application": "Distinguir preferencia de obligación de revelar información; permitir pasar, responder de manera general y mantener privacidad. No extrapolar de parejas a grupos sin pilotaje."
     }
   ],
   "legacyCodes": [
@@ -380,6 +419,17 @@
         "RC8-LISTEN26"
       ],
       "scope": "4 cartas originales RC8.2",
+      "status": "propuesta_editorial"
+    },
+    {
+      "id": "diversidad_relacional_autonomia",
+      "sourceIds": [
+        "RC8-CNM25",
+        "RC8-CNMCOMM25",
+        "RC8-MRMS26",
+        "RC8-DISCLOSE25"
+      ],
+      "scope": "Propuesta de criterios para revisión de cartas adultas y diseño de ampliación; no asignada a cartas individuales.",
       "status": "propuesta_editorial"
     }
   ],
