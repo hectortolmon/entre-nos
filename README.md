@@ -35,3 +35,7 @@ Nombre explícito de aplicación y Apple Web App, metadatos de SinGuion, manifie
 ## Corrección real de iconos · revisión 409
 
 Los tres PNG anteriores contenían el logotipo ENTRE NOS. Se sustituyeron por rasterizaciones del emblema vectorial existente de SinGuion (gradientes aproximados, sin cambio del SVG). Se publican también con nombres nuevos, incluida variante maskable con margen seguro. Se conserva el ID del manifiesto, el origen y las claves de partidas. El sistema operativo puede conservar iconos instalados hasta renovar el acceso directo. No se afirma verificación en dispositivo físico.
+
+## RC7 — The Art of Feeling
+
+Candidato: capa Signature (paletas contextuales, animaciones breves, tonos originales opcionales, vibración opt-in y movimiento reducido), navegación de cinco etapas conservando los controles existentes, mazos activos primero, opciones avanzadas y resumen. Sin cambio a contenido ni reglas de consentimiento. Pruebas de navegador pendientes.

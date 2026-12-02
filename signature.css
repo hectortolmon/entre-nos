@@ -1,0 +1,39 @@
+/* Signature RC7 — preserve the existing visual identity and card art. */
+:root{--sig-accent:#eac6a3;--sig-glow:#70465b;--sig-base:#221724;--sig-rim:#a58069;--sig-speed:360ms}
+.skip-link{position:absolute;top:8px;left:12px;z-index:999;transform:translateY(-220%);background:#f5e3c4;color:#24141a;border-radius:8px;padding:12px 16px;text-decoration:none}.skip-link:focus{transform:none}
+.sig-ambient{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 80% 12%,var(--sig-glow),transparent 60%),radial-gradient(ellipse at 0 80%,var(--sig-base),transparent 58%);opacity:.45}
+body{isolation:isolate}
+body[data-signature="ice"]{--sig-accent:#c5e4d9;--sig-glow:#375e60;--sig-base:#162c32;--sig-rim:#82aaa2}
+body[data-signature="connection"]{--sig-accent:#f4cbd5;--sig-glow:#7a465f;--sig-base:#2b1b31;--sig-rim:#c18ba5}
+body[data-signature="family"]{--sig-accent:#f1d8ad;--sig-glow:#6b6c47;--sig-base:#282c22;--sig-rim:#b6a276}
+body[data-signature="midnight"]{--sig-accent:#f5b6cf;--sig-glow:#6d2348;--sig-base:#200e22;--sig-rim:#ba7799}
+body[data-signature="play"]{--sig-accent:#ffe2a7;--sig-glow:#73512d;--sig-base:#2b1f20;--sig-rim:#d3aa6b}
+body[data-signature="solo"]{--sig-accent:#e5daf8;--sig-glow:#51456b;--sig-base:#252034;--sig-rim:#aa9bc7}
+body[data-signature="closing"]{--sig-accent:#f3d5ad;--sig-glow:#79563d;--sig-base:#322029;--sig-rim:#c7a480}
+#game .playing[data-signature],.closing-card[data-signature],.atelier-shell .playing[data-signature]{background:radial-gradient(ellipse at 49% 26%,color-mix(in srgb,var(--card,var(--sig-glow)) 73%,var(--sig-glow)) 0%,transparent 75%),linear-gradient(150deg,var(--sig-base),#1b1424);border-color:var(--sig-rim);box-shadow:0 22px 55px #0006,inset 0 0 34px color-mix(in srgb,var(--sig-rim) 12%,transparent);isolation:isolate;min-width:0}
+#game .playing[data-signature]::after,.closing-card[data-signature]::after,.atelier-shell .playing[data-signature]::after{border-color:color-mix(in srgb,var(--sig-accent) 30%,transparent)}
+#game .playing[data-signature] .symbol,#game .playing[data-signature] .eyebrow,#game .playing[data-signature] .target{color:var(--sig-accent)}
+#game .playing[data-signature] .symbol{border-color:color-mix(in srgb,var(--sig-accent) 45%,transparent);box-shadow:0 0 25px color-mix(in srgb,var(--sig-accent) 12%,transparent)}
+#game #question{overflow-wrap:anywhere;text-wrap:balance;line-height:1.19}
+#game #bar{background:linear-gradient(90deg,var(--sig-rim),var(--sig-accent))}
+#game .gamehead{flex-wrap:wrap;gap:8px 12px}#game .gamehead button{min-height:44px}
+#game .actions{position:relative}.signature-dialog{width:min(92%,440px);max-height:85dvh;overflow:auto;border:1px solid #ad846c;border-radius:22px;background:#241a2a;color:#f5e3d1;padding:24px}
+.signature-dialog::backdrop{background:#0d0916d9}.signature-dialog h2{font:normal 36px/1.1 var(--display,Georgia,serif)}
+#game .playing.reveal{animation:sig-arrive var(--sig-speed) cubic-bezier(.18,.8,.26,1) both}
+#game .playing.reveal .symbol{animation:sig-emblem 480ms ease-out both}
+#game .playing[data-special="yes"].reveal::after{animation:sig-golden 550ms ease-out both}
+.cover-art.sig-first .cover-card.left{animation:sig-fan-left 740ms cubic-bezier(.18,.7,.25,1) both}
+.cover-art.sig-first .cover-card.right{animation:sig-fan-right 740ms cubic-bezier(.18,.7,.25,1) both}
+.cover-art.sig-first .cover-card.front{animation:sig-emblem 740ms cubic-bezier(.18,.7,.25,1) both}
+#closing:not([hidden]) .closing-card{animation:sig-last 650ms cubic-bezier(.18,.7,.25,1) both}
+@keyframes sig-arrive{from{opacity:.08;translate:12px 5px;scale:.985;rotate:.6deg}to{opacity:1;translate:0;scale:1;rotate:0deg}}
+@keyframes sig-emblem{from{opacity:.4;scale:.94}to{opacity:1;scale:1}}
+@keyframes sig-fan-left{from{opacity:0;translate:22px 0}to{opacity:1;translate:0}}
+@keyframes sig-fan-right{from{opacity:0;translate:-22px 0}to{opacity:1;translate:0}}
+@keyframes sig-golden{0%{opacity:.35;box-shadow:inset 0 0 20px #e5bc7440}45%{opacity:1;box-shadow:inset 0 0 26px #e5bc7460}100%{box-shadow:none}}
+@keyframes sig-last{from{opacity:0;scale:.97;translate:0 12px}to{opacity:1;scale:1;translate:0}}
+.sig-setup-nav{margin:14px 0 18px}.sig-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.sig-steps button{display:flex;flex-direction:column;align-items:center;gap:5px;min-height:44px;min-width:0;padding:6px 1px;background:transparent;border:0;color:var(--muted);font-size:10px;overflow-wrap:anywhere}.sig-steps button:before{content:"";height:4px;width:100%;background:#503b50;border-radius:3px}.sig-steps button[aria-current="step"]{color:#f4d8b9;font-weight:750}.sig-steps button[aria-current="step"]:before,.sig-steps button.sig-done:before{background:#d8aa80}.sig-stage-title{font:normal clamp(30px,6vw,43px)/1.12 var(--display,Georgia,serif);margin:8px 0}.sig-stage-hint{font-size:14px;color:var(--muted);margin:6px 0 14px}
+.sig-stage{min-width:0}.sig-stage>.panel{min-width:0}.sig-actions{position:sticky;bottom:0;z-index:5;display:flex;gap:8px;align-items:center;padding:10px 0 max(10px,env(safe-area-inset-bottom));margin-top:16px;background:linear-gradient(0deg,#181322 85%,#18132200);border-top:1px solid #a17b6555}.sig-actions button{flex:1 1 0;min-width:0;white-space:normal;overflow-wrap:anywhere}.sig-actions .primary{flex:2 1 0}.sig-advanced{margin:12px 0;padding:14px;border:1px solid var(--line);border-radius:16px;background:#241d30}.sig-advanced summary{cursor:pointer;min-height:44px;padding:10px 0;color:#efd1b1;font-weight:700}.sig-summary{padding:18px;border:1px solid #ae8569;border-radius:16px;background:linear-gradient(135deg,#432d40,#211725);line-height:1.6}.sig-summary p{margin:8px 0;color:#f4e0d0}.sig-deck-help{margin:0 0 14px;color:var(--muted);font-size:13px}.sig-deck-more{margin:12px 0}.sig-deck-grid .deck.active{box-shadow:inset 0 0 0 1px #e7c29e88,0 3px 10px #0003}.sig-deck-grid .deck{position:relative;min-width:0}.sig-deck-grid .deck.active:after{content:"✓";position:absolute;right:8px;top:5px;color:#f2d6b1;font-weight:bold;font-size:11px}.sig-deck-grid .deck span:last-child{padding-right:8px;overflow-wrap:anywhere}
+@media(max-width:360px){.sig-steps button{font-size:9px}.sig-actions button{padding-inline:8px}.sig-deck-grid{grid-template-columns:1fr 1fr}.sig-deck-grid .deck{gap:5px;padding:8px}.sig-deck-grid .deck .deck-icon{flex-basis:28px;height:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+html[data-signature-motion="off"] *,html[data-signature-motion="off"] *::before,html[data-signature-motion="off"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
