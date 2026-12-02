@@ -5,7 +5,7 @@ const ids=['fgPanel','fgFamily','fgProposal','fgStart','fgOther','fgReturn'],nod
 const card={id:'mid-test'},deck={id:'mid-zone',adult:true,midnightOnly:true},cfg={mode:'midnight',adult:true,adultTier:4,maxCardIntensity:4};
 const session={ids:['a','b','c',card.id],pos:3,config:cfg,rhythm:'normal'};
 let updates=0,stops=0;
-const src=a.slice(a.indexOf('const FG_PROPOSALS='),a.indexOf('function offlineStatus()'));
+const src=a.slice(a.indexOf('const FG_PROPOSALS='),a.indexOf('/* RC8.6'));
 const api=vm.runInNewContext(src+';({FG_PROPOSALS,fgEligible,fgOptions,fgRender,fgReset,state:()=>fgState})',{session,onboardingAge:'adult',byId:{[card.id]:card},deckBy:{'mid-zone':deck,undefined:deck},$:id=>nodes[id],pauseRequired:()=>false,updateClock:()=>updates++,stopMiniTimer:()=>stops++});
 card.deck=deck.id;
 assert.equal(api.FG_PROPOSALS.length,24);
@@ -32,5 +32,5 @@ session.pos=2;api.fgRender(card,deck);assert.ok(nodes.fgPanel.hidden);
 for(const id of ids)assert.ok(h.includes('id="'+id+'"'));
 assert.ok(a.includes('const quiet=calmEnabled()||fgState?.active===true'));
 assert.ok(a.includes('function display(){fgReset();')&&a.includes('function show(screen){fgReset();'));
-assert.ok(read('sw.js').includes('./app.js?v=432')&&h.includes('app.js?v=432'));
+assert.ok(read('sw.js').includes('./app.js?v=433')&&h.includes('app.js?v=433'));
 console.log('PASS — Fuera de Guion inventory, age, scope, ceiling, rhythm, temporary state and cache');

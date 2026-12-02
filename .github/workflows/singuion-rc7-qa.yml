@@ -35,6 +35,7 @@ jobs:
           node tests/research-rc8.cjs
           node tests/research-rc83.cjs
           node tests/fuera-guion.cjs
+          node tests/dados-midnight.cjs
       - name: Install browsers
         run: |
           npm install --no-save --package-lock=false playwright@1.51.1
