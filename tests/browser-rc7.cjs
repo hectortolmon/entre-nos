@@ -29,7 +29,7 @@ const base=new URL(process.argv[2]||'http://127.0.0.1:8765/');
    await p.locator('#finishNow').click();await p.locator('#end').waitFor();
    await p.goto(base.href);await p.locator('#wizardAdults').click();await p.locator('#wizardFriends').click();await p.locator('#wizardVibe [data-vibe="flirt"]').click();
    await p.locator('.sig-stage').nth(1).waitFor();assert.equal(await p.locator('#adult').isVisible(),true);assert.equal(await p.locator('#adult').isChecked(),false);
-   await p.locator('#adult').check();await p.locator('#consent[open]').waitFor();await p.locator('#cancelAdult').click();assert.equal(await p.locator('#adult').isChecked(),false);
+   await p.locator('#adult').click();await p.locator('#consent[open]').waitFor();await p.locator('#cancelAdult').click();assert.equal(await p.locator('#adult').isChecked(),false);
    if(engine.name()==='chromium'&&width===390){await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>!!navigator.serviceWorker.controller);await ctx.setOffline(true);await p.reload();await p.locator('#welcome').waitFor();assert.ok(await p.locator('#openFirstMoment').isVisible());await p.goto(new URL('atelier.html#solo',base).href);await p.locator('#soloStart').click();await p.locator('#soloCard').waitFor();await ctx.setOffline(false)}
    assert.deepEqual(errors,[]);console.log('PASS '+engine.name()+' '+width);
   }finally{await ctx.close()}
