@@ -74,3 +74,7 @@ Homologar códigos, ampliar bibliografía de 2020–2026, revisar individualment
 
 ## Dados de Medianoche — candidato RC8.6
 - Tres resultados: participante voluntario, acción o conversación y zona. 24 propuestas de contacto afectuoso o conversación sensorial y seis temas de conversación de nivel 4 (incluye ingle y lengua), no combinaciones sexuales automáticas. Sin persistir elecciones ni exigir participación. Animación CSS silenciosa de 2.1 s, neblina y cristal; respeta movimiento reducido. Disponible en sesiones adultas de Medianoche y pareja privada, respeta intensidad y ritmo ligero. No altera catálogo de cartas. Cache v433; pruebas agregadas; validación de navegador pendiente. No publicar main.
+
+## RC8.7 — cierre funcional del candidato
+- 60 propuestas Fuera de Guion, 15 por nivel, 6 familias; 30 resultados curados de dados conservados. Código de complicidad visible y editable durante partida, Sintonía con conteos agregados y sin preferencias íntimas, Misión secreta, Bingo y Sobre anónimo mediante un panel opcional, sin guardar elecciones. Solo adultos, no RAÍCES. No es anonimato garantizado en un teléfono compartido. El código no sustituye consentimiento. No se han añadido instrucciones sexuales explícitas. La ampliación editorial completa de Zona Prohibida, revisión especializada y piloto permanecen pendientes.
+- Cache v434 y pie RC8.7. QA pendiente, publicación únicamente tras resultado válido. 

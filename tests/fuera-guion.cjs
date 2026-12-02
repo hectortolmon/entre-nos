@@ -6,12 +6,12 @@ const card={id:'mid-test'},deck={id:'mid-zone',adult:true,midnightOnly:true},cfg
 const session={ids:['a','b','c',card.id],pos:3,config:cfg,rhythm:'normal'};
 let updates=0,stops=0;
 const src=a.slice(a.indexOf('const FG_PROPOSALS='),a.indexOf('/* RC8.6'));
-const api=vm.runInNewContext(src+';({FG_PROPOSALS,fgEligible,fgOptions,fgRender,fgReset,state:()=>fgState})',{session,onboardingAge:'adult',byId:{[card.id]:card},deckBy:{'mid-zone':deck,undefined:deck},$:id=>nodes[id],pauseRequired:()=>false,updateClock:()=>updates++,stopMiniTimer:()=>stops++});
+const api=vm.runInNewContext(src+';({FG_PROPOSALS,fgEligible,fgOptions,fgRender,fgReset,state:()=>fgState})',{session,onboardingAge:'adult',byId:{[card.id]:card},deckBy:{'mid-zone':deck,undefined:deck},$:id=>nodes[id],pauseRequired:()=>false,updateClock:()=>updates++,stopMiniTimer:()=>stops++,mdiceReset(){},mdiceRender(){}});
 card.deck=deck.id;
-assert.equal(api.FG_PROPOSALS.length,24);
-assert.equal(new Set(api.FG_PROPOSALS.map(p=>p[2])).size,24);
+assert.equal(api.FG_PROPOSALS.length,60);
+assert.equal(new Set(api.FG_PROPOSALS.map(p=>p[2])).size,60);
 assert.equal(new Set(api.FG_PROPOSALS.map(p=>p[1])).size,6);
-for(const t of [1,2,3,4]){assert.equal(api.fgOptions({...cfg,adultTier:t}).length,t*6);assert.equal(api.fgOptions({...cfg,maxCardIntensity:t}).length,t*6)}
+for(const t of [1,2,3,4]){assert.equal(api.fgOptions({...cfg,adultTier:t}).length,t*15);assert.equal(api.fgOptions({...cfg,maxCardIntensity:t}).length,t*15)}
 assert.ok(api.fgEligible(cfg,card,deck,'adult','normal'));
 for(const age of [null,'minor'])assert.ok(!api.fgEligible(cfg,card,deck,age,'normal'));
 for(const adult of [false,'true',null])assert.ok(!api.fgEligible({...cfg,adult},card,deck,'adult','normal'));
@@ -31,6 +31,6 @@ nodes.fgReturn.onclick();assert.equal(api.state(),null);assert.ok(nodes.fgPanel.
 session.pos=2;api.fgRender(card,deck);assert.ok(nodes.fgPanel.hidden);
 for(const id of ids)assert.ok(h.includes('id="'+id+'"'));
 assert.ok(a.includes('const quiet=calmEnabled()||fgState?.active===true'));
-assert.ok(a.includes('function display(){fgReset();')&&a.includes('function show(screen){fgReset();'));
-assert.ok(read('sw.js').includes('./app.js?v=433')&&h.includes('app.js?v=433'));
+assert.ok(a.includes('function display(){fgReset();')&&a.includes('function show(screen){extraClear();fgReset();'));
+assert.ok(read('sw.js').includes('./app.js?v=434')&&h.includes('app.js?v=434'));
 console.log('PASS — Fuera de Guion inventory, age, scope, ceiling, rhythm, temporary state and cache');
