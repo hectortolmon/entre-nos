@@ -32,3 +32,10 @@ Homologar códigos, ampliar bibliografía de 2020–2026, revisar individualment
 - Escucha Atelier: invitación opcional cada tercera posición si la carta es pregunta no adulta de profundidad ≥3; sin registros, turnos nuevos ni obligación de responder. Hipótesis de diseño por pilotar.
 - Peques: alternativa visible de respuesta verbal, gesto, señalamiento, dibujo imaginario o pasar. No añade cartas.
 - En retos adultos, «Solo conversar» sustituye el texto de la propuesta por una pregunta general sobre adaptación, sin registrar la elección. El control de retiro del acuerdo termina inmediatamente la partida sin cierre adulto; no verifica consentimiento real. La eliminación de la sesión guardada se comprueba y se avisa si falla.
+
+
+## RC8.2 · revisión 429
+- 48 nuevas cartas: 12 Peques, 12 humor, 12 amistad y escucha, 12 conversación adulta (After Dark, Atracción y Límites). Sin mazos nuevos ni cambios al texto original.
+- 11 fichas prioritarias, seis nuevas cotejadas por DOI y página de publicación (2015, 2024, 2025, 2026). Transferencia indirecta; ninguna carta validada. Los candidatos históricos no se cuentan como equivalencias confirmadas.
+- Fichas nuevas: constructo, cluster, evidencia, respuesta opcional, intensidad y revisión provisional. El inventario enlaza además las 32 Peques anteriores al cluster sin modificar las cartas originales.
+- 1865 cartas jugables; 44 Peques. La ejecución real 46972253689 falló por un selector ambiguo («5 cartas»/«15 cartas»); se corrigió el selector y se añadió prueba de ciencia offline. Nueva ejecución pendiente de comprobar.

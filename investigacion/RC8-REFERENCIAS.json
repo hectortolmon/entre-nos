@@ -1,19 +1,21 @@
 {
-  "version": "RC8.1",
+  "version": "RC8.2",
   "date": "2026-12-02",
   "scope": "Metadatos bibliográficos comprobados en páginas de publicación o PubMed; sin evaluación formal del riesgo de sesgo.",
   "inventory": {
-    "total": 1817,
+    "total": 1865,
     "thematic": 43,
     "specialBanks": 3,
     "withLegacyRefs": 625,
     "legacyCodes": 26,
     "legacyMapped": 7,
     "legacyUnresolved": 19,
-    "earlyYears": 32,
+    "earlyYears": 44,
     "adultChallenges": 139,
-    "uniqueIds": 1817,
-    "verifiedNewSources": 5
+    "uniqueIds": 1865,
+    "verifiedNewSources": 11,
+    "withEvidenceCluster": 80,
+    "newEditorialCards": 48
   },
   "verifiedSources": [
     {
@@ -65,6 +67,66 @@
       "area": "Comunicación íntima adulta",
       "grade": "indirecta correlacional",
       "application": "Orienta comunicación de preferencias y límites entre adultos; no implica causalidad ni recomienda prácticas."
+    },
+    {
+      "id": "RC8-LAUGH15",
+      "year": 2015,
+      "title": "Putting laughter in context: Shared laughter as behavioral indicator of relationship well-being",
+      "doi": "10.1111/pere.12095",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26957946/",
+      "area": "Humor compartido",
+      "grade": "indirecta observacional",
+      "application": "Orienta humor afiliativo; la risa compartida se estudió como indicador, no como efecto demostrado de una carta."
+    },
+    {
+      "id": "RC8-BOARD24",
+      "year": 2024,
+      "title": "Playing Board Games to Increase Emotional Competencies in School-Age Children and Older People: A Systematic Review",
+      "doi": "10.1080/01490400.2024.2373415",
+      "url": "https://doi.org/10.1080/01490400.2024.2373415",
+      "area": "Juego analógico",
+      "grade": "indirecta heterogénea",
+      "application": "Orienta conversación e interacción lúdica; no extrapolar resultados a preescolares ni a SinGuion."
+    },
+    {
+      "id": "RC8-PLAY24",
+      "year": 2024,
+      "title": "Extending the study of playfulness in romantic life: Analyzing associations with attachment and jealousy in same-gender and opposite-gender couples",
+      "doi": "10.1038/s41598-024-70979-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39215046/",
+      "area": "Complicidad adulta",
+      "grade": "indirecta correlacional",
+      "application": "Inspira reformulación lúdica y complicidad; no permite diagnosticar apego ni celos."
+    },
+    {
+      "id": "RC8-LISTEN25",
+      "year": 2025,
+      "title": "High-quality listening behaviors linked to social connection between strangers",
+      "doi": "10.1038/s44271-025-00342-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41272285/",
+      "area": "Escucha y conexión",
+      "grade": "indirecta",
+      "application": "Orienta escucha y seguimiento opcional; estudia conversaciones entre desconocidos."
+    },
+    {
+      "id": "RC8-LISTEN26",
+      "year": 2026,
+      "title": "Listening across the divide: High-quality listening promotes speakers' state well-being through basic psychological need satisfaction during disagreements",
+      "doi": "10.1037/pspi0000525",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42295280/",
+      "area": "Escucha ante diferencias",
+      "grade": "indirecta experimental y de campo",
+      "application": "Inspira escuchar sin imponer acuerdo; no demuestra eficacia de SinGuion."
+    },
+    {
+      "id": "RC8-SYMBOL26",
+      "year": 2026,
+      "title": "Systematic literature review of research into symbolization processes in preschool education",
+      "doi": "10.1177/02109395261417478",
+      "url": "https://doi.org/10.1177/02109395261417478",
+      "area": "Juego simbólico",
+      "grade": "indirecta",
+      "application": "Inspira representación y co-creación; no valida cartas ni hitos del desarrollo."
     }
   ],
   "legacyCodes": [
@@ -257,10 +319,84 @@
     {
       "id": "juego_guiado_creativo",
       "sourceIds": [
-        "RC8-SKENE22"
+        "RC8-SKENE22",
+        "RC8-SYMBOL26"
       ],
-      "scope": "32 cartas earlyYears; vínculo de tipo de actividad, no validación individual",
+      "scope": "44 cartas earlyYears; evidencia del tipo de actividad, no validación individual",
       "status": "propuesta_editorial"
+    },
+    {
+      "id": "humor_afiliativo",
+      "sourceIds": [
+        "RC8-LAUGH15",
+        "RC8-PLAY24"
+      ],
+      "scope": "12 cartas originales RC8.2",
+      "status": "propuesta_editorial"
+    },
+    {
+      "id": "escucha_reciprocidad",
+      "sourceIds": [
+        "RC8-LISTEN25",
+        "RC8-LISTEN26",
+        "RC8-LAUR98"
+      ],
+      "scope": "12 cartas originales RC8.2",
+      "status": "propuesta_editorial"
+    },
+    {
+      "id": "complicidad_adulta",
+      "sourceIds": [
+        "RC8-PLAY24",
+        "RC8-MALLORY22"
+      ],
+      "scope": "8 cartas originales RC8.2",
+      "status": "propuesta_editorial"
+    },
+    {
+      "id": "comunicacion_adulta",
+      "sourceIds": [
+        "RC8-MALLORY22",
+        "RC8-LISTEN26"
+      ],
+      "scope": "4 cartas originales RC8.2",
+      "status": "propuesta_editorial"
+    }
+  ],
+  "historicalCrosswalkCandidates": [
+    {
+      "codes": [
+        "RESP",
+        "RESP23"
+      ],
+      "candidateIds": [
+        "RC8-LAUR98",
+        "RC8-LISTEN25",
+        "RC8-LISTEN26"
+      ],
+      "status": "relación temática, no equivalencia histórica"
+    },
+    {
+      "codes": [
+        "HUM",
+        "PLAY"
+      ],
+      "candidateIds": [
+        "RC8-LAUGH15",
+        "RC8-PLAY24",
+        "RC8-BOARD24"
+      ],
+      "status": "candidatos, no homologación"
+    },
+    {
+      "codes": [
+        "SEX",
+        "AUTSEX"
+      ],
+      "candidateIds": [
+        "RC8-MALLORY22"
+      ],
+      "status": "candidato por tema; equivalencia no confirmada"
     }
   ]
 }
