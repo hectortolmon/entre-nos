@@ -1,0 +1,23 @@
+/* Compact setup: all settings remain accessible, collapsed by default. */
+#setup .compact-intro{margin:16px 0 12px;font-size:14px;color:#d9c3cb;line-height:1.5}
+#setup .compact-ready{position:sticky;top:0;z-index:6;background:#191321f5;border:1px solid #ae856966;border-radius:16px;padding:12px;margin:12px 0 16px;box-shadow:0 6px 20px #0004}
+#setup .compact-ready h2{font:normal clamp(23px,5vw,30px)/1.15 var(--display,Georgia,serif);margin:0 0 5px;color:#f5e3c4}
+#setup .compact-ready p{margin:3px 0 8px;line-height:1.4;color:#d9c3cb;font-size:12px}
+#setup .compact-ready .primary,#setup .compact-ready .secondary{min-height:44px;margin:4px 0 0}
+#setup .compact-ready .primary:disabled{opacity:.6}
+#setup .compact-block{margin:8px 0;border:1px solid #92705866;border-radius:14px;background:#241a2b;min-width:0;overflow-wrap:anywhere}
+#setup .compact-block>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 20px;gap:5px 12px;align-items:center;padding:15px;min-height:65px}
+#setup .compact-block>summary::-webkit-details-marker{display:none}
+#setup .compact-block>summary::after{content:"+";font-size:22px;color:#e3b998;grid-column:2;grid-row:1/3;text-align:center}
+#setup .compact-block[open]>summary::after{content:"−"}
+#setup .compact-block[open]>summary{border-bottom:1px solid #92705855}
+#setup .compact-block>summary strong{display:block;font-size:15px;font-weight:650;color:#f4e3d1}
+#setup .compact-block>summary small{display:block;color:#cbb9c6;line-height:1.4;font-size:12px;grid-column:1}
+#setup .compact-block>summary:focus-visible{outline:2px solid #efd3ad;outline-offset:-3px;border-radius:14px}
+#setup .compact-body{padding:0 10px 10px;min-width:0}
+#setup .compact-body>.panel{margin:8px 0;padding:12px;background:transparent;border:0;box-shadow:none}
+#setup .compact-body>.panel>.eyebrow{margin-top:4px}
+#setup .compact-footer{margin:18px 0;color:#cbb9c6;text-align:center}
+#setup .compact-block:not([open])>.compact-body{display:none}
+@media(max-width:360px){#setup .compact-ready{padding:10px}#setup .compact-block>summary{padding:12px}}
+@media(max-height:520px){#setup .compact-ready{position:relative;top:auto}}
