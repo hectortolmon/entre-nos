@@ -2,6 +2,8 @@ name: SinGuion RC7 QA
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: [signature-rc7-visual]
   workflow_dispatch:
 permissions:
   contents: read
