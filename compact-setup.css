@@ -21,3 +21,5 @@
 #setup .compact-block:not([open])>.compact-body{display:none}
 @media(max-width:360px){#setup .compact-ready{padding:10px}#setup .compact-block>summary{padding:12px}}
 @media(max-height:520px){#setup .compact-ready{position:relative;top:auto}}
+
+#setup .compact-advanced .compact-block{background:#201724;margin:8px 0}#setup .compact-advanced>.compact-body{padding-top:5px}
