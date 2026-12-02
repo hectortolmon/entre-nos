@@ -14,5 +14,5 @@
 @keyframes sg-emblem-confirm{0%{opacity:.68;transform:scale(.96)}48%{opacity:1;transform:scale(1.085);filter:drop-shadow(0 0 7px #edbd9670)}100%{opacity:1;transform:scale(1)}}
 @keyframes sg-open{from{opacity:.28;translate:0 8px}to{opacity:1;translate:0 0}}
 @keyframes sg-summary-update{0%{opacity:.6}50%{color:#f6d5ac}100%{opacity:1}}
-@media(prefers-reduced-motion:reduce){#setup *,#welcome *{animation:none!important;transition:none!important;transform:none!important;translate:none!important}}
+@media(prefers-reduced-motion:reduce){#setup *,#welcome *{animation:none!important;transition:none!important}}
 html[data-signature-motion="off"] #setup *,html[data-signature-motion="off"] #welcome *{animation:none!important;transition:none!important}
