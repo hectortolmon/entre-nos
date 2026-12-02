@@ -16,3 +16,42 @@
 @keyframes sg-summary-update{0%{opacity:.6}50%{color:#f6d5ac}100%{opacity:1}}
 @media(prefers-reduced-motion:reduce){#setup *,#welcome *{animation:none!important;transition:none!important}}
 html[data-signature-motion="off"] #setup *,html[data-signature-motion="off"] #welcome *{animation:none!important;transition:none!important}
+
+/* Atelier Motion — unified tactile feedback and card choreography. */
+:root{--atelier-ease:cubic-bezier(.2,.72,.22,1)}
+#welcome button,#setup button,#game button,#firstMoment button,#closing button{transition:transform 130ms ease-out,box-shadow 180ms ease-out,filter 180ms ease-out;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#welcome button:active:not(:disabled),#setup button:active:not(:disabled),#game button:active:not(:disabled),#firstMoment button:active:not(:disabled),#closing button:active:not(:disabled){transform:scale(.965);filter:brightness(1.15);box-shadow:inset 0 0 0 1px #e4ba8e99}
+[data-atelier-touch="yes"]{animation:atelier-touch 220ms var(--atelier-ease) both}
+#welcome [data-sg-panel-feedback="yes"],#setup[data-sg-panel-feedback="yes"]{animation:atelier-panel 490ms var(--atelier-ease) both}
+#welcome [data-sg-panel-feedback="yes"]>h2,#welcome [data-sg-panel-feedback="yes"]>.eyebrow{animation:atelier-panel-title 500ms var(--atelier-ease) both}
+#welcome [data-sg-panel-feedback="yes"]>button,#welcome [data-sg-panel-feedback="yes"] .vibe-option{animation:atelier-panel-option 430ms var(--atelier-ease) both}
+#welcome [data-sg-panel-feedback="yes"]>button:nth-of-type(2),#welcome [data-sg-panel-feedback="yes"] .vibe-option:nth-of-type(2){animation-delay:45ms}
+#welcome [data-sg-panel-feedback="yes"]>button:nth-of-type(3),#welcome [data-sg-panel-feedback="yes"] .vibe-option:nth-of-type(3){animation-delay:90ms}
+#setup[data-sg-panel-feedback="yes"] .compact-essential,#setup[data-sg-panel-feedback="yes"] .compact-ready,#setup[data-sg-panel-feedback="yes"] .compact-options{animation:atelier-panel-option 450ms var(--atelier-ease) both}
+#setup[data-sg-panel-feedback="yes"] .compact-ready{animation-delay:55ms}
+#setup[data-sg-panel-feedback="yes"] .compact-options{animation-delay:100ms}
+#game[data-atelier-screen="yes"]>.gamehead,#game[data-atelier-screen="yes"]>.meta,#game[data-atelier-screen="yes"]>.track,#game[data-atelier-screen="yes"]>.journey-mood{animation:atelier-panel 390ms var(--atelier-ease) both}
+#game[data-atelier-screen="yes"]>.responsive-game-controls{animation:atelier-panel 480ms var(--atelier-ease) both}
+#closing[data-atelier-screen="yes"],#end[data-atelier-screen="yes"],#welcome[data-atelier-screen="yes"]{animation:atelier-panel 480ms var(--atelier-ease) both}
+/* The runtime owns the single reveal; legacy reveal animations do not compete. */
+#game #playing[data-atelier-card="first"]{animation:atelier-first 660ms var(--atelier-ease) both;transform-origin:50% 72%}
+#game #playing[data-atelier-card="next"]{animation:atelier-next 480ms var(--atelier-ease) both;transform-origin:50% 68%}
+#game #playing[data-atelier-card="previous"]{animation:atelier-previous 480ms var(--atelier-ease) both;transform-origin:50% 68%}
+#game #playing[data-atelier-card] #symbol{animation:atelier-emblem 470ms var(--atelier-ease) both}
+#game #playing[data-atelier-card] #question,#game #playing[data-atelier-card] #target{animation:atelier-words 420ms var(--atelier-ease) both}
+#game #playing[data-atelier-card="first"] #question{animation-delay:100ms}
+#game #playing[data-atelier-card]::after{animation:atelier-rim 560ms ease-out both}
+#game #playing[data-atelier-exit="yes"]{animation:none!important}
+#game #playing[data-atelier-exit="yes"] *{animation:none!important}
+@keyframes atelier-touch{0%{transform:scale(.965);filter:brightness(1.17)}100%{transform:scale(1);filter:brightness(1)}}
+@keyframes atelier-panel{0%{opacity:.22;transform:translateY(10px)}100%{opacity:1;transform:none}}
+@keyframes atelier-panel-title{0%{opacity:.15;transform:translateY(9px)}100%{opacity:1;transform:none}}
+@keyframes atelier-panel-option{0%{opacity:.12;transform:translateY(8px)}100%{opacity:1;transform:none}}
+@keyframes atelier-first{0%{opacity:0;transform:perspective(1100px) translateY(22px) rotateX(8deg) scale(.955)}48%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes atelier-next{0%{opacity:0;transform:perspective(1100px) translate(18px,10px) rotateY(-7deg) scale(.975)}48%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes atelier-previous{0%{opacity:0;transform:perspective(1100px) translate(-18px,10px) rotateY(7deg) scale(.975)}48%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes atelier-emblem{0%{opacity:.15;transform:scale(.92)}100%{opacity:1;transform:none}}
+@keyframes atelier-words{0%{opacity:0;transform:translateY(5px)}100%{opacity:1;transform:none}}
+@keyframes atelier-rim{0%{box-shadow:inset 0 0 0 #f4d0a500}35%{box-shadow:inset 0 0 18px #f4d0a54d}100%{box-shadow:inset 0 0 0 #f4d0a500}}
+@media(prefers-reduced-motion:reduce){#welcome *,#setup *,#game *,#closing *,#end *,#firstMoment *{animation:none!important;transition:none!important}}
+html[data-signature-motion="off"] #welcome *,html[data-signature-motion="off"] #setup *,html[data-signature-motion="off"] #game *,html[data-signature-motion="off"] #closing *,html[data-signature-motion="off"] #end *{animation:none!important;transition:none!important}
