@@ -81,3 +81,6 @@ Homologar códigos, ampliar bibliografía de 2020–2026, revisar individualment
 
 ## RC8.8 — A puerta cerrada para parejas y grupos
 - Ruta directa en selector de ambiente para pareja y grupo (18+), intensidad visible en configuración. Las 40 cartas mantienen ID y texto original de pareja; grupo usa 40 formulaciones adaptadas, sin asumir una relación entre asistentes. No se incrementa el catálogo. Amigos/Fiesta/Libre nivel 3; Zona Prohibida grupal sigue en Medianoche. Fuera de Guion y dados disponibles con los límites del grupo. Pruebas añadidas; publicación sujeta a QA.
+
+## RC8.9 — una actividad a la vez
+- Dados, Fuera de Guion y dinámicas sociales pasan a una pantalla modal exclusiva intercalada al avanzar tras al menos tres cartas normales y con al menos cuatro posiciones entre interludios. Evita cartas especiales vecinas, ritmo ligero, menores y modalidades incompatibles. Solo cartas desactiva interludios. El código de complicidad sigue accesible por etiqueta. Navegación principal sin paneles apilados, avisos abreviados y controles secundarios en menú desplegable. Cache v436. QA antes de publicar.

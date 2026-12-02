@@ -6,7 +6,7 @@ const card={id:'mid-test'},deck={id:'mid-zone',adult:true,midnightOnly:true},cfg
 const session={ids:['a','b','c',card.id],pos:3,config:cfg,rhythm:'normal'};
 let updates=0,stops=0;
 const src=a.slice(a.indexOf('const FG_PROPOSALS='),a.indexOf('/* RC8.6'));
-const api=vm.runInNewContext(src+';({FG_PROPOSALS,fgEligible,fgOptions,fgRender,fgReset,state:()=>fgState})',{session,onboardingAge:'adult',byId:{[card.id]:card},deckBy:{'mid-zone':deck,undefined:deck},$:id=>nodes[id],pauseRequired:()=>false,updateClock:()=>updates++,stopMiniTimer:()=>stops++,mdiceReset(){},mdiceRender(){}});
+const api=vm.runInNewContext(src+';({FG_PROPOSALS,fgEligible,fgOptions,fgRender,fgReset,state:()=>fgState})',{session,onboardingAge:'adult',byId:{[card.id]:card},deckBy:{'mid-zone':deck,undefined:deck},$:id=>nodes[id],pauseRequired:()=>false,updateClock:()=>updates++,stopMiniTimer:()=>stops++,mdiceReset(){},mdiceRender(){},surpriseDone(){}});
 card.deck=deck.id;
 assert.equal(api.FG_PROPOSALS.length,60);
 assert.equal(new Set(api.FG_PROPOSALS.map(p=>p[2])).size,60);
@@ -31,6 +31,6 @@ nodes.fgReturn.onclick();assert.equal(api.state(),null);assert.ok(nodes.fgPanel.
 session.pos=2;api.fgRender(card,deck);assert.ok(nodes.fgPanel.hidden);
 for(const id of ids)assert.ok(h.includes('id="'+id+'"'));
 assert.ok(a.includes('const quiet=calmEnabled()||fgState?.active===true'));
-assert.ok(a.includes('function display(){fgReset();')&&a.includes('function show(screen){extraClear();fgReset();'));
-assert.ok(read('sw.js').includes('./app.js?v=435')&&h.includes('app.js?v=435'));
+assert.ok(a.includes('function display(){surpriseReset();fgReset();')&&a.includes('function show(screen){surpriseReset();surpriseSession=null;surpriseUsed=new Set();extraClear();fgReset();'));
+assert.ok(read('sw.js').includes('./app.js?v=436')&&h.includes('app.js?v=436'));
 console.log('PASS — Fuera de Guion inventory, age, scope, ceiling, rhythm, temporary state and cache');
