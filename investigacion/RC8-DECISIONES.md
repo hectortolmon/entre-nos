@@ -1,0 +1,29 @@
+# RC8.1 — The Science of Play
+
+Base: bb10ac35eaa167cfb1d6b5a7b2a95166db71c666. Informe integral de investigación avanzada (2 de diciembre de 2026), cotejo independiente de cinco metadatos de publicaciones en PubMed o editor. No revisión sistemática propia ni validación de SinGuion.
+
+## Inventario
+{
+  "total": 1817,
+  "thematic": 43,
+  "specialBanks": 3,
+  "withLegacyRefs": 625,
+  "legacyCodes": 26,
+  "legacyMapped": 7,
+  "legacyUnresolved": 19,
+  "earlyYears": 32,
+  "adultChallenges": 139,
+  "uniqueIds": 1817,
+  "verifiedNewSources": 5
+}
+
+El CSV registra metadatos existentes, no una revisión de cada texto. Los 32 vínculos de cluster Peques son propuestas de transferencia; no se modifican las referencias originales. Los códigos históricos sin correspondencia verificable quedan explícitamente pendientes. Las siete fichas históricas de RAÍCES se conservan sin afirmación de reverificación en esta etapa.
+
+## Evidencia → cambio → prueba
+- RC8-SKENE22: juego guiado y agencia infantil → documentar Peques y cluster de evidencia → 32 IDs con vínculo preliminar; no validar resultados de aprendizaje.
+- RC8-LAUR98 y RC8-CONNECTIONS23: revelación/responsividad y precedente de juego de cartas → favorecer progresión suave y preservar opciones de paso → prueba de umbral de exposición y orden con alternativas. Escucha Atelier se mantiene propuesta de piloto.
+- RC8-SOCIAL23: contexto y diversidad de juego → mantener distintos ambientes y no exigir profundidad → preservar todos los mazos y cartas.
+- RC8-MALLORY22 y el informe sobre consentimiento contextual: comunicación de preferencias → panel efímero para retos adultos, antes de cualquier participación; no impone confirmar para avanzar, no almacena aceptación, no acredita consentimiento. Todas las cartas adultas requieren revisión de tipo de interacción; no se ha clasificado cada texto ni verificado que todos los retos de contacto estén identificados.
+
+## Pendiente
+Homologar códigos, ampliar bibliografía de 2020–2026, revisar individualmente las cartas (especialmente menores y 18+), identificar contacto/proximidad/fantasía con revisión humana, aplicar y probar retiro de consentimiento a mitad de partida, nuevas mecánicas de escucha y respuesta libre, modo tranquilo, protocolo piloto y QA real. No publicar en main hasta revisar la rama candidata.

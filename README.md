@@ -43,3 +43,7 @@ Candidato: capa Signature (paletas contextuales, animaciones breves, tonos origi
 ## RC7.2 — Signature Art & Live Experience
 
 [Inventory and scope](investigacion/SIGNATURE-ART-LIVE-RC7.md). Dedicated SVG emblems for every deck; original artwork protected; live menu changes next card only inside already selected session. Browser QA pending.
+
+## RC8.1 — Research & Experience (rama experimental)
+
+Registro de referencias e inventario de cartas, ciencia.html, progresión de exposición personal más gradual cuando existen alternativas, confirmación antes de revelar saltos bruscos, aviso de acuerdo específico para retos adultos y documentación RAÍCES actualizada. El aviso no verifica el consentimiento de cada persona ni autoriza contacto; sus decisiones no se guardan. Sin modificación de cartas originales ni afirmación de eficacia. Pruebas de navegador, revisión especializada y piloto pendientes.

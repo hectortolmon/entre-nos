@@ -1,0 +1,266 @@
+{
+  "version": "RC8.1",
+  "date": "2026-12-02",
+  "scope": "Metadatos bibliográficos comprobados en páginas de publicación o PubMed; sin evaluación formal del riesgo de sesgo.",
+  "inventory": {
+    "total": 1817,
+    "thematic": 43,
+    "specialBanks": 3,
+    "withLegacyRefs": 625,
+    "legacyCodes": 26,
+    "legacyMapped": 7,
+    "legacyUnresolved": 19,
+    "earlyYears": 32,
+    "adultChallenges": 139,
+    "uniqueIds": 1817,
+    "verifiedNewSources": 5
+  },
+  "verifiedSources": [
+    {
+      "id": "RC8-CONNECTIONS23",
+      "year": 2023,
+      "title": "Iterative Design, Feasibility, and Preliminary Efficacy Testing for the Development of a Cooperative Card Game Intervention to Reduce Loneliness and Foster Social Connection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37279459/",
+      "doi": "10.1089/g4h.2022.0245",
+      "area": "Juego cooperativo",
+      "grade": "directa preliminar",
+      "application": "Precedente de juego de cartas conversacional; no valida SinGuion."
+    },
+    {
+      "id": "RC8-SOCIAL23",
+      "year": 2023,
+      "title": "Social gaming: A systematic review",
+      "url": "https://doi.org/10.1016/j.chb.2023.107851",
+      "doi": "10.1016/j.chb.2023.107851",
+      "area": "Ciencias del juego",
+      "grade": "indirecta",
+      "application": "Diversidad de contextos sociales; la revisión estudia juegos digitales, no este juego."
+    },
+    {
+      "id": "RC8-LAUR98",
+      "year": 1998,
+      "title": "Intimacy as an interpersonal process: the importance of self-disclosure, partner disclosure, and perceived partner responsiveness in interpersonal exchanges",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9599440/",
+      "doi": "10.1037/0022-3514.74.5.1238",
+      "area": "Comunicación interpersonal",
+      "grade": "indirecta",
+      "application": "Inspiración para escucha y reciprocidad, sin prometer intimidad."
+    },
+    {
+      "id": "RC8-SKENE22",
+      "year": 2022,
+      "title": "Can guidance during play enhance children's learning and development in educational contexts? A systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35018635/",
+      "doi": "10.1111/cdev.13730",
+      "area": "Juego infantil",
+      "grade": "indirecta",
+      "application": "Orienta juego guiado flexible y elección infantil; no demuestra que una carta produzca un beneficio."
+    },
+    {
+      "id": "RC8-MALLORY22",
+      "year": 2022,
+      "title": "Dimensions of couples' sexual communication, relationship satisfaction, and sexual satisfaction: A meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34968095/",
+      "doi": "10.1037/fam0000946",
+      "area": "Comunicación íntima adulta",
+      "grade": "indirecta correlacional",
+      "application": "Orienta comunicación de preferencias y límites entre adultos; no implica causalidad ni recomienda prácticas."
+    }
+  ],
+  "legacyCodes": [
+    {
+      "code": "ARON",
+      "cards": 15,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "AUT",
+      "cards": 180,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "AUTSEX",
+      "cards": 54,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "DES18",
+      "cards": 16,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "DIFF24",
+      "cards": 16,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "DISC",
+      "cards": 45,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "FANT24",
+      "cards": 38,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "FIE",
+      "cards": 60,
+      "status": "documentada_historica_no_reverificada",
+      "source": {
+        "author": "Fiese et al. (2002)",
+        "title": "A review of 50 years of research on naturally occurring family routines and rituals",
+        "url": "https://doi.org/10.1037/0893-3200.16.4.381"
+      }
+    },
+    {
+      "code": "FIV08",
+      "cards": 90,
+      "status": "documentada_historica_no_reverificada",
+      "source": {
+        "author": "Fivush, R. (2008)",
+        "title": "Remembering and reminiscing: How individual lives are constructed in family narratives",
+        "url": "https://doi.org/10.1177/1750698007083888"
+      }
+    },
+    {
+      "code": "FIV11",
+      "cards": 60,
+      "status": "documentada_historica_no_reverificada",
+      "source": {
+        "author": "Fivush et al. (2011)",
+        "title": "Personal and intergenerational narratives in relation to adolescents' well-being",
+        "url": "https://doi.org/10.1002/cd.288"
+      }
+    },
+    {
+      "code": "FWB09",
+      "cards": 120,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "FWBLONG",
+      "cards": 30,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "FWBRULE",
+      "cards": 60,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "FWBSEX",
+      "cards": 30,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "HUM",
+      "cards": 90,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "KOE",
+      "cards": 60,
+      "status": "documentada_historica_no_reverificada",
+      "source": {
+        "author": "Koerner & Fitzpatrick (2002)",
+        "title": "Understanding Family Communication Patterns and Family Functioning",
+        "url": "https://doi.org/10.1080/23808985.2002.11679010"
+      }
+    },
+    {
+      "code": "MOR",
+      "cards": 30,
+      "status": "documentada_historica_no_reverificada",
+      "source": {
+        "author": "Morris et al. (2007)",
+        "title": "The Role of the Family Context in the Development of Emotion Regulation",
+        "url": "https://doi.org/10.1111/j.1467-9507.2007.00389.x"
+      }
+    },
+    {
+      "code": "NOV19",
+      "cards": 8,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "OTHER24",
+      "cards": 8,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "PLAY",
+      "cards": 120,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "QCONSENT",
+      "cards": 90,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "RESP",
+      "cards": 75,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "RESP23",
+      "cards": 16,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "SEX",
+      "cards": 54,
+      "status": "pendiente_homologacion",
+      "source": null
+    },
+    {
+      "code": "UNI",
+      "cards": 20,
+      "status": "documentada_historica_no_reverificada",
+      "source": {
+        "author": "UNICEF",
+        "title": "11 consejos para tener una buena comunicación con los adolescentes",
+        "url": "https://www.unicef.org/parenting/es/cuidad-infantil/11-consejos-tener-buena-comunicacion-con-adolescentes"
+      }
+    },
+    {
+      "code": "WAL",
+      "cards": 40,
+      "status": "documentada_historica_no_reverificada",
+      "source": {
+        "author": "Walsh, F. (2021)",
+        "title": "Family Resilience: A Dynamic Systemic Framework",
+        "url": "https://academic.oup.com/book/41117/chapter/350424338"
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "juego_guiado_creativo",
+      "sourceIds": [
+        "RC8-SKENE22"
+      ],
+      "scope": "32 cartas earlyYears; vínculo de tipo de actividad, no validación individual",
+      "status": "propuesta_editorial"
+    }
+  ]
+}
