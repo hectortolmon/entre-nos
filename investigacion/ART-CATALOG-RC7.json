@@ -72,7 +72,8 @@
     "live-deep": "<circle cx=\"32\" cy=\"32\" r=\"24\"/><circle cx=\"32\" cy=\"32\" r=\"14\"/><path d=\"M32 4v13m0 30v13M4 32h13m30 0h13\"/><circle cx=\"32\" cy=\"32\" r=\"4\"/>",
     "live-deck": "<rect x=\"13\" y=\"8\" width=\"31\" height=\"44\" rx=\"5\" transform=\"rotate(-12 28 30)\"/><rect x=\"22\" y=\"13\" width=\"31\" height=\"44\" rx=\"5\" transform=\"rotate(12 37 35)\"/><path d=\"M37 25v12m-6-6h12\"/>",
     "live-pause": "<circle cx=\"32\" cy=\"32\" r=\"25\"/><path d=\"M26 20v24m12-24v24\"/>",
-    "live-close": "<path d=\"M9 47h46M15 39a17 17 0 0 1 34 0M32 9v12M9 21l7 7m39-7-7 7\"/><path d=\"M23 53h18\"/>"
+    "live-close": "<path d=\"M9 47h46M15 39a17 17 0 0 1 34 0M32 9v12M9 21l7 7m39-7-7 7\"/><path d=\"M23 53h18\"/>",
+    "fam-imaginacion": "<path d=\"M8 45Q20 34 32 43Q44 34 56 45V56Q44 46 32 55Q20 46 8 56Z\"/><path d=\"M32 43v12M32 7l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z\"/><path d=\"M11 12v8m-4-4h8M49 7v8m-4-4h8\"/><circle cx=\"52\" cy=\"34\" r=\"2\"/><circle cx=\"13\" cy=\"31\" r=\"2\"/>"
   },
   "deckCoverage": [
     {
@@ -344,11 +345,17 @@
       "name": "Special · Medianoche",
       "artwork": "new",
       "special": true
+    },
+    {
+      "id": "fam-imaginacion",
+      "name": "Pequeñas grandes ideas",
+      "artwork": "new",
+      "special": false
     }
   ],
   "sourceBlobs": {
     "cards.js": "98fa0a6dc3a551bae92992aa1a9389124d3cb41c",
-    "family.js": "21331d449a41816d88baa0845e03e2a103b7dbbd",
+    "family.js": "updated in revision 415; see Git history",
     "special.js": "211c25fd40d6d685d4000ef58a2e0e2d0d10c595",
     "midnight-expansion.js": "cafee7e2560313407810203fb640b936585658f4",
     "couple-zone.js": "5ae1db3a6a3f4098d9aa90b997ba78245c44a384",
