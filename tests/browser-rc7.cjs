@@ -11,6 +11,7 @@ const base=new URL(process.argv[2]||'http://127.0.0.1:8765/');
    assert.match(await p.locator('#version').textContent(),/RC7/);
    await p.locator('#wizardMinor').click();await p.locator('#wizardFamily').click();
    await p.locator('.sig-stage').nth(0).waitFor();
+   const tileMetrics=await p.locator('#modes .tile').evaluateAll(tiles=>tiles.map(t=>({w:Math.round(t.getBoundingClientRect().width),h:Math.round(t.getBoundingClientRect().height),selected:t.getAttribute('aria-pressed'),bg:getComputedStyle(t).background,border:getComputedStyle(t).borderColor,svg:!!t.querySelector('svg')})));assert.ok(tileMetrics.every(t=>t.svg));assert.equal(tileMetrics.filter(t=>t.selected==='true').length,1);assert.ok(Math.max(...tileMetrics.map(t=>t.w))-Math.min(...tileMetrics.map(t=>t.w))<=1);assert.ok(Math.max(...tileMetrics.map(t=>t.h))-Math.min(...tileMetrics.map(t=>t.h))<=1);const neutral=tileMetrics.filter(t=>t.selected==='false');assert.equal(new Set(neutral.map(t=>t.bg)).size,1);assert.equal(new Set(neutral.map(t=>t.border)).size,1);
    assert.equal(await p.locator('.sig-stage:visible').count(),1);
    await p.locator('.sig-actions .primary').click();await p.locator('.sig-stage').nth(1).waitFor();
    assert.equal(await p.locator('#adultLabel').isVisible(),false);
