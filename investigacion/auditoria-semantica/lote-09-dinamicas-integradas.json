@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-03",
+  "scope": "Editorial inspection of FG_PROPOSALS (60), MDICE_CONTACT (24), MDICE_TOPICS (6), EXTRA_SYNC (5), EXTRA_MISSIONS (6), EXTRA_BINGO (6), EXTRA_CONFESS (6), PRIVATE_GROUP_TEXT (40) and Atelier prompts (24) and rounds (9). Integrated dynamic prompts and group adaptations are outside the 1865 ID catalog. No execution or change to selection mechanics.",
+  "changes": [
+    {
+      "before": "Invita a alguien a bailar contigo durante un fragmento de una canción. Elijan juntos la distancia.",
+      "after": "Si ambas personas quieren, bailen durante un fragmento de una canción. Elijan una distancia cómoda o disfruten la música sin bailar."
+    },
+    {
+      "before": "Ofrece un cumplido al oído, si la otra persona prefiere escucharlo de cerca.",
+      "after": "Pregunta si alguien quiere recibir un cumplido. Dilo desde una distancia que ambas personas elijan."
+    },
+    {
+      "before": "Elijan una textura de su ropa o de un objeto cercano que les resulte agradable; compártanla con permiso y, si ambos quieren, tómense de la mano.",
+      "after": "Elijan una textura de su propia ropa o de un objeto cercano. Describan por qué les gusta; no hace falta tocar a nadie."
+    },
+    {
+      "before": "Invita a alguien a sostener tu mirada mientras se toman de las manos, si ambos quieren.",
+      "after": "Si ambas personas quieren, intercambien una mirada breve. Pueden elegir si les apetece tomarse de las manos, quedarse sin contacto o pasar."
+    },
+    {
+      "before": "Ofrece un breve masaje de manos, solo si la otra persona lo elige.",
+      "after": "Pregunta si a alguien le apetece un breve masaje de manos. Solo háganlo si ambas personas quieren; también pueden describir un gesto de cuidado."
+    },
+    {
+      "before": "Dile en voz baja a una persona voluntaria qué rasgo de su personalidad te parece atractivo; propón un abrazo si ambos quieren.",
+      "after": "Si alguien quiere recibirlo, comparte un cumplido sobre su personalidad. Pueden quedarse en sus lugares."
+    },
+    {
+      "before": "Elijan juntos un aroma para ambientar la reunión y disfruten de él un momento, tomados de la mano si les apetece.",
+      "after": "Imaginen un aroma para ambientar la reunión y expliquen su elección. No hace falta usar perfume ni tener contacto."
+    },
+    {
+      "before": "Pide permiso para apreciar la textura de una prenda exterior, o elijan una tela de la habitación; propón compartir un baile si ambos quieren.",
+      "after": "Describan la textura de una prenda propia o una tela de la habitación. Si ambas personas quieren, pueden elegir una canción para acompañar el momento."
+    },
+    {
+      "before": "Inventen un encuentro de película e improvisen una frase de coqueteo; pueden terminar con un saludo de manos.",
+      "after": "Inventen un encuentro de película e improvisen una frase de coqueteo; elijan un saludo imaginario para sus personajes."
+    },
+    {
+      "before": "Intercambien un cumplido directo mirándose a los ojos; si ambos quieren, acaricien la mejilla de la otra persona.",
+      "after": "Si ambas personas quieren, intercambien un cumplido directo. Pueden mirarse o decirlo desde una distancia cómoda, sin contacto."
+    },
+    {
+      "before": "Interpreten dos personajes que coinciden en un café; salúdense como ellos.",
+      "after": "Inventen dos personajes que coinciden en un café. Digan cómo se saludarían o representen el saludo si quieren."
+    },
+    {
+      "before": "Ofrece la palma de tu mano como saludo; la otra persona decide cómo responder.",
+      "after": "Pregunta si a alguien le gustaría inventar un saludo. Puede elegir hacerlo con palabras, gestos sin contacto o pasar."
+    },
+    {
+      "before": "Elijan entre dos aromas ambientales y compartan el que prefieran.",
+      "after": "Imaginen dos aromas para ambientar el momento y comenten cuál elegirían."
+    },
+    {
+      "before": "Intercambien una mirada y elijan una palabra para describir el momento.",
+      "after": "Si ambas personas quieren, intercambien una mirada breve o describan el momento con una palabra desde sus lugares."
+    },
+    {
+      "before": "Invita a alguien a tomarse de las manos mientras intercambian un cumplido.",
+      "after": "Invita a alguien a intercambiar un cumplido. Si ambas personas quieren tomarse de las manos, pregúntenlo por separado."
+    },
+    {
+      "before": "Ofrece un beso en la mejilla o un abrazo; dejen que cada persona elija.",
+      "after": "Pregunta si a alguien le apetece un beso en la mejilla, un abrazo o ningún contacto. Solo háganlo si ambas personas eligen la misma opción libremente."
+    },
+    {
+      "before": "Intercambien ideas sobre qué prendas les hacen sentirse seguros y atractivos.",
+      "after": "Compartan, si quieren, qué prendas les ayudan a sentir confianza en su estilo."
+    },
+    {
+      "before": "Elijan un lugar para conversar un momento a solas, si ambos desean privacidad.",
+      "after": "Si ambas personas quieren una conversación más tranquila, elijan un lugar cómodo y seguro. Pueden seguir con el grupo o pasar."
+    },
+    {
+      "before": "Compartan una frase de admiración y decidan si prefieren un abrazo o continuar conversando.",
+      "after": "Si ambas personas quieren, intercambien una frase de admiración. Pueden seguir conversando o acordar un abrazo sin compromiso."
+    },
+    {
+      "before": "Compartan una mirada y un cumplido, a la distancia que elijan.",
+      "after": "Si ambas personas quieren, compartan una mirada breve y un cumplido, a la distancia que elijan. También pueden pasar."
+    },
+    {
+      "before": "Ofrece tomar la mano de otra persona.",
+      "after": "Pregunta si a alguien le apetece tomarse de las manos. Solo háganlo con acuerdo de ambas personas."
+    },
+    {
+      "before": "Comparte un cumplido en voz baja.",
+      "after": "Si alguien quiere recibirlo, comparte un cumplido en voz baja desde una distancia cómoda."
+    },
+    {
+      "before": "Propón sentarse juntos o compartir un abrazo.",
+      "after": "Pregunta si alguien quiere sentarse cerca, compartir un abrazo o permanecer en su lugar."
+    },
+    {
+      "before": "Ofrece un masaje de manos si la otra persona quiere.",
+      "after": "Pregunta si a alguien le apetece un masaje breve de manos. Ambas personas pueden parar o elegir no hacerlo."
+    },
+    {
+      "before": "Dile a una persona voluntaria qué rasgo suyo admiras.",
+      "after": "Si alguien quiere recibir un cumplido, dile qué rasgo de su personalidad admiras."
+    },
+    {
+      "before": "Intercambien un cumplido directo mirándose a los ojos.",
+      "after": "Si ambas personas quieren, intercambien un cumplido. Mantener la mirada es opcional."
+    },
+    {
+      "before": "Elijan si prefieren un beso en la mejilla o un abrazo.",
+      "after": "Si ambas personas lo desean, acuerden un beso en la mejilla o un abrazo. También vale no tener contacto."
+    },
+    {
+      "before": "Intercambien una mirada y un cumplido sin expectativas.",
+      "after": "Si ambas personas quieren, intercambien un cumplido o una mirada breve, sin expectativas."
+    },
+    {
+      "before": "Elijan entre un abrazo, tomarse de las manos o continuar conversando.",
+      "after": "Si ambas personas quieren, acuerden un abrazo o tomarse de las manos. También pueden seguir conversando o pasar."
+    },
+    {
+      "before": "¿Qué límites y preferencias tienes respecto al contacto con la ingle?",
+      "after": "¿Cómo te gustaría que respetaran tus límites sobre el contacto corporal íntimo, sin tener que describirlos aquí?"
+    },
+    {
+      "before": "¿Qué preferencias y límites te gusta comunicar acerca de los besos con lengua?",
+      "after": "¿Cómo prefieres comunicar tus gustos y límites relacionados con los besos?"
+    },
+    {
+      "before": "¿Qué tipo de respuesta te hace sentir escuchado al compartir una preferencia personal?",
+      "after": "¿Qué tipo de respuesta te ayuda a sentir que escuchan tu preferencia sin juzgarla?"
+    },
+    {
+      "before": "¿Qué temas de tu imaginación prefieres conservar para ti?",
+      "after": "¿Qué acuerdo ayuda a respetar que algunas ideas íntimas se queden en privado?"
+    },
+    {
+      "before": "¿Cómo podemos hablar de ritmos distintos sin que nadie lo viva como rechazo?",
+      "after": "¿Cómo podemos respetar ritmos distintos sin interpretar una negativa como falta de cariño?"
+    },
+    {
+      "before": "¿Qué te gustaría que otras personas comprendieran sobre los días en que tienes menos deseo?",
+      "after": "¿Qué te parece importante comprender sobre los días en que una persona tiene menos deseo?"
+    }
+  ],
+  "atelier": "See atelier.js diff; nine bilingual adjustments across the solo prompts and mini-game rounds."
+}
