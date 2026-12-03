@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-03",
+  "rows": [
+    {
+      "id": "cierre-004",
+      "text": "¿Hubo algún momento de esta partida que te hizo sonreír?",
+      "before": {
+        "emotionalDepth": 2,
+        "personalExposure": 2,
+        "sensitivity": 1,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "reason": "Low-demand farewell: no private or sensitive disclosure; intensity 1."
+    },
+    {
+      "id": "cierre-005",
+      "text": "¿Qué palabra describe cómo te vas de este encuentro?",
+      "before": {
+        "emotionalDepth": 2,
+        "personalExposure": 2,
+        "sensitivity": 1,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 2
+      },
+      "reason": "Low-demand farewell: no private or sensitive disclosure; intensity 1."
+    },
+    {
+      "id": "mid-cierre-001",
+      "text": "¿Qué momento te hizo reír hoy, si quieres compartirlo?",
+      "before": {
+        "emotionalDepth": 2,
+        "personalExposure": 2,
+        "sensitivity": 1,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "reason": "Low-demand farewell: no private or sensitive disclosure; intensity 1."
+    },
+    {
+      "id": "mid-cierre-003",
+      "text": "Si esta partida fuera una película, ¿qué título tendría?",
+      "before": {
+        "emotionalDepth": 2,
+        "personalExposure": 2,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "reason": "Low-demand farewell: no private or sensitive disclosure; intensity 1."
+    },
+    {
+      "id": "mid-cierre-006",
+      "text": "Si pudieras elegir una canción para despedir esta noche, ¿cuál sería? Puedes pasar.",
+      "before": {
+        "emotionalDepth": 2,
+        "personalExposure": 2,
+        "sensitivity": 1,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 2
+      },
+      "reason": "Low-demand farewell: no private or sensitive disclosure; intensity 1."
+    },
+    {
+      "id": "mid-cierre-007",
+      "text": "¿Qué dinámica repetirías en otra reunión?",
+      "before": {
+        "emotionalDepth": 2,
+        "personalExposure": 2,
+        "sensitivity": 1,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 2
+      },
+      "reason": "Low-demand farewell: no private or sensitive disclosure; intensity 1."
+    },
+    {
+      "id": "mid-cierre-010",
+      "text": "¿Qué detalle divertido de esta partida te gustaría recordar?",
+      "before": {
+        "emotionalDepth": 2,
+        "personalExposure": 2,
+        "sensitivity": 1,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "reason": "Low-demand farewell: no private or sensitive disclosure; intensity 1."
+    }
+  ]
+}
