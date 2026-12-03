@@ -1,0 +1,1788 @@
+{
+  "audit": "SinGuion revisión semántica individual, lote 01",
+  "date": "2026-12-03",
+  "sourceCommit": "84b9c1be59822eedb2022c1a1f66271f30336020",
+  "sourceVersion": "RC8.9.4",
+  "sourceFile": "cards.js",
+  "deck": "hielo",
+  "scope": "70 cartas; evaluación editorial, no validación empírica; no publicación",
+  "statusLegend": {
+    "A": "Conservar",
+    "M": "Corregir metadatos",
+    "R": "Reformular texto (y metadatos cuando proceda)"
+  },
+  "counts": {
+    "A": 41,
+    "M": 10,
+    "R": 19
+  },
+  "reviewCriteria": [
+    "claridad",
+    "naturalidad",
+    "interés",
+    "coherencia",
+    "originalidad dentro de la baraja",
+    "jugabilidad",
+    "pertinencia",
+    "seguridad emocional",
+    "metadatos"
+  ],
+  "limitations": [
+    "No se ha comparado contra todas las demás barajas.",
+    "No se ha verificado con jugadores reales ni ejecutado pruebas de interfaz.",
+    "No se encontró una rama RC9.1 LAB en el listado consultado; este lote parte de main fijado al commit de RC8.9.4.",
+    "Valores de dimensiones son juicios editoriales provisionales."
+  ],
+  "cards": [
+    {
+      "id": "hielo-001",
+      "status": "A",
+      "note": "Desacuerdo ligero; da pie a historias.",
+      "before": {
+        "text": "¿Qué comida defenderías aunque todo el mundo dijera que es horrible?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué comida defenderías aunque todo el mundo dijera que es horrible?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-002",
+      "status": "M",
+      "note": "Recuerdo musical cotidiano, no profundidad emocional.",
+      "before": {
+        "text": "¿Qué canción te sabes completa sin recordar haberla aprendido?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 2,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué canción te sabes completa sin recordar haberla aprendido?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-003",
+      "status": "M",
+      "note": "Buen humor cotidiano; no exige improvisación ficticia ni juego máximo.",
+      "before": {
+        "text": "¿Qué invento doméstico te parece absurdamente indispensable?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 5
+        }
+      },
+      "after": {
+        "text": "¿Qué invento doméstico te parece absurdamente indispensable?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-004",
+      "status": "A",
+      "note": "Concreta y fácil de responder.",
+      "before": {
+        "text": "¿Qué pequeña cosa convierte un día normal en un buen día?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué pequeña cosa convierte un día normal en un buen día?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-005",
+      "status": "A",
+      "note": "Autorreconocimiento ligero.",
+      "before": {
+        "text": "¿Qué palabra o frase dices demasiado?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué palabra o frase dices demasiado?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-006",
+      "status": "M",
+      "note": "Habla de gustos y modas, no de comunicación.",
+      "before": {
+        "text": "¿Qué moda jamás entendiste?",
+        "conceptCluster": "escucha_comunicacion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué moda jamás entendiste?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-007",
+      "status": "A",
+      "note": "Humor con personaje y contexto definidos.",
+      "before": {
+        "text": "¿Qué personaje ficticio sería pésimo compañero de viaje?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      },
+      "after": {
+        "text": "¿Qué personaje ficticio sería pésimo compañero de viaje?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-008",
+      "status": "A",
+      "note": "Evocación concreta; se puede pasar.",
+      "before": {
+        "text": "¿Qué objeto de tu infancia te gustaría recuperar?",
+        "conceptCluster": "infancia",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué objeto de tu infancia te gustaría recuperar?",
+        "conceptCluster": "infancia",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-009",
+      "status": "A",
+      "note": "Invita a compartir una habilidad inesperada.",
+      "before": {
+        "text": "¿Qué talento inútil tienes?",
+        "conceptCluster": "habilidades_aficiones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué talento inútil tienes?",
+        "conceptCluster": "habilidades_aficiones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-010",
+      "status": "R",
+      "note": "Diminuta suena forzado; conservar la celebración.",
+      "before": {
+        "text": "¿Qué plato pedirías para celebrar una victoria diminuta?",
+        "conceptCluster": "pequenas_victorias",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué plato pedirías para celebrar una pequeña victoria?",
+        "conceptCluster": "pequenas_victorias",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-011",
+      "status": "A",
+      "note": "Dilema claro y equilibrado.",
+      "before": {
+        "text": "¿Preferirías saber cantar cualquier canción o bailar cualquier ritmo?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      },
+      "after": {
+        "text": "¿Preferirías saber cantar cualquier canción o bailar cualquier ritmo?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      }
+    },
+    {
+      "id": "hielo-012",
+      "status": "A",
+      "note": "Contraste divertido y cotidiano.",
+      "before": {
+        "text": "¿Viajar sin itinerario o planear hasta el desayuno?",
+        "conceptCluster": "planes_aventuras",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      },
+      "after": {
+        "text": "¿Viajar sin itinerario o planear hasta el desayuno?",
+        "conceptCluster": "planes_aventuras",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      }
+    },
+    {
+      "id": "hielo-013",
+      "status": "R",
+      "note": "Placer culposo no es erotismo; reformular sin juicio.",
+      "before": {
+        "text": "¿Cuál es tu placer culposo más inofensivo?",
+        "conceptCluster": "deseo_erotismo",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 3,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué gusto un poco raro disfrutas aunque otras personas no lo entiendan?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-014",
+      "status": "A",
+      "note": "Asociación sensorial con recuerdos.",
+      "before": {
+        "text": "¿Qué olor te transporta inmediatamente a otro lugar?",
+        "conceptCluster": "lugares_entorno",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué olor te transporta inmediatamente a otro lugar?",
+        "conceptCluster": "lugares_entorno",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-015",
+      "status": "A",
+      "note": "Descubrimiento de intereses.",
+      "before": {
+        "text": "¿Qué actividad te hace perder la noción del tiempo?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué actividad te hace perder la noción del tiempo?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-016",
+      "status": "A",
+      "note": "Premisa creativa con resultado claro.",
+      "before": {
+        "text": "¿Cuál sería el título de tu autobiografía cómica?",
+        "conceptCluster": "humor_anecdotas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      },
+      "after": {
+        "text": "¿Cuál sería el título de tu autobiografía cómica?",
+        "conceptCluster": "humor_anecdotas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-017",
+      "status": "R",
+      "note": "Alarma ideal y diez segundos dejan el propósito poco claro.",
+      "before": {
+        "text": "Imita durante diez segundos el sonido de tu alarma ideal.",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      },
+      "after": {
+        "text": "Inventa el sonido de una alarma que te haría despertar de buen humor. Si quieres, imítalo.",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 4
+        }
+      }
+    },
+    {
+      "id": "hielo-018",
+      "status": "A",
+      "note": "Reto breve con elementos a la vista.",
+      "before": {
+        "text": "Inventa un nombre de banda con dos objetos que tengas a la vista.",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 4
+        }
+      },
+      "after": {
+        "text": "Inventa un nombre de banda con dos objetos que tengas a la vista.",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 4
+        }
+      }
+    },
+    {
+      "id": "hielo-019",
+      "status": "R",
+      "note": "Presupone que la adolescencia ya terminó.",
+      "before": {
+        "text": "¿Qué gusto cambió radicalmente desde que eras adolescente?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 2,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué cosa antes no te gustaba y ahora disfrutas?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-020",
+      "status": "R",
+      "note": "Hábito ajeno es formal; no hay duelo ni exposición elevada.",
+      "before": {
+        "text": "¿Qué hábito ajeno te parece extrañamente encantador?",
+        "conceptCluster": "duelo_ausencias",
+        "dimensions": {
+          "emotionalDepth": 2,
+          "personalExposure": 3,
+          "sensitivity": 3,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué pequeña costumbre de otras personas te parece encantadora?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-021",
+      "status": "A",
+      "note": "Invita a expresar cómo desea ser conocido.",
+      "before": {
+        "text": "¿Qué te gustaría que la gente preguntara más al conocerte?",
+        "conceptCluster": "escucha_comunicacion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué te gustaría que la gente preguntara más al conocerte?",
+        "conceptCluster": "escucha_comunicacion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-022",
+      "status": "R",
+      "note": "Mejor casualidad puede sonar poco natural.",
+      "before": {
+        "text": "¿Cuál fue la mejor casualidad de tu semana?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué sorpresa agradable te llevaste esta semana, si hubo alguna?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-023",
+      "status": "A",
+      "note": "Identidad lúdica en vacaciones.",
+      "before": {
+        "text": "¿Qué versión de ti aparece cuando tienes vacaciones?",
+        "conceptCluster": "autoimagen_identidad",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué versión de ti aparece cuando tienes vacaciones?",
+        "conceptCluster": "autoimagen_identidad",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-024",
+      "status": "M",
+      "note": "El regalo no tiene por qué corresponder a la infancia.",
+      "before": {
+        "text": "¿Qué regalo pequeño recuerdas con mucho cariño?",
+        "conceptCluster": "infancia",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué regalo pequeño recuerdas con mucho cariño?",
+        "conceptCluster": "recuerdos_anecdotas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-025",
+      "status": "A",
+      "note": "Dos opciones diferenciadas; fácil de argumentar.",
+      "before": {
+        "text": "¿Preferirías tener una tarde libre inesperada o despertar con una sorpresa planeada?",
+        "conceptCluster": "planes_aventuras",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      },
+      "after": {
+        "text": "¿Preferirías tener una tarde libre inesperada o despertar con una sorpresa planeada?",
+        "conceptCluster": "planes_aventuras",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      }
+    },
+    {
+      "id": "hielo-026",
+      "status": "A",
+      "note": "Abre historias de descubrimiento.",
+      "before": {
+        "text": "¿Qué experiencia te parecía aburrida hasta que la probaste?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué experiencia te parecía aburrida hasta que la probaste?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-027",
+      "status": "R",
+      "note": "Simplificar y evitar adjetivo con género.",
+      "before": {
+        "text": "¿En qué situación te vuelves sorprendentemente competitivo?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿En qué actividad te sale el lado competitivo?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-028",
+      "status": "A",
+      "note": "Curiosidad sin exigir una confesión.",
+      "before": {
+        "text": "¿Qué opinión tuya suele sorprender a quienes te conocen?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué opinión tuya suele sorprender a quienes te conocen?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-029",
+      "status": "A",
+      "note": "Humor cotidiano; no obliga a revelar algo sensible.",
+      "before": {
+        "text": "¿Qué cosa común te cuesta hacer aunque parezca facilísima?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué cosa común te cuesta hacer aunque parezca facilísima?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-030",
+      "status": "A",
+      "note": "Metáfora accesible y reto de baja dificultad.",
+      "before": {
+        "text": "Describe tu estado de ánimo como si fuera un pronóstico del tiempo.",
+        "conceptCluster": "emociones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      },
+      "after": {
+        "text": "Describe tu estado de ánimo como si fuera un pronóstico del tiempo.",
+        "conceptCluster": "emociones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 2
+        }
+      }
+    },
+    {
+      "id": "hielo-031",
+      "status": "M",
+      "note": "Personificación imaginaria, no simple preferencia.",
+      "before": {
+        "text": "¿Qué objeto de tu casa tendría la mejor historia si pudiera hablar?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué objeto de tu casa tendría la mejor historia si pudiera hablar?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-032",
+      "status": "M",
+      "note": "Actividad de creación de nombre.",
+      "before": {
+        "text": "¿Qué nombre pondrías a una cafetería atendida por ti?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué nombre pondrías a una cafetería atendida por ti?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-033",
+      "status": "A",
+      "note": "Preferencia auditiva concreta.",
+      "before": {
+        "text": "¿Qué sonido cotidiano te pone de buenas?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué sonido cotidiano te pone de buenas?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-034",
+      "status": "A",
+      "note": "Olor ligado a anticipación positiva; distinto de 014.",
+      "before": {
+        "text": "¿Qué olor te anuncia un buen día?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué olor te anuncia un buen día?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-035",
+      "status": "A",
+      "note": "Comida y recuerdos compartidos.",
+      "before": {
+        "text": "¿Qué comida sabe mejor cuando alguien más la prepara?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué comida sabe mejor cuando alguien más la prepara?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-036",
+      "status": "A",
+      "note": "Pregunta breve sobre el gusto por una palabra.",
+      "before": {
+        "text": "¿Qué palabra disfrutas pronunciar?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué palabra disfrutas pronunciar?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-037",
+      "status": "A",
+      "note": "Permite compartir conocimiento.",
+      "before": {
+        "text": "Si tuvieras que enseñar un truco de cinco minutos, ¿cuál sería?",
+        "conceptCluster": "habilidades_aficiones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "Si tuvieras que enseñar un truco de cinco minutos, ¿cuál sería?",
+        "conceptCluster": "habilidades_aficiones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-038",
+      "status": "A",
+      "note": "Exploración de estilo; baja presión.",
+      "before": {
+        "text": "¿Qué prenda usarías si nadie opinara sobre tu estilo?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué prenda usarías si nadie opinara sobre tu estilo?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-039",
+      "status": "R",
+      "note": "Espejo demasiado cercano a 007; cambiar situación.",
+      "before": {
+        "text": "¿Qué personaje animado sería tu compañero de viaje ideal?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      },
+      "after": {
+        "text": "¿Qué personaje animado elegirías para organizar una fiesta sorpresa y por qué?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-040",
+      "status": "R",
+      "note": "Casi repite 004; plantear un reto de plan espontáneo.",
+      "before": {
+        "text": "¿Qué convierte una tarde aburrida en una buena tarde?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "Si tuvieras una hora libre y nada de presupuesto, ¿qué plan improvisarías?",
+        "conceptCluster": "planes_aventuras",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-041",
+      "status": "R",
+      "note": "No todas las personas cocinan; ampliar acceso.",
+      "before": {
+        "text": "¿Qué ingrediente nunca falta cuando cocinas para ti?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué ingrediente hace que casi cualquier comida te guste más?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-042",
+      "status": "R",
+      "note": "Se solapa con recuperar un objeto de infancia en 008.",
+      "before": {
+        "text": "¿Qué juguete de tu infancia comprarías nuevamente?",
+        "conceptCluster": "infancia",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué juego de tu infancia te gustaría enseñar a alguien que nunca lo ha jugado?",
+        "conceptCluster": "infancia",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-043",
+      "status": "A",
+      "note": "Concreta, permite respuestas inesperadas.",
+      "before": {
+        "text": "¿Qué pequeña tarea disfrutas más de lo normal?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué pequeña tarea disfrutas más de lo normal?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-044",
+      "status": "A",
+      "note": "Observación cotidiana accesible.",
+      "before": {
+        "text": "¿Qué te gusta observar desde una ventana?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué te gusta observar desde una ventana?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-045",
+      "status": "A",
+      "note": "Invención hipotética con propósito concreto.",
+      "before": {
+        "text": "¿Qué invento imaginario facilitaría tus mañanas?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      },
+      "after": {
+        "text": "¿Qué invento imaginario facilitaría tus mañanas?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-046",
+      "status": "A",
+      "note": "Opinión cultural fácil de explicar.",
+      "before": {
+        "text": "¿Qué película merece una secuela que nunca tuvo?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué película merece una secuela que nunca tuvo?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-047",
+      "status": "M",
+      "note": "Invención de un festival, no mera preferencia.",
+      "before": {
+        "text": "¿Cómo se llamaría tu propio festival?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Cómo se llamaría tu propio festival?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-048",
+      "status": "R",
+      "note": "Fiesta temática de tu personalidad es una instrucción ambigua.",
+      "before": {
+        "text": "¿Qué objeto llevarías a una fiesta temática de tu personalidad?",
+        "conceptCluster": "autoimagen_identidad",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "Si organizaras una fiesta inspirada en tus gustos, ¿cuál sería su tema?",
+        "conceptCluster": "autoimagen_identidad",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-049",
+      "status": "R",
+      "note": "Evitar el masculino genérico; reducir posible incomodidad.",
+      "before": {
+        "text": "¿Qué hábito curioso tienes cuando estás solo?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué costumbre curiosa tienes cuando estás a solas?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-050",
+      "status": "R",
+      "note": "Tres palabras sobre la manera de pedir comida no define bien el juego.",
+      "before": {
+        "text": "¿Qué tres palabras describen tu manera de pedir comida?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "Cuando pides comida, ¿siempre eliges lo mismo o te gusta probar algo nuevo? ¿Por qué?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-051",
+      "status": "A",
+      "note": "Asociación imaginativa distinta de 014 y 034.",
+      "before": {
+        "text": "¿Qué aroma elegirías para un perfume inspirado en tu día perfecto?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué aroma elegirías para un perfume inspirado en tu día perfecto?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-052",
+      "status": "A",
+      "note": "Elección de banda sonora personal.",
+      "before": {
+        "text": "¿Qué canción debería sonar al entrar tú a una habitación?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué canción debería sonar al entrar tú a una habitación?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-053",
+      "status": "A",
+      "note": "Humor de habilidad cotidiana.",
+      "before": {
+        "text": "¿Qué premio absurdo podrías ganar sin competir?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 5
+        }
+      },
+      "after": {
+        "text": "¿Qué premio absurdo podrías ganar sin competir?",
+        "conceptCluster": "improvisacion_ficcion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 5
+        }
+      }
+    },
+    {
+      "id": "hielo-054",
+      "status": "A",
+      "note": "Lugar significativo sin exposición forzada.",
+      "before": {
+        "text": "¿En qué lugar te gusta estar aunque no tengas nada planeado?",
+        "conceptCluster": "planes_aventuras",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿En qué lugar te gusta estar aunque no tengas nada planeado?",
+        "conceptCluster": "planes_aventuras",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-055",
+      "status": "M",
+      "note": "Vocabulario y cultura; no duelo ni sensibilidad elevada.",
+      "before": {
+        "text": "¿Qué palabra extranjera adoptarías en tus conversaciones?",
+        "conceptCluster": "duelo_ausencias",
+        "dimensions": {
+          "emotionalDepth": 2,
+          "personalExposure": 3,
+          "sensitivity": 3,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué palabra extranjera adoptarías en tus conversaciones?",
+        "conceptCluster": "escucha_comunicacion",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-056",
+      "status": "R",
+      "note": "Únicamente para sorprender visitas suena artificial.",
+      "before": {
+        "text": "¿Qué receta dominarías únicamente para sorprender visitas?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué receta te gustaría aprender para sorprender a alguien?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-057",
+      "status": "A",
+      "note": "Preferencia cotidiana específica; puede no aplicar, se permite pasar.",
+      "before": {
+        "text": "¿Qué útil escolar o de oficina te gusta comprar aunque ya tengas suficientes?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué útil escolar o de oficina te gusta comprar aunque ya tengas suficientes?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-058",
+      "status": "R",
+      "note": "Comprar sin saber utilidad suena arbitrario; añadir situación de imaginación.",
+      "before": {
+        "text": "¿Qué objeto comprarías en un mercado sin saber su utilidad?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "Si vieras un objeto misterioso en un mercado, ¿qué tendría que tener para que quisieras llevártelo?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-059",
+      "status": "R",
+      "note": "Talento de un animal se entiende, pero habilidad resulta más natural.",
+      "before": {
+        "text": "¿Qué talento de un animal envidias?",
+        "conceptCluster": "habilidades_aficiones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué habilidad de un animal te gustaría tener?",
+        "conceptCluster": "habilidades_aficiones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-060",
+      "status": "A",
+      "note": "Curiosidad cultural sin estereotipos.",
+      "before": {
+        "text": "¿Qué costumbre de otro lugar incorporarías a tu semana?",
+        "conceptCluster": "tradiciones_rituales",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué costumbre de otro lugar incorporarías a tu semana?",
+        "conceptCluster": "tradiciones_rituales",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-061",
+      "status": "A",
+      "note": "Detecta intereses propios.",
+      "before": {
+        "text": "¿Qué tema podría mantenerte hablando durante una hora?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué tema podría mantenerte hablando durante una hora?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-062",
+      "status": "M",
+      "note": "Lugar local, no gratitud interpersonal.",
+      "before": {
+        "text": "¿Qué lugar de tu ciudad merece más reconocimiento?",
+        "conceptCluster": "gratitud",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué lugar de tu ciudad merece más reconocimiento?",
+        "conceptCluster": "lugares_entorno",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-063",
+      "status": "A",
+      "note": "Invención de una tradición sencilla.",
+      "before": {
+        "text": "¿Qué tradición inventarías para los domingos?",
+        "conceptCluster": "tradiciones_rituales",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      },
+      "after": {
+        "text": "¿Qué tradición inventarías para los domingos?",
+        "conceptCluster": "tradiciones_rituales",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 3
+        }
+      }
+    },
+    {
+      "id": "hielo-064",
+      "status": "A",
+      "note": "Recuerdo ligado a un sabor.",
+      "before": {
+        "text": "¿Qué recuerdo asocias con el sabor de una bebida?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué recuerdo asocias con el sabor de una bebida?",
+        "conceptCluster": "comida_gustos",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-065",
+      "status": "A",
+      "note": "Preferencia ambiental fácil de compartir.",
+      "before": {
+        "text": "¿Qué hace que una habitación sea acogedora?",
+        "conceptCluster": "lugares_entorno",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué hace que una habitación sea acogedora?",
+        "conceptCluster": "lugares_entorno",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-066",
+      "status": "R",
+      "note": "No presupone que todos tienen escritorio tras el ajuste.",
+      "before": {
+        "text": "¿Qué elemento de tu escritorio dice más sobre ti?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué objeto que usas casi todos los días dice mucho de ti?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-067",
+      "status": "M",
+      "note": "Evocación autobiográfica, no gusto por arte.",
+      "before": {
+        "text": "Si una etapa feliz de tu vida fuera un capítulo de un libro, ¿cómo se llamaría?",
+        "conceptCluster": "musica_arte",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 2,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "Si una etapa feliz de tu vida fuera un capítulo de un libro, ¿cómo se llamaría?",
+        "conceptCluster": "recuerdos_anecdotas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 2,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-068",
+      "status": "A",
+      "note": "Opinión ligera; no necesita atacar a otras personas.",
+      "before": {
+        "text": "¿Qué cosa te sorprende que a tanta gente le guste?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué cosa te sorprende que a tanta gente le guste?",
+        "conceptCluster": "preferencias_cotidianas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-069",
+      "status": "A",
+      "note": "Relaciona aficiones y nuevas conexiones.",
+      "before": {
+        "text": "¿Qué pasatiempo te permitiría conocer gente muy distinta?",
+        "conceptCluster": "habilidades_aficiones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué pasatiempo te permitiría conocer gente muy distinta?",
+        "conceptCluster": "habilidades_aficiones",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    },
+    {
+      "id": "hielo-070",
+      "status": "R",
+      "note": "Repite la intención de 021 y no trata necesariamente de citas.",
+      "before": {
+        "text": "¿Qué pregunta ligera quisieras que alguien te hiciera al conocerte?",
+        "conceptCluster": "coqueteo_citas",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      },
+      "after": {
+        "text": "¿Qué dato curioso sobre ti serviría para romper el hielo con alguien que acabas de conocer?",
+        "conceptCluster": "autoimagen_identidad",
+        "dimensions": {
+          "emotionalDepth": 1,
+          "personalExposure": 1,
+          "sensitivity": 1,
+          "playfulness": 1
+        }
+      }
+    }
+  ]
+}
