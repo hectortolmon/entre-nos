@@ -1,0 +1,1086 @@
+{
+  "date": "2026-12-03",
+  "rows": [
+    {
+      "id": "FG_PROPOSALS-1",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 4
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-2",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-3",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-4",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-5",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-6",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-7",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-8",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-9",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-10",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-11",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-12",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-13",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-14",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 2
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-15",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-16",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-17",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-18",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 4
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-19",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-20",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 2
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-21",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-22",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-23",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-24",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 2
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-25",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-26",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-27",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-28",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-29",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-30",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-31",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-32",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 4
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-33",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-34",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-35",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-36",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-37",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-38",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 4
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-39",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-40",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-41",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-42",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-43",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-44",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-45",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 4
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-46",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-47",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-48",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-49",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-50",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-51",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 4
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-52",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-53",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 2
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-54",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-55",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-56",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-57",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 4
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-58",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-59",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "FG_PROPOSALS-60",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-1",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-2",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-3",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-4",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-5",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-6",
+      "tier": 1,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-7",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-8",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-9",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-10",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-11",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "intensity": 1,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-12",
+      "tier": 2,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-13",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 2
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-14",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-15",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-16",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-17",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-18",
+      "tier": 3,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-19",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-20",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-21",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-22",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-23",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 2,
+        "playfulness": 2
+      },
+      "intensity": 2,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_CONTACT-24",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 1,
+        "personalExposure": 2,
+        "sensitivity": 3,
+        "playfulness": 3
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_TOPICS-1",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 4,
+        "playfulness": 1
+      },
+      "intensity": 4,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_TOPICS-2",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 1
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_TOPICS-3",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 1
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_TOPICS-4",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 4,
+        "playfulness": 1
+      },
+      "intensity": 4,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_TOPICS-5",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 1
+      },
+      "intensity": 3,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    },
+    {
+      "id": "MDICE_TOPICS-6",
+      "tier": 4,
+      "dimensions": {
+        "emotionalDepth": 2,
+        "personalExposure": 3,
+        "sensitivity": 4,
+        "playfulness": 1
+      },
+      "intensity": 4,
+      "reason": "Editorial rating of most demanding voluntary option; legacy adult access and tier ceilings retained."
+    }
+  ],
+  "scope": "60 FG proposals and 30 dice outcomes; existing adult tier gates and original cap retained; extra emotional cap added. Other Atelier/extra tools use separate mechanics, not this card-order engine."
+}
