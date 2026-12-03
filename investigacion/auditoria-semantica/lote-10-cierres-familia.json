@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-03",
+  "scope": "10 family closing cards + 4 early years closing strings",
+  "cards": [
+    {
+      "id": "fam-cierre-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Descubriste algo nuevo de alguien hoy? Si quieres, cuéntalo.",
+        "conceptCluster": "cierre_reflexion"
+      },
+      "after": {
+        "text": "¿Descubriste algo nuevo de alguien hoy? Si quieres, cuéntalo.",
+        "conceptCluster": "cierre_reflexion"
+      }
+    },
+    {
+      "id": "fam-cierre-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué momento de este juego te hizo sonreír?",
+        "conceptCluster": "cierre_reflexion"
+      },
+      "after": {
+        "text": "¿Hubo algún momento de este juego que te hizo sonreír?",
+        "conceptCluster": "cierre_reflexion"
+      }
+    },
+    {
+      "id": "fam-cierre-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra amable te gustaría decir antes de terminar?",
+        "conceptCluster": "cierre_reflexion"
+      },
+      "after": {
+        "text": "¿Qué palabra amable te gustaría decir antes de terminar?",
+        "conceptCluster": "cierre_reflexion"
+      }
+    },
+    {
+      "id": "fam-cierre-004",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gustaría hacer juntos otro día?",
+        "conceptCluster": "cierre_reflexion"
+      },
+      "after": {
+        "text": "¿Qué actividad te gustaría que hiciéramos juntos otro día?",
+        "conceptCluster": "planes_aventuras"
+      }
+    },
+    {
+      "id": "fam-cierre-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia quisieras escuchar de nuevo?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué historia quisieras escuchar de nuevo?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "fam-cierre-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué agradeces del rato que acabamos de compartir?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué agradeces del rato que acabamos de compartir?",
+        "conceptCluster": "gratitud"
+      }
+    },
+    {
+      "id": "fam-cierre-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pequeño gesto podríamos hacer mañana para cuidarnos?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué pequeño gesto podríamos hacer mañana para cuidarnos?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "fam-cierre-008",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué aprendiste de alguien de otra edad?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué aprendiste de alguien de otra edad?",
+        "conceptCluster": "generaciones"
+      }
+    },
+    {
+      "id": "fam-cierre-009",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué idea te gustaría llevarte de este encuentro?",
+        "conceptCluster": "cierre_reflexion"
+      },
+      "after": {
+        "text": "¿Qué idea nueva te gustaría probar después de este juego?",
+        "conceptCluster": "cierre_reflexion"
+      }
+    },
+    {
+      "id": "fam-cierre-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Hay algún momento de hoy que quieras recordar? También puedes pasar.",
+        "conceptCluster": "cierre_reflexion"
+      },
+      "after": {
+        "text": "¿Hay algún momento de hoy que quieras recordar? También puedes pasar.",
+        "conceptCluster": "cierre_reflexion"
+      }
+    },
+    {
+      "id": "littleClosing-1",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué fue lo más divertido?"
+      },
+      "after": {
+        "text": "¿Qué parte del juego te gustó? También puedes decir que ninguna."
+      }
+    },
+    {
+      "id": "littleClosing-2",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué idea te gustó más?"
+      },
+      "after": {
+        "text": "¿Qué personaje o idea divertida recuerdas?"
+      }
+    },
+    {
+      "id": "littleClosing-3",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gustaría imaginar mañana?"
+      },
+      "after": {
+        "text": "¿Qué te gustaría imaginar otro día?"
+      }
+    },
+    {
+      "id": "littleClosing-4",
+      "status": "reformular",
+      "before": {
+        "text": "Di una palabra bonita para despedirnos."
+      },
+      "after": {
+        "text": "Si quieres, elige una palabra bonita para despedirnos."
+      }
+    }
+  ]
+}
