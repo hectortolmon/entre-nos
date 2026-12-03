@@ -1,0 +1,3335 @@
+{
+  "date": "2026-12-03",
+  "scope": "254 adult cards, individual text/cluster review; no calibration of adultTier, no user testing",
+  "sourceBlob": "a810c021802ca80ddd804d8194ebe0a5401bd818",
+  "decks": {
+    "afterdark": {
+      "total": 74,
+      "conservar": 44,
+      "reformular": 19,
+      "metadatos": 11
+    },
+    "sinverguenza": {
+      "total": 70,
+      "conservar": 48,
+      "reformular": 20,
+      "metadatos": 2
+    },
+    "verdad": {
+      "total": 70,
+      "conservar": 42,
+      "reformular": 18,
+      "metadatos": 10
+    },
+    "puertacerrada": {
+      "total": 40,
+      "conservar": 23,
+      "reformular": 6,
+      "metadatos": 11
+    }
+  },
+  "cards": [
+    {
+      "id": "afterdark-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle de estilo te resulta inesperadamente atractivo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué detalle de estilo te resulta inesperadamente atractivo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-002",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué tipo de voz te parece especialmente encantadora?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué tipo de voz te parece especialmente encantadora?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto de confianza te parece irresistible?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué gesto de confianza te parece irresistible?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué escena de película te parece un buen ejemplo de tensión romántica?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué escena de película te parece un buen ejemplo de tensión romántica?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué perfume o aroma te recuerda una cita memorable?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué perfume o aroma te recuerda una cita memorable?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cuál es tu idea de una mirada que lo dice todo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Cuál es tu idea de una mirada que lo dice todo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase de ligue te parece graciosa pero efectiva?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué frase de ligue te parece graciosa pero efectiva?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Coqueteo con humor o con misterio?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Coqueteo con humor o con misterio?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de cumplido te hace sonreír sin querer?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué tipo de cumplido te hace sonreír sin querer?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué canción pondrías en una playlist de coqueteo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué canción pondrías en una playlist de coqueteo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-011",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te hace sentir atractivo sin que te elogien físicamente?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir que tienes encanto sin recibir elogios sobre tu apariencia?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-012",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué diferencia encuentras entre química y compatibilidad?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué diferencia encuentras entre química y compatibilidad?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-013",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo preguntarías de manera natural si a la otra persona le agrada el coqueteo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Cómo preguntarías de manera natural si a la otra persona le agrada el coqueteo?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué señal de respeto hace más atractivo a alguien?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué señal de respeto hace más atractivo a alguien?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te ayuda a sentirte libre de expresar interés sin presión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a sentirte libre de expresar interés sin presión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tan importante es para ti el sentido del humor en la atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué tan importante es para ti el sentido del humor en la atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de ambiente favorece tu lado más coqueto?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué tipo de ambiente favorece tu lado más coqueto?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué expectativa sobre la seducción te parece ridícula?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué expectativa sobre la seducción te parece ridícula?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle mío te sigue pareciendo atractivo después de conocernos mejor?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué detalle mío te sigue pareciendo atractivo después de conocernos mejor?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué forma de coquetear entre nosotros te gustaría recuperar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué forma de coquetear entre nosotros te gustaría recuperar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo prefieres expresar un límite en un momento de intimidad?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Cómo prefieres expresar un límite en un momento de intimidad?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-022",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te hace sentir cómodo al conversar sobre tus preferencias íntimas?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a hablar con comodidad de tus preferencias íntimas?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué mito sobre la atracción te gustaría cuestionar?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué mito sobre la atracción te gustaría cuestionar?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-024",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia hay entre sentirte deseado y sentirte presionado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué diferencia notas entre recibir muestras de deseo y sentir presión para corresponder?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-025",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué necesitas para poder hablar con confianza sobre lo que no te gusta?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué necesitas para poder hablar con confianza sobre lo que no te gusta?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-026",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo podríamos preguntar claramente si queremos acercarnos o si preferimos espacio?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo podríamos preguntar claramente si queremos acercarnos o si preferimos espacio?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momento de complicidad nuestra te gustaría repetir, si ambos queremos?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué momento de complicidad nuestra te gustaría repetir, si ambos queremos?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-028",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te parece más seductor que alguien tenga iniciativa o que sepa escuchar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué te resulta más seductor: que alguien tome la iniciativa o que sepa escuchar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué aspecto de tu sensualidad te gustaría aceptar con menos vergüenza?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué aspecto de tu sensualidad te gustaría vivir con más libertad?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conversación sobre intimidad te gustaría tener en un momento tranquilo, sin expectativas?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación sobre intimidad te gustaría tener en un momento tranquilo, sin expectativas?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-001",
+      "status": "conservar",
+      "before": {
+        "text": "Si te apetece, inventa o recuerda un mensaje de ligue cursi, sin mostrar conversaciones ni identificar a nadie.",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "Si te apetece, inventa o recuerda un mensaje de ligue cursi, sin mostrar conversaciones ni identificar a nadie.",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué palabra de doble sentido te hace reír como adolescente?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué palabra de doble sentido te cuesta decir sin reírte?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué emoji jamás usarías para ligar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué emoji jamás usarías para ligar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué nombre le pondrías a una película de tus citas fallidas?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué nombre le pondrías a una película de tus citas fallidas?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué situación aparentemente sexy te parece cómicamente incómoda?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué situación aparentemente sexy te parece cómicamente incómoda?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase de película arruinaría cualquier momento romántico?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué frase de película arruinaría cualquier momento romántico?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-007",
+      "status": "reformular",
+      "before": {
+        "text": "Confiesa una vez que confundiste amabilidad con coqueteo.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Alguna vez confundiste amabilidad con coqueteo? Cuenta la anécdota si te divierte recordarla.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-008",
+      "status": "reformular",
+      "before": {
+        "text": "Confiesa una ocasión en que te arreglaste demasiado para algo completamente casual.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Alguna vez te arreglaste demasiado para un plan completamente casual? ¿Qué pasó?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué hábito cotidiano arruina el misterio de una persona?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué hábito cotidiano arruina el misterio de una persona?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-010",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa un anuncio de perfume con un nombre de doble sentido no explícito.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un anuncio de perfume con un nombre de doble sentido no explícito.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-011",
+      "status": "reformular",
+      "before": {
+        "text": "Confiesa un intento de coqueteo que salió mal y hoy puedes contar con humor.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué intento de coqueteo que salió mal te da risa recordar, si tienes alguno?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cuál sería la peor música para una cita romántica?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Cuál sería la peor música para una cita romántica?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-013",
+      "status": "reformular",
+      "before": {
+        "text": "¿Que te descubran practicando una frase de ligue o ensayando una mirada seductora frente al espejo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué te daría más risa que te vieran ensayar: una frase de ligue o una mirada dramática frente al espejo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase inocente suena sospechosa fuera de contexto?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué frase inocente suena sospechosa fuera de contexto?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-015",
+      "status": "conservar",
+      "before": {
+        "text": "Lee «¿quieres otra servilleta?» con el tono más exageradamente seductor que puedas.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Lee «¿quieres otra servilleta?» con el tono más exageradamente seductor que puedas.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-016",
+      "status": "conservar",
+      "before": {
+        "text": "Narra una cita ficticia como si fuera un documental de naturaleza.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Narra una cita ficticia como si fuera un documental de naturaleza.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cosa poco glamurosa te parece un inesperado gesto de confianza?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué cosa poco glamurosa te parece un inesperado gesto de confianza?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué personaje ficticio sería un ligue desastroso y por qué?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué personaje ficticio sería un ligue desastroso y por qué?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-019",
+      "status": "reformular",
+      "before": {
+        "text": "Confiesa una ocasión en que un cumplido te dejó sin saber qué decir.",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Alguna vez un cumplido te dejó sin saber qué responder?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-020",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué mentira piadosa sobre primeras citas te parece más graciosa?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué excusa exagerada inventaría un personaje de comedia para terminar una cita aburrida?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase de coqueteo parece escrita por alguien que jamás ha ligado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué frase de coqueteo parece escrita por alguien que jamás ha ligado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-022",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el peor consejo amoroso que podría dar un personaje de telenovela.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa el peor consejo amoroso que podría dar un personaje de telenovela.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-023",
+      "status": "conservar",
+      "before": {
+        "text": "Haz un discurso de agradecimiento por el premio a la peor frase de ligue.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Haz un discurso de agradecimiento por el premio a la peor frase de ligue.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-024",
+      "status": "reformular",
+      "before": {
+        "text": "¿Que tu cita te vea cantar fatal o que te vea bailar fatal?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué preferirías que tu cita te viera hacer fatal: cantar o bailar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué elemento común de una cita te parece sobrevalorado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué elemento común de una cita te parece sobrevalorado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-026",
+      "status": "reformular",
+      "before": {
+        "text": "Confiesa una ocasión en que te dio pena admitir que alguien te gustaba.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Si te apetece, ¿recuerdas una ocasión en que te dio pena decir que alguien te gustaba?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué prejuicio sobre lo atractivo te has quitado con el tiempo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué prejuicio sobre lo atractivo te has quitado con el tiempo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cosa te parecía atrevida hace años y hoy te parece totalmente normal?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué cosa te parecía atrevida hace años y hoy te parece totalmente normal?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-029",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué chiste interno te parece ideal para romper la tensión de una cita?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué chiste interno te parece ideal para romper la tensión de una cita?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué doble sentido se puede inventar usando solo nombres de frutas?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué doble sentido se puede inventar usando solo nombres de frutas?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-001",
+      "status": "conservar",
+      "before": {
+        "text": "Cuenta la primera señal que delata que alguien te gusta.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Cuenta la primera señal que delata que alguien te gusta.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué cosa te hace sonrojar aunque no quieras admitirlo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué cumplido inesperado podría hacerte sonrojar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-003",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa la frase de ligue más elegante usando la palabra aguacate.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa la frase de ligue más elegante usando la palabra aguacate.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-004",
+      "status": "reformular",
+      "before": {
+        "text": "Mira a alguien que quiera participar y dile un cumplido original.",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "Si alguien quiere recibir un cumplido, inventa uno sobre su estilo o personalidad. No hace falta sostener la mirada.",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-005",
+      "status": "reformular",
+      "before": {
+        "text": "Haz una pose de galán o diva de telenovela durante tres segundos.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Si quieres, representa o describe una pose exagerada de estrella de telenovela.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-006",
+      "status": "reformular",
+      "before": {
+        "text": "Lee una frase del menú como si fuera una declaración de amor.",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "Inventa una frase de menú y léela como si fuera una declaración de amor.",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-007",
+      "status": "conservar",
+      "before": {
+        "text": "Cuenta una historia romántica ficticia usando tres palabras que el grupo elija.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Cuenta una historia romántica ficticia usando tres palabras que el grupo elija.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-008",
+      "status": "conservar",
+      "before": {
+        "text": "Improvisa una escena de película en la que tu gran amor es una pizza.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa una escena de película en la que tu gran amor es una pizza.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-009",
+      "status": "conservar",
+      "before": {
+        "text": "Describe tu estilo de coqueteo como si fuera una aplicación móvil.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Describe tu estilo de coqueteo como si fuera una aplicación móvil.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-010",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué señal de interés te costó interpretar y cómo podrías preguntar con respeto en vez de asumir?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué señal de interés te parece ambigua? ¿Cómo preguntarías sin dar nada por hecho?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto te parece más coqueto de lo que aparenta?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué gesto te parece más coqueto de lo que aparenta?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué primera impresión romántica te ha sorprendido para bien?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué primera impresión romántica te ha sorprendido para bien?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué moda de citas te resulta imposible de entender?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué moda de citas te resulta imposible de entender?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-014",
+      "status": "conservar",
+      "before": {
+        "text": "Pide a alguien que acepte participar que elija una canción para tu entrada triunfal.",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "Pide a alguien que acepte participar que elija una canción para tu entrada triunfal.",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-015",
+      "status": "conservar",
+      "before": {
+        "text": "Imita a un personaje de película que intenta ligar sin tener idea de cómo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Imita a un personaje de película que intenta ligar sin tener idea de cómo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-016",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una frase de doble sentido usando el nombre de un postre.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa una frase de doble sentido usando el nombre de un postre.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-017",
+      "status": "metadatos",
+      "before": {
+        "text": "Haz una declaración de amor dramática a tu bebida, aunque sea agua.",
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "Haz una declaración de amor dramática a tu bebida, aunque sea agua.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-018",
+      "status": "metadatos",
+      "before": {
+        "text": "Si ambas personas quieren, intercambien una mirada breve. Pueden detenerse o inventar una escena en su lugar.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, intercambien una mirada breve. Pueden detenerse o inventar una escena en su lugar.",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-019",
+      "status": "metadatos",
+      "before": {
+        "text": "Si alguien quiere recibirlo, dile un cumplido coqueto sobre su estilo o personalidad; si no, inventa uno para un personaje.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Si alguien quiere recibirlo, dile un cumplido coqueto sobre su estilo o personalidad; si no, inventa uno para un personaje.",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-020",
+      "status": "reformular",
+      "before": {
+        "text": "Describe una cita perfecta utilizando únicamente tres palabras y un gesto.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Describe una cita perfecta con tres palabras. Si quieres, añade un gesto.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-021",
+      "status": "conservar",
+      "before": {
+        "text": "Compartan, si quieren, una canción que les parezca sensual sin explicar por qué.",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "Compartan, si quieren, una canción que les parezca sensual sin explicar por qué.",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-022",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una mini escena de comedia romántica con otra persona voluntaria.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa una mini escena de comedia romántica con otra persona voluntaria.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué es algo que te resulta atractivo pero que no esperabas que te gustara?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué es algo que te resulta atractivo pero que no esperabas que te gustara?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momento de coqueteo recuerdas por la complicidad y no por el resultado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué momento de coqueteo recuerdas por la complicidad y no por el resultado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-025",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué tipo de intimidad emocional te parece especialmente atractiva?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué tipo de intimidad emocional te parece especialmente atractiva?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-026",
+      "status": "reformular",
+      "before": {
+        "text": "Si hay acuerdo, cada persona dice un cumplido que le gustaría recibir en una cita.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Quien quiera comparte un cumplido que le gustaría recibir en una cita.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-027",
+      "status": "conservar",
+      "before": {
+        "text": "Si quieres, describe cómo te gusta que alguien pregunte antes de acercarse.",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "Si quieres, describe cómo te gusta que alguien pregunte antes de acercarse.",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-028",
+      "status": "metadatos",
+      "before": {
+        "text": "Si ambos quieren, cada quien puede nombrar un gesto de cariño no sexual que disfruta. No hace falta realizarlo.",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "Si ambos quieren, cada quien puede nombrar un gesto de cariño no sexual que disfruta. No hace falta realizarlo.",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-029",
+      "status": "reformular",
+      "before": {
+        "text": "Propongan, si ambos quieren, una cita con un ambiente diferente al habitual.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Si les apetece, inventen una cita en un lugar insólito. Cada persona puede aportar una idea.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría poder decir sobre tus preferencias sin sentir que tienes que justificarlas?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué te gustaría poder decir sobre tus preferencias sin sentir que tienes que justificarlas?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-031",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué combinación de estilo y actitud te llama la atención de inmediato?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué combinación inesperada de estilo y actitud te llama la atención?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-032",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de conversación te resulta especialmente encantadora en una cita?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué tipo de conversación te resulta especialmente encantadora en una cita?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-033",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ambiente de una cita te parece encantador aunque no tenga nada de elegante?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué ambiente de una cita te parece encantador aunque no tenga nada de elegante?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-034",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto de cortesía te parece mucho más atractivo de lo esperado?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué gesto de cortesía te ha sorprendido por lo encantador que resulta?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-035",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué pequeño detalle puede transformar una mirada común en una mirada cómplice?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué hace que una mirada entre dos personas que se gustan se sienta cómplice?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-036",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué manera de bailar te parece fascinante observar?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué manera de bailar te parece fascinante observar?",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-037",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué detalle de una primera impresión te hizo sentir curiosidad por conocer mejor a alguien?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué detalle de una primera impresión te hizo sentir curiosidad por conocer mejor a alguien?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-038",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase de coqueteo prefieres escuchar sin exageraciones?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué frase de coqueteo prefieres escuchar sin exageraciones?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-039",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué personaje ficticio tiene un encanto que te sorprende?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué personaje ficticio tiene un encanto que te sorprende?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-040",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué rasgo de personalidad te resulta atractivo aunque no sea popular?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué rasgo de personalidad te resulta atractivo aunque no sea popular?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-041",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué distingue una conversación coqueta de una conversación simplemente amable?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué distingue una conversación coqueta de una conversación simplemente amable?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-042",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué aspecto de una primera cita disfrutas incluso si no hay química?",
+        "conceptCluster": "primer_amor"
+      },
+      "after": {
+        "text": "¿Qué aspecto de una primera cita disfrutas incluso si no hay química?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-043",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ambiente te hace sentir más libre para mostrar tu lado romántico?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué ambiente te hace sentir más libre para mostrar tu lado romántico?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-044",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto elegante te parece más seductor que una frase preparada?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué acción discreta te parece más elegante que una frase de ligue preparada?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-045",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo hablarías de una atracción que parece mutua sin dar por hecho que la otra persona quiere acercarse?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Cómo hablarías de una atracción que parece mutua sin dar por hecho que la otra persona quiere acercarse?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-046",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gusta de la tensión divertida de un coqueteo respetuoso?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué hace divertido un coqueteo cuando el interés es mutuo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-047",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué cumplido sobre tu personalidad disfrutas más que uno físico?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué cumplido sobre tu manera de ser recordarías mucho tiempo?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-048",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle de alguien puede hacerte cambiar tu primera impresión?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué detalle de alguien puede hacerte cambiar tu primera impresión?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-049",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué señal te hace sentir cómodo al iniciar un acercamiento romántico?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a preguntar con confianza antes de iniciar un acercamiento romántico?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-050",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué estilo de cita te ayuda a bajar la guardia?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué estilo de cita te ayuda a bajar la guardia?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-051",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te permite expresar que alguien te gusta sin sentirte obligado a actuar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Cómo te gusta expresar que alguien te interesa sin comprometerte a nada más?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-052",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia encuentras entre sentir atracción y sentir confianza?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué diferencia encuentras entre sentir atracción y sentir confianza?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-053",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo prefieres hablar de lo que te resulta cómodo en la intimidad?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Cómo prefieres hablar de lo que te resulta cómodo en la intimidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-054",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto de cariño adquiere más significado cuando existe confianza?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué gesto de cariño adquiere más significado cuando existe confianza?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-055",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué tipo de conversación espontánea disfrutas en una cita?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué tema inesperado podría hacer que una cita se alargara porque disfrutas la conversación?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-056",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué forma de coqueteo disfrutas cuando todas las personas están de acuerdo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué forma de coqueteo disfrutas cuando todas las personas están de acuerdo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-057",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué límite te parece importante respetar incluso cuando hay mucha atracción?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué límite te parece importante respetar incluso cuando hay mucha atracción?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-058",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te hace sentir libre de cambiar de opinión durante un momento romántico?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir libre de cambiar de opinión durante un momento romántico?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-059",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué hace que una cita se sienta auténtica y no como una actuación?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué hace que una cita se sienta auténtica y no como una actuación?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-060",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conversación sobre intimidad desearías que fuera menos incómoda?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación sobre intimidad desearías que fuera menos incómoda?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-061",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué significa para ti sentirte atractivo sin tener que cumplir expectativas?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué expectativa sobre la apariencia te gustaría dejar fuera de una cita?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-062",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría poder decir con mayor naturalidad sobre tu manera de vivir el romance?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué te gustaría poder decir con mayor naturalidad sobre tu manera de vivir el romance?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-063",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué diferencia hay entre una sorpresa romántica y una que genera presión?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre una sorpresa romántica y una que genera presión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-064",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto de seguridad emocional vuelve más bonita una conexión íntima?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué gesto de respeto te ayuda a sentir confianza durante una conversación íntima?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-065",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué aspecto de tus preferencias ha cambiado con el tiempo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué preferencia romántica tuya ha cambiado con el tiempo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-066",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pregunta sobre el deseo te gustaría que se hiciera con más respeto?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué pregunta sobre el deseo te gustaría que se hiciera con más respeto?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-067",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué necesitas para expresar afecto sin preocuparte por ser juzgado?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a expresar cariño sin temor a que te juzguen?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-068",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué crees que mantiene viva la curiosidad romántica con el paso de los años?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué crees que mantiene viva la curiosidad romántica con el paso de los años?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-069",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué forma de complicidad te hace sentir cercanía incluso fuera de una cita?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué forma de complicidad te hace sentir cercanía incluso fuera de una cita?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-070",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gustaría seguir descubriendo sobre tu relación con el afecto y la atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué te da curiosidad descubrir sobre tu manera de vivir el afecto y la atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-031",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cuál fue tu intento más fallido de parecer misterioso?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué intento de parecer una persona misteriosa terminó siendo gracioso?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-032",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase de ligue sonaría especialmente mal traducida literalmente?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué frase de ligue sonaría especialmente mal traducida literalmente?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-033",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué canción romántica cantarías fatal pero con entusiasmo?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué canción romántica cantarías fatal pero con entusiasmo?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-034",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué filtro de cámara usarías para tu alter ego coqueto?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué efecto visual inventarías para una foto de tu personaje más coqueto?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-035",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cuál sería tu nombre de estrella de telenovela nocturna?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Cuál sería tu nombre de estrella de telenovela nocturna?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-036",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué palabra suena sospechosamente romántica aunque no tenga nada que ver?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué palabra suena sospechosamente romántica aunque no tenga nada que ver?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-037",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué accesorio te haría sentir protagonista de una escena dramática?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué accesorio te haría sentir protagonista de una escena dramática?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-038",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el nombre de una agencia ficticia que arregle citas desastrosas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa el nombre de una agencia ficticia que arregle citas desastrosas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-039",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto te delata cuando intentas disimular que alguien te gusta?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué gesto te delata cuando intentas disimular que alguien te gusta?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-040",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué comida sería la peor elección para una cita elegante?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué comida sería la peor elección para una cita elegante?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-041",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué consejo de conquista de una película te parece ridículo?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué consejo de conquista de una película te parece ridículo?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-042",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué momento incómodo de una cita ya puedes contar entre risas?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Si tienes una anécdota incómoda de una cita que ahora te hace reír, ¿cuál es?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-043",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase demasiado intensa escuchaste en una situación completamente casual?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué frase demasiado intensa escuchaste en una situación completamente casual?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-044",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué reacción exagerada tuviste ante un mensaje que resultó ser inocente?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué reacción exagerada tuviste ante un mensaje que resultó ser inocente?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-045",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué expresión sería tu alarma personal de cursilería?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué expresión sería tu alarma personal de cursilería?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-046",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué cosa poco glamurosa arruina tu intento de parecer sofisticado?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué cosa cotidiana arruina tus intentos de parecer una persona sofisticada?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-047",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una versión cómica de un mensaje coqueto que alguien podría lamentar haber enviado.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Inventa una versión cómica de un mensaje coqueto que alguien podría lamentar haber enviado.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-048",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué escena romántica ficticia sería un desastre en la vida real?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué escena romántica ficticia sería un desastre en la vida real?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-049",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué excusa graciosa diste para ocultar tus nervios?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué excusa graciosa diste para ocultar tus nervios?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-050",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué historia de coqueteo contarías cambiando todos los nombres?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué anécdota de coqueteo puedes contar sin revelar nombres ni detalles que identifiquen a alguien?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-051",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle fuera de lugar te hizo perder la compostura en una cita?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué detalle fuera de lugar te hizo perder la compostura en una cita?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-052",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo resolverías con humor un malentendido romántico sin dar por hecho el interés de nadie?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Cómo resolverías con humor un malentendido romántico sin dar por hecho el interés de nadie?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-053",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué disfraz de personaje seductor te quedaría más cómico que elegante?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué disfraz de personaje seductor te quedaría más cómico que elegante?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-054",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra común te cuesta decir con cara seria por su doble sentido?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué palabra común te cuesta decir con cara seria por su doble sentido?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-055",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué hábito tuyo destruiría la imagen de una persona misteriosa?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué hábito inesperado revelaría tu lado menos misterioso?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-056",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué escena de tu vida amorosa tendría música de circo?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué escena de tu vida amorosa tendría música de circo?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-057",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase de una cita podría convertirse en título de una comedia?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué frase de una cita podría convertirse en título de una comedia?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-058",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué frase demasiado cursi admiras en secreto?",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Qué frase demasiado cursi admiras en secreto?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-059",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de coqueteo te hace reír aunque sepas que no va en serio?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué tipo de coqueteo te hace reír aunque sepas que no va en serio?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-060",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cuál sería la explicación más absurda de que un personaje ficticio tarde en responder un mensaje?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Cuál sería la explicación más absurda de que un personaje ficticio tarde en responder un mensaje?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-061",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué situación te enseñó que la confianza vale más que parecer perfecto?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué anécdota te enseñó que estar a gusto vale más que intentar impresionar?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-062",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué anécdota romántica te costó contar y ahora disfrutas narrar?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué anécdota romántica te costó contar y ahora disfrutas narrar?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-063",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué torpeza te permitió conectar mejor con alguien?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué torpeza te permitió conectar mejor con alguien?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-064",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué detalle de una cita te hizo reír cuando esperabas estar nervioso?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué detalle de una cita te hizo reír justo cuando sentías nervios?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-065",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué estereotipo del romance te gustaría retirar para siempre?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué estereotipo del romance te gustaría retirar para siempre?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-066",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué hábito propio te resultó simpático cuando dejaste de intentar impresionar?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué hábito propio te resultó simpático cuando dejaste de intentar impresionar?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-067",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué cosa aceptaste que no tienes que hacer para gustarle a alguien?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué dejaste de hacer al darte cuenta de que no era necesario para gustarle a alguien?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-068",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué frase usarías para salir con humor de un malentendido romántico?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "Inventa una respuesta graciosa y amable a un cumplido que entendiste mal.",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "sinverguenza-069",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momento te demostró que reír juntos puede ser más importante que impresionar?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué momento te demostró que reír juntos puede ser más importante que impresionar?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "sinverguenza-070",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué historia merece que la cuentes sin avergonzarte de haber sido tú?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué anécdota de tu vida romántica te gustaría contar con más sentido del humor?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-031",
+      "status": "metadatos",
+      "before": {
+        "text": "Crea un eslogan de perfume basado en tu personalidad, con toda la solemnidad posible.",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "Crea un eslogan de perfume basado en tu personalidad, con toda la solemnidad posible.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-032",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cualidad inesperada podría hacerte interesarte en alguien?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué cualidad inesperada podría hacerte interesarte en alguien?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-033",
+      "status": "conservar",
+      "before": {
+        "text": "Improvisa un saludo elegante como si llegaras a una gala ficticia.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa un saludo elegante como si llegaras a una gala ficticia.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-034",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué canción sería la peor banda sonora para tu primera cita?",
+        "conceptCluster": "primer_amor"
+      },
+      "after": {
+        "text": "¿Qué canción arruinaría una escena de primera cita en una comedia romántica?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-035",
+      "status": "conservar",
+      "before": {
+        "text": "Describe tu manera de ligar como si fuera el menú de un restaurante imaginario.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Describe tu manera de ligar como si fuera el menú de un restaurante imaginario.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-036",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué palabra te hace sonreír aunque intentas parecer serio?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué palabra te hace sonreír incluso cuando intentas mantener la seriedad?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-037",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen una frase romántica utilizando el nombre de una verdura.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen una invitación romántica en la que aparezca una verdura, sin utilizar aguacate ni postres.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-038",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cosa te causa nervios de una forma divertida?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué cosa te causa nervios de una forma divertida?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-039",
+      "status": "conservar",
+      "before": {
+        "text": "Interpreta una reacción exagerada a un cumplido imaginario.",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "Interpreta una reacción exagerada a un cumplido imaginario.",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-040",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cliché romántico te divierte a pesar de todo?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué cliché romántico te divierte a pesar de todo?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-041",
+      "status": "conservar",
+      "before": {
+        "text": "¿Recuerdas un cumplido raro que acabó alegrándote el día?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Recuerdas un cumplido raro que acabó alegrándote el día?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-042",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa un poema de dos líneas dedicado a algo cotidiano.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un poema de dos líneas dedicado a algo cotidiano.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-043",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cualidad de un personaje ficticio te encanta?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué cualidad de un personaje ficticio te encanta?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-044",
+      "status": "reformular",
+      "before": {
+        "text": "Describe con tres palabras el ambiente de una cita ideal.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Describe una cita ideal para un personaje de ficción que sea completamente distinto a ti.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-045",
+      "status": "conservar",
+      "before": {
+        "text": "Cuenta una anécdota coqueta propia, real o inventada, sin datos que identifiquen a terceros.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Cuenta una anécdota coqueta propia, real o inventada, sin datos que identifiquen a terceros.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-046",
+      "status": "metadatos",
+      "before": {
+        "text": "Imita la voz de un narrador de película presentando una cena romántica.",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "Imita la voz de un narrador de película presentando una cena romántica.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-047",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto de alguien te pareció encantador por inesperado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué gesto de alguien te pareció encantador por inesperado?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-048",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el eslogan más cursi para una tienda de paraguas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa el eslogan más cursi para una tienda de paraguas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-049",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué situación te ha hecho reír en medio de una conversación romántica?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué situación te ha hecho reír en medio de una conversación romántica?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-050",
+      "status": "conservar",
+      "before": {
+        "text": "Ponle un título dramático a tu último momento de nervios.",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "Ponle un título dramático a tu último momento de nervios.",
+        "conceptCluster": "miedos_futuro"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-051",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gusta descubrir de alguien cuando empieza a existir complicidad?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué te gusta descubrir de alguien cuando empieza a existir complicidad?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-052",
+      "status": "reformular",
+      "before": {
+        "text": "Si alguien acepta recibir un cumplido, reconozcan una cualidad sin comparaciones. También pueden pasar.",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "Si alguien quiere recibir un cumplido, reconoce una cualidad concreta que admires de esa persona, sin comparaciones.",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-053",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te hace sentir respetado cuando alguien muestra interés en ti?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué hace que las muestras de interés de alguien te parezcan respetuosas?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-054",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué distingue, para ti, un coqueteo divertido de uno incómodo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué distingue, para ti, un coqueteo divertido de uno incómodo?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-055",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué límite expresarías con más facilidad si no sintieras presión social?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué límite expresarías con más facilidad si no sintieras presión social?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-056",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una escena romántica cuyo final sea una carcajada compartida.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Inventa una escena romántica cuyo final sea una carcajada compartida.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-057",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría que alguien recordara de tu manera de demostrar afecto?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que alguien recordara de tu manera de demostrar afecto?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-058",
+      "status": "conservar",
+      "before": {
+        "text": "Propón una cita ficticia que no cueste dinero y tenga un detalle especial.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Propón una cita ficticia que no cueste dinero y tenga un detalle especial.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-059",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto te permite sentir que tienes libertad para decir que no?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué gesto te permite sentir que tienes libertad para decir que no?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-060",
+      "status": "metadatos",
+      "before": {
+        "text": "Di una frase que transmita interés sin presionar a la otra persona.",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "Di una frase que transmita interés sin presionar a la otra persona.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-061",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué aprendiste de una ocasión en la que dejaste de intentar impresionar?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué aprendiste de una ocasión en la que dejaste de intentar impresionar?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-062",
+      "status": "reformular",
+      "before": {
+        "text": "Cada persona comparte una cualidad propia que considera atractiva sin compararse.",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "Quien quiera comparte una cualidad propia que le gusta, sin compararse con nadie.",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-063",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia hay para ti entre una noche memorable y una noche perfecta?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay para ti entre una noche memorable y una noche perfecta?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-064",
+      "status": "reformular",
+      "before": {
+        "text": "Con permiso, dedica a alguien un reconocimiento elegante y nada cursi.",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "Si alguien quiere recibirlo, agradece con una frase elegante un gesto que tuvo contigo.",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-065",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momento de cercanía recuerdas por la confianza que sentiste?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué momento de cercanía recuerdas por la confianza que sentiste?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-066",
+      "status": "reformular",
+      "before": {
+        "text": "Compartan una forma respetuosa de preguntar si alguien está cómodo.",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "Quien quiera propone una forma respetuosa de preguntar si la otra persona está a gusto.",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "verdad-067",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué aspecto de tu vida romántica prefieres vivir con más espontaneidad?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué aspecto de tu vida romántica prefieres vivir con más espontaneidad?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-068",
+      "status": "conservar",
+      "before": {
+        "text": "Describe una escena de película que represente complicidad sin necesidad de un beso.",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "Describe una escena de película que represente complicidad sin necesidad de un beso.",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-069",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría poder conversar sobre el afecto con menos nervios?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué te gustaría poder conversar sobre el afecto con menos nervios?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "verdad-070",
+      "status": "reformular",
+      "before": {
+        "text": "Cada persona termina la frase Me siento libre de ser yo cuando…",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Completa, si quieres: «Me siento libre de ser yo cuando…».",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo ha cambiado tu manera de experimentar el deseo desde que nos conocemos?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Cómo ha cambiado tu manera de experimentar el deseo desde que nos conocemos?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría que yo comprendiera sobre los días en que tienes menos deseo?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que yo comprendiera sobre los días en que tienes menos deseo?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia encuentras entre querer cercanía y querer sexo?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué diferencia encuentras entre querer cercanía y querer sexo?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos hablar de nuestros ritmos distintos sin que nadie lo viva como rechazo?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo podemos hablar de nuestros ritmos distintos sin que nadie lo viva como rechazo?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué aspecto de tu vida íntima te interesa redescubrir en esta etapa?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué aspecto de tu vida íntima te interesa redescubrir en esta etapa?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué expectativas sobre el deseo en pareja te gustaría dejar atrás?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué expectativas sobre el deseo en pareja te gustaría dejar atrás?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cambios en nuestra rutina podrían dejar más espacio para la intimidad, si ambos queremos?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué cambios en nuestra rutina podrían dejar más espacio para la intimidad, si ambos queremos?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa para ti tener una vida sexual satisfactoria sin medirla por frecuencia?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué significa para ti tener una vida sexual satisfactoria sin medirla por frecuencia?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa para ti el erotismo más allá de la apariencia física?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué significa para ti el erotismo más allá de la apariencia física?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué parte de tu individualidad te gusta conservar dentro de nuestra relación?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué parte de tu individualidad te gusta conservar dentro de nuestra relación?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-011",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué has aprendido de tu propia sexualidad desde que nos conocemos?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué has aprendido de tu propia sexualidad desde que nos conocemos?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-012",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo nos gustaría hablar de nuestros orgasmos sin convertirlos en una medida de éxito?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Cómo nos gustaría hablar de nuestros orgasmos sin convertirlos en una medida de éxito?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-013",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué experiencia novedosa no sexual te gustaría compartir para salir de la rutina?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué experiencia novedosa no sexual te gustaría compartir para salir de la rutina?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué aspecto de tu personalidad quisieras que tuviera más espacio en nuestra intimidad?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué aspecto de tu personalidad quisieras que tuviera más espacio en nuestra intimidad?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-015",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué papel tiene la masturbación en tu manera de entender la autonomía sexual?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué papel tiene la masturbación en tu manera de entender la autonomía sexual?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-016",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo te gustaría que habláramos de juguetes sexuales sin suponer que deben gustarnos a ambos?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que habláramos de juguetes sexuales sin suponer que deben gustarnos a ambos?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo distingues una fantasía que prefieres guardar para ti de una que elegirías conversar en pareja?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Cómo distingues una fantasía que prefieres guardar para ti de una que elegirías conversar en pareja?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué condiciones necesitarías para hablar de una fantasía sin sentir obligación de llevarla a la práctica?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué condiciones necesitarías para hablar de una fantasía sin sentir obligación de llevarla a la práctica?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-019",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo prefieres que reaccionemos si uno comparte una idea íntima que el otro no comparte?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que respondiéramos cuando una idea íntima no interesa a ambas personas?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-020",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué temas de tu imaginación prefieres conservar para ti, sin tener que explicarlos?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que respetáramos tu derecho a conservar algunas ideas íntimas en privado?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué prejuicio sobre las fantasías sexuales te gustaría cuestionar?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué prejuicio sobre las fantasías sexuales te gustaría cuestionar?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-022",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué fantasía sexual te produce curiosidad sin que necesariamente quieras realizarla?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué fantasía sexual te produce curiosidad sin que necesariamente quieras realizarla?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-023",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo podemos hablar de fetiches y fantasías sin confundir curiosidad con compromiso?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Cómo podemos hablar de fetiches y fantasías sin confundir curiosidad con compromiso?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué acuerdo de privacidad te gustaría tener sobre lo que hablamos en nuestra intimidad?",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Qué acuerdo de privacidad te gustaría tener sobre lo que hablamos en nuestra intimidad?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría poder conversar sobre nuestras preferencias sexuales con mayor naturalidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te gustaría poder conversar sobre nuestras preferencias sexuales con mayor naturalidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-026",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué tipo de respuesta te hace sentir escuchado cuando compartes una preferencia sexual?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué tipo de respuesta te ayuda a sentir que tu pareja escucha sin juzgar tus preferencias?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría poder preguntar de nuestra intimidad sin miedo a una respuesta diferente de la tuya?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué te gustaría poder preguntar de nuestra intimidad sin miedo a una respuesta diferente de la tuya?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-028",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo prefieres expresar que algo no te resulta agradable?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Cómo prefieres expresar que algo no te resulta agradable?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-029",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo distingues una elección que haces con gusto de una que sientes que debes hacer por compromiso?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Cómo distingues una elección que haces con gusto de una que sientes que debes hacer por compromiso?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué podemos hacer para que un desacuerdo íntimo no se convierta en una evaluación de nuestro cariño?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué podemos hacer para que un desacuerdo íntimo no se convierta en una evaluación de nuestro cariño?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-031",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué conversación sobre salud sexual consideras importante mantener entre nosotros?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué conversación sobre salud sexual consideras importante mantener entre nosotros?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-032",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momento y contexto te resultan más cómodos para hablar de nuestra sexualidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué momento y contexto te resultan más cómodos para hablar de nuestra sexualidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-033",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te hace sentir que puedes decir que no sin tener que justificarte?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir que puedes decir que no sin tener que justificarte?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-034",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo te gustaría que respondiéramos si alguno cambia de opinión sobre una propuesta íntima?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que respondiéramos si cualquiera de las dos personas cambia de opinión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-035",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué frase podríamos acordar para detener una conversación íntima de inmediato, sin dar explicaciones?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué frase podríamos acordar para detener una conversación íntima de inmediato, sin dar explicaciones?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-036",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué parte de nuestra comunicación sexual quisieras cuidar cuando atravesamos una época estresante?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué parte de nuestra comunicación sexual quisieras cuidar cuando atravesamos una época estresante?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-037",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué señales verbales podemos acordar para pedir una pausa sin tener que explicar todo de inmediato?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué señal sencilla podríamos usar para pedir una pausa, incluso si todavía queremos retomar la conversación después?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "puertacerrada-038",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo te gustaría que habláramos de límites que han cambiado con el tiempo?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que habláramos de límites que han cambiado con el tiempo?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-039",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa para ti que el placer de cada persona tenga el mismo valor?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué significa para ti que el placer de cada persona tenga el mismo valor?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "puertacerrada-040",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto de respeto agradecerías después de una conversación íntima difícil?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué gesto de respeto agradecerías después de una conversación íntima que requirió esfuerzo?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Revisión de claridad, naturalidad, repetición o clasificación; preservar límites voluntarios."
+    },
+    {
+      "id": "afterdark-071",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué clase de humor convierte para ti un encuentro agradable en uno inolvidable?",
+        "conceptCluster": "complicidad_adulta"
+      },
+      "after": {
+        "text": "¿Qué clase de humor convierte para ti un encuentro agradable en uno inolvidable?",
+        "conceptCluster": "complicidad_adulta"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-072",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto de atención te resulta más encantador que una frase muy elaborada?",
+        "conceptCluster": "coqueteo_preferencias"
+      },
+      "after": {
+        "text": "¿Qué gesto de atención te resulta más encantador que una frase muy elaborada?",
+        "conceptCluster": "coqueteo_preferencias"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-073",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle de una cita improvisada te haría querer repetirla?",
+        "conceptCluster": "complicidad_adulta"
+      },
+      "after": {
+        "text": "¿Qué detalle de una cita improvisada te haría querer repetirla?",
+        "conceptCluster": "complicidad_adulta"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    },
+    {
+      "id": "afterdark-074",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué forma de decir «me gustas» te parece natural, sin poner presión a nadie?",
+        "conceptCluster": "coqueteo_preferencias"
+      },
+      "after": {
+        "text": "¿Qué forma de decir «me gustas» te parece natural, sin poner presión a nadie?",
+        "conceptCluster": "coqueteo_preferencias"
+      },
+      "note": "Leída; sin cambio prioritario en esta pasada."
+    }
+  ]
+}
