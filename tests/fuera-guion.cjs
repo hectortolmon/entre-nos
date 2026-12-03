@@ -32,5 +32,5 @@ session.pos=2;api.fgRender(card,deck);assert.ok(nodes.fgPanel.hidden);
 for(const id of ids)assert.ok(h.includes('id="'+id+'"'));
 assert.ok(a.includes('const quiet=calmEnabled()||fgState?.active===true'));
 assert.ok(a.includes('function display(){surpriseReset();fgReset();')&&a.includes('function show(screen){surpriseReset();surpriseSession=null;surpriseUsed=new Set();extraClear();fgReset();'));
-assert.ok(read('sw.js').includes('./app-437.js?v=437')&&h.includes('app-437.js?v=437'));
+assert.ok(read('sw.js').includes('./app-441.js?v=441')&&h.includes('app-441.js?v=441'));
 console.log('PASS — Fuera de Guion inventory, age, scope, ceiling, rhythm, temporary state and cache');
