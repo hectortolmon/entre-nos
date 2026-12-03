@@ -21,70 +21,669 @@ function resume(){const saved=load();const result=resumePermission(saved,onboard
 $('extend').onclick=()=>{if(!session||calmEnabled()||fgState?.active)return;session.deadline=Math.max(Date.now(),session.deadline||0)+300000;save();updateClock()};function wizardChooseAge(age){familyAgeConfirmed=false;onboardingAge=age;$('resumeAgeNotice').hidden=true;$('wizardAge').hidden=true;$('wizardGroup').hidden=false;if(age==='minor'){config.adult=false;config.adultTier=1;for(const d of decks.filter(d=>d.adult))config.selected.delete(d.id)}}function wizardChooseGroup(mode){if(onboardingAge!=='adult'&&mode==='midnight')return;quickConfig(mode);familyAgeConfirmed=false;config.familyAge=onboardingAge==='adult'?'adults':'mix';config.maxCardIntensity=3;config.answerMode=(mode==='pareja'||mode==='familia')?'all':'turn';$('playerCount').value=String(config.playerCount);show('setup');render()}$('wizardMinor').onclick=()=>wizardChooseAge('minor');$('wizardAdults').onclick=()=>wizardChooseAge('adult');$('wizardBack').onclick=()=>{$('wizardGroup').hidden=true;$('wizardAge').hidden=false;onboardingAge=null};$('wizardCouple').onclick=()=>wizardChooseGroup('pareja');$('wizardFriends').onclick=()=>wizardChooseGroup('amigos');$('wizardFamily').onclick=()=>wizardChooseGroup('familia');$('enter').onclick=()=>{if(onboardingAge===null){$('wizardAge').scrollIntoView({behavior:'smooth',block:'center'});return}show('setup');render()};function quickConfig(mode='amigos'){const pair=mode==='pareja';config={...config,mode,adult:false,adultTier:1,level:2,occasion:'all',selected:new Set(defaults[mode]),names:'',playerCount:pair?2:3,answerMode:pair?'all':'turn',durationMode:'cards',durationValue:10,mood:'balance',specials:true,transversalTag:'',experience:'',favoriteOnly:false,quickOnly:false,playStyle:'mixed',gameEnergy:0,maxCardIntensity:5};$('players').value=''}function startQuick(mode){if(load()&&!confirm('¿Reemplazar la partida guardada?'))return;quickConfig(mode);config.quickOnly=true;config.maxCardIntensity=2;start()}$('playerCount').onchange=()=>{config.playerCount=Math.max(2,Math.min(16,Math.floor(Number($('playerCount').value)||3)));$('playerCount').value=String(config.playerCount);renderDuration()};$('favorite').onclick=()=>{if(!session)return;const c=byId[session.ids[session.pos]];if(!favoriteEligible(c)||pauseRequired(c))return;const a=favorites();const liked=a.includes(c.id);if(writeLocal(FAV,liked?a.filter(id=>id!==c.id):[...a,c.id])){$('favorite').textContent=liked?'☆ Favorita':'★ Favorita';$('favorite').setAttribute('aria-pressed',String(!liked))}};$('savePreset').onclick=()=>{const p={mode:config.mode==='midnight'?'amigos':config.mode,selected:[...config.selected].filter(id=>deckBy[id]&&!deckBy[id].adult&&!deckBy[id].special),level:config.level,occasion:config.occasion,mood:config.mood,answerMode:config.answerMode,durationMode:config.durationMode,durationValue:config.durationValue,playerCount:config.playerCount,familyAge:config.familyAge,transversalTag:config.transversalTag,experience:config.experience,specials:config.specials,playStyle:config.playStyle,gameEnergy:config.gameEnergy,maxCardIntensity:config.maxCardIntensity};$('personalStatus').textContent=writeLocal(PRESET,p)?'Configuración guardada sin nombres ni acceso adulto.':'No se pudo guardar.'};$('loadPreset').onclick=()=>{const p=readLocal(PRESET,null);if(!p||!['pareja','amigos','fiesta','mixto','familia'].includes(p.mode)){$('personalStatus').textContent='No hay configuración disponible.';return}quickConfig();config={...config,mode:p.mode,level:[1,2,3,4,5].includes(p.level)?p.level:2,occasion:occasions.some(x=>x[0]===p.occasion)?p.occasion:'all',mood:engine.moodBy(p.mood).id,answerMode:p.answerMode==='all'?'all':'turn',durationMode:['free','cards','time'].includes(p.durationMode)?p.durationMode:'cards',durationValue:[0,5,10,15,20,30,45,60].includes(p.durationValue)?p.durationValue:10,playerCount:Math.max(2,Math.min(16,Math.floor(Number(p.playerCount)||3))),familyAge:['little','kids','teens','adults','mix'].includes(p.familyAge)?p.familyAge:'mix',transversalTag:['','horizontes','pequenos_descubrimientos','pequenas_victorias','constelaciones','arte_de_acompanar'].includes(p.transversalTag)?p.transversalTag:'',experience:['','complices','caos','primeras','capitulo'].includes(p.experience)?p.experience:'',specials:p.playStyle==='games'||p.specials!==false,playStyle:['classic','mixed','games'].includes(p.playStyle)?p.playStyle:(p.specials===false?'classic':'mixed'),gameEnergy:[0,1,2,3].includes(p.gameEnergy)?p.gameEnergy:0,maxCardIntensity:[1,2,3,4,5].includes(p.maxCardIntensity)?p.maxCardIntensity:5,adult:false,adultTier:1,names:'',favoriteOnly:false,quickOnly:false,selected:new Set((Array.isArray(p.selected)?p.selected:[]).filter(id=>defaults[p.mode].includes(id)))};if(!config.selected.size)config.selected=new Set(defaults[p.mode]);familyAgeConfirmed=false;render();$('personalStatus').textContent='Configuración cargada. Revisa los límites antes de empezar.'};$('clearPersonal').onclick=()=>{try{localStorage.removeItem(PRESET);localStorage.removeItem(FAV)}catch{}config.favoriteOnly=false;render();$('personalStatus').textContent='Preferencias y favoritos eliminados.'};$('favoriteStart').onclick=()=>{if(onboardingAge===null){show('welcome');$('wizardBack').click();return}if(!favorites().length||load()&&!confirm('¿Reemplazar la partida guardada?'))return;quickConfig();config.favoriteOnly=true;config.selected=new Set(favorites().map(id=>byId[id].deck));config.level=5;config.specials=false;config.playStyle='classic';config.quickOnly=false;config.maxCardIntensity=5;config.durationValue=Math.min(10,favorites().length);start()};$('shareGame').onclick=async()=>{const url=new URL('./',location.href).href;const msg='¿Jugamos SinGuion Atelier? Lo mejor no estaba escrito. '+url;try{if(navigator.share){await navigator.share({title:'SinGuion Atelier',text:msg});$('shareStatus').textContent='Invitación compartida.'}else if(navigator.clipboard){await navigator.clipboard.writeText(msg);$('shareStatus').textContent='Invitación copiada.'}else $('shareStatus').textContent=msg}catch{$('shareStatus').textContent='Puedes copiar este enlace: '+url}};$('home').onclick=()=>{show('welcome');render()};$('changeAge').onclick=()=>{familyAgeConfirmed=false;config.adult=false;config.adultTier=1;for(const d of decks.filter(d=>d.adult))config.selected.delete(d.id);$('wizardBack').click();show('welcome');render();$('wizardMinor').focus()};$('welcomeResume').onclick=resume;$('deleteSavedGame').onclick=deleteSavedGame;$('welcomeDeleteSavedGame').onclick=deleteSavedGame;$('players').oninput=()=>{config.names=$('players').value;renderDuration()};$('start').onclick=()=>{if(load()&&!confirm('¿Iniciar una nueva partida? Se reemplazará la anterior.'))return;start()};$('resume').onclick=resume;$('interactionAgree').onclick=()=>{if(!session)return;const c=byId[session.ids[session.pos]];if(!adultChallenge(c,deckBy[c.deck])||pauseRequired(c))return;$('interactionStatus').textContent='Solo con el acuerdo libre y actual de cada persona. Pueden cambiar de opinión.';$('interactionAgree').disabled=true;$('interactionTalk').disabled=false};$('interactionTalk').onclick=()=>{if(!session)return;const c=byId[session.ids[session.pos]];if(!adultChallenge(c,deckBy[c.deck])||pauseRequired(c))return;$('question').textContent='¿Cómo adaptarían esta propuesta para que todas las personas se sientan cómodas?';$('target').textContent='SOLO CONVERSACIÓN';$('interactionStatus').textContent='Pueden seguir o pasar sin realizar el reto.';$('interactionAgree').disabled=true;$('interactionTalk').disabled=true};$('withdrawAdult').onclick=()=>{if(!session||!(session.config.adult===true||session.config.mode==='midnight'))return;config.adult=false;config.adultTier=1;for(const d of decks.filter(d=>d.adult))config.selected.delete(d.id);if(config.mode==='midnight'){config.mode='amigos';config.selected=new Set(defaults.amigos)}finish();if(hasSavedGame())$('summary').textContent='La partida ha terminado. No se pudo borrar la partida anterior del dispositivo; puedes borrarla desde el inicio. No se reanuda sin nueva confirmación.';else $('summary').textContent='La partida ha terminado. Gracias por respetar los límites de todos. Pueden empezar otra sin contenido 18+.'};$('next').onclick=()=>{if(!$('next').disabled)moveCard(()=>advance())};$('skip').onclick=()=>moveCard(()=>advance(true));$('prev').onclick=()=>{if(session&&session.pos>0)moveCard(()=>{session.pos--;display()},-1)};$('roulette').onclick=()=>{if(!session)return;const old=session.turns[session.pos];let k=Math.floor(Math.random()*(session.players.length-1));if(k>=old)k++;session.turns[session.pos]=k;beep();display()};$('finish').onclick=()=>closeConversation();$('finishNow').onclick=finish;$('pauseReveal').onclick=()=>{if(!session)return;const id=session.ids[session.pos];session.pauseAccepted??=[];if(!session.pauseAccepted.includes(id))session.pauseAccepted.push(id);display()};$('followUp').onclick=()=>{if(!session)return;const c=byId[session.ids[session.pos]];if(c.effect||engine.intensity(c)>2)return;const q=['¿Qué detalle te gustaría añadir, si quieres?','¿Hay otra manera de verlo?','¿Qué fue lo más curioso de eso?'];session.followUp??={};session.followUp[c.id]=session.followUp[c.id]||q[Math.floor(Math.random()*q.length)];$('followUpText').textContent=session.followUp[c.id];save()};$('lighten').onclick=()=>liveMove('light');$('liveOpen').onclick=()=>{if(!session||motionBusy)return;const select=$('liveDeckSelect');select.replaceChildren(...liveOptions().map(d=>{const o=document.createElement('option');o.value=d.id;o.textContent=d.label;return o}));$('liveDeckApply').disabled=!select.options.length;$('liveStatus').textContent='';$('liveClockHint').textContent=calmEnabled()?'Modo tranquilo: reloj en pausa.':'El reloj de la partida sigue corriendo mientras este menú está abierto.';$('liveDialog').showModal()};for(const [id,kind,icon] of [['liveLight','light','live-light'],['liveDeep','deep','live-deep'],['liveSurprise','surprise','special-wild']]){const b=$(id);b.querySelector('.live-icon').innerHTML=artIcon(icon);b.onclick=()=>liveMove(kind)}$('liveDeckApply').onclick=()=>liveMove('deck',$('liveDeckSelect').value);$('liveClose').onclick=()=> $('liveDialog').close();$('liveFinish').onclick=()=>{$('liveDialog').close();closeConversation()};$('completeClosing').onclick=finish;$('skipClosing').onclick=finish;$('back').onclick=()=>{config.quickOnly=false;show('setup');render()};$('again').onclick=()=>{familyAgeConfirmed=false;config.adult=false;config.adultTier=1;for(const d of decks.filter(d=>d.adult))config.selected.delete(d.id);$('wizardBack').click();$('resumeAgeNotice').hidden=true;show('welcome');render();$('wizardMinor').focus()};$('sound').onclick=()=>{if(calmEnabled())return;sound=!sound;syncSound();beep()};window.addEventListener('singuion:calm-change',()=>{syncSound();if(!session||$('game').hidden)return;updateClock();const c=byId[session.ids[session.pos]];if(c?.effect==='flash'&&!pauseRequired(c)){stopMiniTimer();if(calmEnabled()){session.specialState??={};const st=session.specialState[c.id]??={};st.done=true;st.untimed=true;save()}renderSpecial(c)}$('liveClockHint').textContent=calmEnabled()?'Modo tranquilo: reloj en pausa.':'El reloj de la partida sigue corriendo mientras este menú está abierto.'});$('specialToggle').onchange=()=>{config.specials=$('specialToggle').checked;config.playStyle=config.specials?'mixed':'classic';render()};$('historyToggle').onchange=()=>{try{if($('historyToggle').checked)localStorage.setItem(HISTORY_OPT,'yes');else{localStorage.removeItem(HISTORY_OPT);clearHistory()}}catch{}render()};$('clearHistory').onclick=()=>{clearHistory();render()};$('allDecks').onclick=()=>{const available=visibleDecks().filter(d=>!d.adult||cards.some(c=>c.deck===d.id&&eligible(c))).map(d=>d.id);config.selected=new Set(available.every(id=>config.selected.has(id))?[]:available);render()};$('adult').onchange=()=>{if(isFamily()||onboardingAge!=='adult'){config.adult=false;render();return}if($('adult').checked){$('adult').checked=false;if(onboardingAge==='minor')return;$('consent').showModal()}else{config.adult=false;config.adultTier=1;for(const d of decks.filter(d=>d.adult))config.selected.delete(d.id);render()}};$('cancelAdult').onclick=()=>{delete $('adult').dataset.privateRoute;$('consent').close();render()};$('yesAdult').onclick=()=>{if(isFamily()||onboardingAge!=='adult'){$('consent').close();render();return}config.adult=true;config.adultTier=1;const privateRoute=$('adult').dataset.privateRoute==='yes';delete $('adult').dataset.privateRoute;for(const d of original.decks.filter(d=>d.adult&&!d.coupleOnly&&!!d.midnightOnly===isMidnight()))config.selected.add(d.id);if(privateRoute&&!isMidnight()&&!isFamily()){config.adultTier=3;config.selected=new Set(['puertacerrada']);config.maxCardIntensity=5;config.playStyle='mixed';config.specials=true}$('consent').close();render()};$('consent').addEventListener('cancel',()=>{delete $('adult').dataset.privateRoute;render()});
 // RC8.5 — Fuera de Guion: optional, transient interludes. No participant choices are persisted.
 const FG_PROPOSALS=[
-[1,'A centímetros','Si ambas personas quieren, bailen durante un fragmento de una canción. Elijan una distancia cómoda o disfruten la música sin bailar.'],
-[1,'Piel','Propón un abrazo a una persona que también quiera compartirlo.'],
-[1,'Susurros','Pregunta si alguien quiere recibir un cumplido. Dilo desde una distancia que ambas personas elijan.'],
-[1,'Instinto','Compartan una fragancia que les guste y el recuerdo que les despierta. Si ambos quieren, terminen con un abrazo.'],
-[1,'Entre telas','Elijan una textura de su propia ropa o de un objeto cercano. Describan por qué les gusta; no hace falta tocar a nadie.'],
-[1,'Otra identidad','Improvisen un encuentro elegante entre dos personajes que se conocen por primera vez; elijan si quieren saludarse con un abrazo.'],
-[2,'A centímetros','Si ambas personas quieren, intercambien una mirada breve. Pueden elegir si les apetece tomarse de las manos, quedarse sin contacto o pasar.'],
-[2,'Piel','Pregunta si a alguien le apetece un breve masaje de manos. Solo háganlo si ambas personas quieren; también pueden describir un gesto de cuidado.'],
-[2,'Susurros','Si alguien quiere recibirlo, comparte un cumplido sobre su personalidad. Pueden quedarse en sus lugares.'],
-[2,'Instinto','Imaginen un aroma para ambientar la reunión y expliquen su elección. No hace falta usar perfume ni tener contacto.'],
-[2,'Entre telas','Describan la textura de una prenda propia o una tela de la habitación. Si ambas personas quieren, pueden elegir una canción para acompañar el momento.'],
-[2,'Otra identidad','Inventen un encuentro de película e improvisen una frase de coqueteo; elijan un saludo imaginario para sus personajes.'],
-[3,'A centímetros','Invita a una persona a un baile lento; ambos eligen si quieren acercarse o bailar separados.'],
-[3,'Piel','Propón compartir un beso o un abrazo, únicamente si ambos quieren esa opción concreta.'],
-[3,'Susurros','Comparte un cumplido atrevido, sin comparaciones ni expectativas; si ambos quieren, acérquense para decirlo.'],
-[3,'Instinto','Compartan un momento de música y una fragancia elegida entre ambos; decidan si quieren sentarse cerca.'],
-[3,'Entre telas','Elijan un detalle de su estilo que les parezca atractivo y propongan posar juntos, con o sin contacto.'],
-[3,'Otra identidad','Improvisen una escena de coqueteo entre personajes ficticios; acuerden un gesto de despedida.'],
-[4,'A centímetros','Elijan juntos una canción y compartan un baile cercano o una mirada; terminen cuando cualquiera quiera.'],
-[4,'Piel','Invita a alguien a elegir entre un beso, un abrazo o seguir bailando; ninguna opción es obligatoria.'],
-[4,'Susurros','Si ambas personas quieren, intercambien un cumplido directo. Pueden mirarse o decirlo desde una distancia cómoda, sin contacto.'],
-[4,'Instinto','Cada persona propone un detalle sensorial para ambientar el momento; elijan uno y, si quieren, compartan la cercanía.'],
-[4,'Entre telas','Improvisen una pasarela y elijan un gesto compartido de complicidad, como tomarse de la mano o un abrazo.'],
-[4,'Otra identidad','Inventen una escena de seducción de película sin representar actos sexuales; si ambos quieren, cierren con un baile o un beso.']
-,
-[1,"A centímetros","Invita a alguien a sentarse a tu lado y compartan una canción que les guste."],
-[1,"Piel","Ofrece un saludo de manos inventado entre los dos."],
-[1,"Susurros","Comparte una palabra amable en voz baja, a la distancia que elijan."],
-[1,"Instinto","Elijan una fragancia ambiental y comenten qué lugar les recuerda."],
-[1,"Entre telas","Busquen una textura que les guste; cada persona muestra la suya sin tocar a nadie."],
-[1,"Otra identidad","Inventen dos personajes que coinciden en un café. Digan cómo se saludarían o representen el saludo si quieren."],
-[1,"Piel","Invita a una persona a compartir un abrazo de bienvenida."],
-[1,"A centímetros","Inventen juntos una pose para una fotografía imaginaria, con o sin contacto."],
-[1,"Susurros","Dediquen una frase divertida a alguien que quiera escucharla."],
-[2,"A centímetros","Propón compartir un silencio breve mirando un punto de la habitación juntos."],
-[2,"Piel","Pregunta si a alguien le gustaría inventar un saludo. Puede elegir hacerlo con palabras, gestos sin contacto o pasar."],
-[2,"Susurros","Invita a alguien a intercambiar un cumplido sobre su estilo."],
-[2,"Instinto","Imaginen dos aromas para ambientar el momento y comenten cuál elegirían."],
-[2,"Entre telas","Comenten qué color les gusta llevar y ofrezcan un gesto de saludo compartido."],
-[2,"Otra identidad","Inventen un personaje misterioso y su frase de presentación."],
-[2,"Piel","Invita a alguien a unir las palmas unos instantes, si ambos quieren."],
-[2,"A centímetros","Compartan un momento de escucha de música, sentados cerca si lo desean."],
-[2,"Susurros","Ofrece un cumplido sobre la manera de reír de otra persona."],
-[3,"A centímetros","Si ambas personas quieren, intercambien una mirada breve o describan el momento con una palabra desde sus lugares."],
-[3,"Piel","Propón un abrazo de despedida de película, si ambos quieren."],
-[3,"Susurros","Improvisen una frase de conquista que haga sonreír a ambos."],
-[3,"Instinto","Compartan qué fragancia les parece elegante y por qué."],
-[3,"Entre telas","Elijan una prenda exterior que les parezca estilosa y comenten su diseño."],
-[3,"Otra identidad","Imaginen que coinciden en una fiesta de máscaras; inventen una presentación."],
-[3,"Piel","Invita a alguien a intercambiar un cumplido. Si ambas personas quieren tomarse de las manos, pregúntenlo por separado."],
-[3,"A centímetros","Elijan si prefieren sentarse juntos o conversar frente a frente."],
-[3,"Susurros","Intercambien una frase de coqueteo divertida, sin expectativas."],
-[4,"A centímetros","Invita a una persona a compartir una mirada tranquila y un saludo afectuoso."],
-[4,"Piel","Pregunta si a alguien le apetece un beso en la mejilla, un abrazo o ningún contacto. Solo háganlo si ambas personas eligen la misma opción libremente."],
-[4,"Susurros","Inventen un cumplido elegante que podrían decirse en un encuentro de película."],
-[4,"Instinto","Conversen sobre cómo el entorno, la música y las fragancias influyen en la conexión."],
-[4,"Entre telas","Compartan, si quieren, qué prendas les ayudan a sentir confianza en su estilo."],
-[4,"Otra identidad","Improvisen una despedida entre personajes ficticios con un gesto acordado."],
-[4,"Piel","Propón un saludo que combine las manos y una sonrisa, si ambos quieren."],
-[4,"A centímetros","Si ambas personas quieren una conversación más tranquila, elijan un lugar cómodo y seguro. Pueden seguir con el grupo o pasar."],
-[4,"Susurros","Si ambas personas quieren, intercambien una frase de admiración. Pueden seguir conversando o acordar un abrazo sin compromiso."]
+  [
+    1,
+    "A centímetros",
+    "Si ambas personas quieren, bailen durante un fragmento de una canción. Elijan una distancia cómoda o disfruten la música sin bailar.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 4
+    }
+  ],
+  [
+    1,
+    "Piel",
+    "Propón un abrazo a una persona que también quiera compartirlo.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "Susurros",
+    "Pregunta si alguien quiere recibir un cumplido. Dilo desde una distancia que ambas personas elijan.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    1,
+    "Instinto",
+    "Compartan una fragancia que les guste y el recuerdo que les despierta. Si ambos quieren, terminen con un abrazo.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "Entre telas",
+    "Elijan una textura de su propia ropa o de un objeto cercano. Describan por qué les gusta; no hace falta tocar a nadie.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "Otra identidad",
+    "Improvisen un encuentro elegante entre dos personajes que se conocen por primera vez; elijan si quieren saludarse con un abrazo.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "A centímetros",
+    "Si ambas personas quieren, intercambien una mirada breve. Pueden elegir si les apetece tomarse de las manos, quedarse sin contacto o pasar.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Piel",
+    "Pregunta si a alguien le apetece un breve masaje de manos. Solo háganlo si ambas personas quieren; también pueden describir un gesto de cuidado.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Susurros",
+    "Si alguien quiere recibirlo, comparte un cumplido sobre su personalidad. Pueden quedarse en sus lugares.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    2,
+    "Instinto",
+    "Imaginen un aroma para ambientar la reunión y expliquen su elección. No hace falta usar perfume ni tener contacto.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Entre telas",
+    "Describan la textura de una prenda propia o una tela de la habitación. Si ambas personas quieren, pueden elegir una canción para acompañar el momento.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Otra identidad",
+    "Inventen un encuentro de película e improvisen una frase de coqueteo; elijan un saludo imaginario para sus personajes.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "A centímetros",
+    "Invita a una persona a un baile lento; ambos eligen si quieren acercarse o bailar separados.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "Piel",
+    "Propón compartir un beso o un abrazo, únicamente si ambos quieren esa opción concreta.",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 3,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Susurros",
+    "Comparte un cumplido atrevido, sin comparaciones ni expectativas; si ambos quieren, acérquense para decirlo.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "Instinto",
+    "Compartan un momento de música y una fragancia elegida entre ambos; decidan si quieren sentarse cerca.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Entre telas",
+    "Elijan un detalle de su estilo que les parezca atractivo y propongan posar juntos, con o sin contacto.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "Otra identidad",
+    "Improvisen una escena de coqueteo entre personajes ficticios; acuerden un gesto de despedida.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 4
+    }
+  ],
+  [
+    4,
+    "A centímetros",
+    "Elijan juntos una canción y compartan un baile cercano o una mirada; terminen cuando cualquiera quiera.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "Piel",
+    "Invita a alguien a elegir entre un beso, un abrazo o seguir bailando; ninguna opción es obligatoria.",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 3,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Susurros",
+    "Si ambas personas quieren, intercambien un cumplido directo. Pueden mirarse o decirlo desde una distancia cómoda, sin contacto.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Instinto",
+    "Cada persona propone un detalle sensorial para ambientar el momento; elijan uno y, si quieren, compartan la cercanía.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Entre telas",
+    "Improvisen una pasarela y elijan un gesto compartido de complicidad, como tomarse de la mano o un abrazo.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "Otra identidad",
+    "Inventen una escena de seducción de película sin representar actos sexuales; si ambos quieren, cierren con un baile o un beso.",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 3,
+      "playfulness": 2
+    }
+  ],
+  [
+    1,
+    "A centímetros",
+    "Invita a alguien a sentarse a tu lado y compartan una canción que les guste.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    1,
+    "Piel",
+    "Ofrece un saludo de manos inventado entre los dos.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "Susurros",
+    "Comparte una palabra amable en voz baja, a la distancia que elijan.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    1,
+    "Instinto",
+    "Elijan una fragancia ambiental y comenten qué lugar les recuerda.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    1,
+    "Entre telas",
+    "Busquen una textura que les guste; cada persona muestra la suya sin tocar a nadie.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "Otra identidad",
+    "Inventen dos personajes que coinciden en un café. Digan cómo se saludarían o representen el saludo si quieren.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "Piel",
+    "Invita a una persona a compartir un abrazo de bienvenida.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "A centímetros",
+    "Inventen juntos una pose para una fotografía imaginaria, con o sin contacto.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 4
+    }
+  ],
+  [
+    1,
+    "Susurros",
+    "Dediquen una frase divertida a alguien que quiera escucharla.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    2,
+    "A centímetros",
+    "Propón compartir un silencio breve mirando un punto de la habitación juntos.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    2,
+    "Piel",
+    "Pregunta si a alguien le gustaría inventar un saludo. Puede elegir hacerlo con palabras, gestos sin contacto o pasar.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Susurros",
+    "Invita a alguien a intercambiar un cumplido sobre su estilo.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    2,
+    "Instinto",
+    "Imaginen dos aromas para ambientar el momento y comenten cuál elegirían.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Entre telas",
+    "Comenten qué color les gusta llevar y ofrezcan un gesto de saludo compartido.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 4
+    }
+  ],
+  [
+    2,
+    "Otra identidad",
+    "Inventen un personaje misterioso y su frase de presentación.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Piel",
+    "Invita a alguien a unir las palmas unos instantes, si ambos quieren.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "A centímetros",
+    "Compartan un momento de escucha de música, sentados cerca si lo desean.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    2,
+    "Susurros",
+    "Ofrece un cumplido sobre la manera de reír de otra persona.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "A centímetros",
+    "Si ambas personas quieren, intercambien una mirada breve o describan el momento con una palabra desde sus lugares.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Piel",
+    "Propón un abrazo de despedida de película, si ambos quieren.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "Susurros",
+    "Improvisen una frase de conquista que haga sonreír a ambos.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 4
+    }
+  ],
+  [
+    3,
+    "Instinto",
+    "Compartan qué fragancia les parece elegante y por qué.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Entre telas",
+    "Elijan una prenda exterior que les parezca estilosa y comenten su diseño.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Otra identidad",
+    "Imaginen que coinciden en una fiesta de máscaras; inventen una presentación.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "Piel",
+    "Invita a alguien a intercambiar un cumplido. Si ambas personas quieren tomarse de las manos, pregúntenlo por separado.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "A centímetros",
+    "Elijan si prefieren sentarse juntos o conversar frente a frente.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Susurros",
+    "Intercambien una frase de coqueteo divertida, sin expectativas.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 4
+    }
+  ],
+  [
+    4,
+    "A centímetros",
+    "Invita a una persona a compartir una mirada tranquila y un saludo afectuoso.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "Piel",
+    "Pregunta si a alguien le apetece un beso en la mejilla, un abrazo o ningún contacto. Solo háganlo si ambas personas eligen la misma opción libremente.",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 3,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Susurros",
+    "Inventen un cumplido elegante que podrían decirse en un encuentro de película.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "Instinto",
+    "Conversen sobre cómo el entorno, la música y las fragancias influyen en la conexión.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Entre telas",
+    "Compartan, si quieren, qué prendas les ayudan a sentir confianza en su estilo.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Otra identidad",
+    "Improvisen una despedida entre personajes ficticios con un gesto acordado.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 4
+    }
+  ],
+  [
+    4,
+    "Piel",
+    "Propón un saludo que combine las manos y una sonrisa, si ambos quieren.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "A centímetros",
+    "Si ambas personas quieren una conversación más tranquila, elijan un lugar cómodo y seguro. Pueden seguir con el grupo o pasar.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "Susurros",
+    "Si ambas personas quieren, intercambien una frase de admiración. Pueden seguir conversando o acordar un abrazo sin compromiso.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ]
 ];
 function fgEligible(cfg,card,deck,age,rhythm){return age==='adult'&&cfg?.adult===true&&deck?.adult===true&&!deck.special&&!card?.effect&&((cfg.mode==='midnight'&&deck.midnightOnly===true&&cfg.adultTier>=2)||((cfg.mode==='pareja'&&cfg.adultTier>=3&&['puertacerrada','pareja-zone'].includes(deck.id))||(['amigos','fiesta','mixto'].includes(cfg.mode)&&cfg.adultTier===3&&deck.id==='puertacerrada')))&&rhythm!=='light'}
-function fgOptions(cfg){const cap=Math.min(Number(cfg?.adultTier)||1,Number(cfg?.maxCardIntensity)||5);return FG_PROPOSALS.filter(p=>p[0]<=cap)}
+function fgOptions(cfg){const cap=Math.min(Number(cfg?.adultTier)||1,Number(cfg?.maxCardIntensity)||5);return FG_PROPOSALS.filter(p=>p[0]<=cap&&engine.intensity({dimensions:p[3]})<=(Number(cfg?.maxCardIntensity)||5))}
 let fgState=null;
 function fgReset(){fgState=null;const panel=$('fgPanel');if(panel)panel.hidden=true}
 function fgRender(c,d,force=false){const panel=$('fgPanel');if(!panel)return;fgReset();if(!session||pauseRequired(c)||!fgEligible(session.config,c,d,onboardingAge,session.rhythm)||(!force&&session.pos%4!==3))return;const options=fgOptions(session.config).sort((a,b)=>b[0]-a[0]);if(!options.length)return;fgState={id:c.id,options,index:Math.floor(session.pos/4)%options.length,active:false};panel.hidden=false;fgPaint()}
@@ -98,41 +697,371 @@ $('fgReturn').onclick=()=>{fgReset();updateClock();surpriseDone()};
 
 /* RC8.6 — Dados de Medianoche: curated combinations; no private choices stored. */
 const MDICE_CONTACT=[
-[1,'Beso','Mejilla','Invita a alguien a compartir un beso en la mejilla.'],
-[1,'Mirada','Ojos','Si ambas personas quieren, compartan una mirada breve y un cumplido, a la distancia que elijan. También pueden pasar.'],
-[1,'Caricia','Manos','Pregunta si a alguien le apetece tomarse de las manos. Solo háganlo con acuerdo de ambas personas.'],
-[1,'Aroma','Vestuario','Conversen sobre una fragancia que les guste.'],
-[1,'Susurro','Oído','Si alguien quiere recibirlo, comparte un cumplido en voz baja desde una distancia cómoda.'],
-[1,'Cercanía','Hombros','Pregunta si alguien quiere sentarse cerca, compartir un abrazo o permanecer en su lugar.'],
-[2,'Beso','Frente','Propón un beso en la frente, si ambos lo desean.'],
-[2,'Caricia','Manos','Pregunta si a alguien le apetece un masaje breve de manos. Ambas personas pueden parar o elegir no hacerlo.'],
-[2,'Mirada','Labios','Conversen sobre qué hace atractivo un gesto o una sonrisa.'],
-[2,'Susurro','Oído','Si alguien quiere recibir un cumplido, dile qué rasgo de su personalidad admiras.'],
-[2,'Aroma','Perfume','Compartan sus preferencias de fragancias.'],
-[2,'Cercanía','Hombros','Invita a alguien a compartir un abrazo breve.'],
-[3,'Beso','Labios','Si ambos quieren, compartan un beso o elijan un abrazo.'],
-[3,'Caricia','Mejilla','Ofrece una caricia en la mejilla, con permiso.'],
-[3,'Mirada','Ojos','Si ambas personas quieren, intercambien un cumplido. Mantener la mirada es opcional.'],
-[3,'Aroma','Piel o tela','Conversen sobre aromas y texturas que les resultan agradables.'],
-[3,'Susurro','Oído','Comparte una frase de coqueteo, si la otra persona quiere escucharla.'],
-[3,'Cercanía','Espalda','Propón un abrazo, acordando juntos la distancia.'],
-[4,'Beso','Mejilla','Si ambas personas lo desean, acuerden un beso en la mejilla o un abrazo. También vale no tener contacto.'],
-[4,'Caricia','Manos','Compartan un gesto de afecto que ambos elijan.'],
-[4,'Mirada','Ojos','Si ambas personas quieren, intercambien un cumplido o una mirada breve, sin expectativas.'],
-[4,'Aroma','Vestuario','Hablen de cómo influyen las fragancias y la ropa en la atracción.'],
-[4,'Susurro','Oído','Invita a una persona a intercambiar un cumplido privado.'],
-[4,'Cercanía','Elección compartida','Si ambas personas quieren, acuerden un abrazo o tomarse de las manos. También pueden seguir conversando o pasar.']
+  [
+    1,
+    "Beso",
+    "Mejilla",
+    "Invita a alguien a compartir un beso en la mejilla.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "Mirada",
+    "Ojos",
+    "Si ambas personas quieren, compartan una mirada breve y un cumplido, a la distancia que elijan. También pueden pasar.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    1,
+    "Caricia",
+    "Manos",
+    "Pregunta si a alguien le apetece tomarse de las manos. Solo háganlo con acuerdo de ambas personas.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    1,
+    "Aroma",
+    "Vestuario",
+    "Conversen sobre una fragancia que les guste.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    1,
+    "Susurro",
+    "Oído",
+    "Si alguien quiere recibirlo, comparte un cumplido en voz baja desde una distancia cómoda.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    1,
+    "Cercanía",
+    "Hombros",
+    "Pregunta si alguien quiere sentarse cerca, compartir un abrazo o permanecer en su lugar.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Beso",
+    "Frente",
+    "Propón un beso en la frente, si ambos lo desean.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Caricia",
+    "Manos",
+    "Pregunta si a alguien le apetece un masaje breve de manos. Ambas personas pueden parar o elegir no hacerlo.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Mirada",
+    "Labios",
+    "Conversen sobre qué hace atractivo un gesto o una sonrisa.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    2,
+    "Susurro",
+    "Oído",
+    "Si alguien quiere recibir un cumplido, dile qué rasgo de su personalidad admiras.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    2,
+    "Aroma",
+    "Perfume",
+    "Compartan sus preferencias de fragancias.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 1,
+      "sensitivity": 1,
+      "playfulness": 3
+    }
+  ],
+  [
+    2,
+    "Cercanía",
+    "Hombros",
+    "Invita a alguien a compartir un abrazo breve.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "Beso",
+    "Labios",
+    "Si ambos quieren, compartan un beso o elijan un abrazo.",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 3,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Caricia",
+    "Mejilla",
+    "Ofrece una caricia en la mejilla, con permiso.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    3,
+    "Mirada",
+    "Ojos",
+    "Si ambas personas quieren, intercambien un cumplido. Mantener la mirada es opcional.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Aroma",
+    "Piel o tela",
+    "Conversen sobre aromas y texturas que les resultan agradables.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Susurro",
+    "Oído",
+    "Comparte una frase de coqueteo, si la otra persona quiere escucharla.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    3,
+    "Cercanía",
+    "Espalda",
+    "Propón un abrazo, acordando juntos la distancia.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "Beso",
+    "Mejilla",
+    "Si ambas personas lo desean, acuerden un beso en la mejilla o un abrazo. También vale no tener contacto.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "Caricia",
+    "Manos",
+    "Compartan un gesto de afecto que ambos elijan.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ],
+  [
+    4,
+    "Mirada",
+    "Ojos",
+    "Si ambas personas quieren, intercambien un cumplido o una mirada breve, sin expectativas.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Aroma",
+    "Vestuario",
+    "Hablen de cómo influyen las fragancias y la ropa en la atracción.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Susurro",
+    "Oído",
+    "Invita a una persona a intercambiar un cumplido privado.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 2,
+      "playfulness": 2
+    }
+  ],
+  [
+    4,
+    "Cercanía",
+    "Elección compartida",
+    "Si ambas personas quieren, acuerden un abrazo o tomarse de las manos. También pueden seguir conversando o pasar.",
+    {
+      "emotionalDepth": 1,
+      "personalExposure": 2,
+      "sensitivity": 3,
+      "playfulness": 3
+    }
+  ]
 ];
 const MDICE_TOPICS=[
-[4,'Conversación','Ingle','¿Cómo te gustaría que respetaran tus límites sobre el contacto corporal íntimo, sin tener que describirlos aquí?'],
-[4,'Conversación','Lengua','¿Cómo prefieres comunicar tus gustos y límites relacionados con los besos?'],
-[4,'Conversación','Ropa interior','¿Qué importancia tiene el estilo de ropa interior para tu propia expresión y comodidad?'],
-[4,'Conversación','Pecho','¿Qué límites de contacto corporal te gusta comunicar respecto al pecho?'],
-[4,'Conversación','Atracción corporal','¿Cómo te gusta recibir cumplidos sobre tu cuerpo sin sentir presión?'],
-[4,'Conversación','Zonas íntimas','¿Qué acuerdos de privacidad y contacto consideras importantes en una situación íntima?']
+  [
+    4,
+    "Conversación",
+    "Ingle",
+    "¿Cómo te gustaría que respetaran tus límites sobre el contacto corporal íntimo, sin tener que describirlos aquí?",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 4,
+      "playfulness": 1
+    }
+  ],
+  [
+    4,
+    "Conversación",
+    "Lengua",
+    "¿Cómo prefieres comunicar tus gustos y límites relacionados con los besos?",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 3,
+      "playfulness": 1
+    }
+  ],
+  [
+    4,
+    "Conversación",
+    "Ropa interior",
+    "¿Qué importancia tiene el estilo de ropa interior para tu propia expresión y comodidad?",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 3,
+      "playfulness": 1
+    }
+  ],
+  [
+    4,
+    "Conversación",
+    "Pecho",
+    "¿Qué límites de contacto corporal te gusta comunicar respecto al pecho?",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 4,
+      "playfulness": 1
+    }
+  ],
+  [
+    4,
+    "Conversación",
+    "Atracción corporal",
+    "¿Cómo te gusta recibir cumplidos sobre tu cuerpo sin sentir presión?",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 3,
+      "playfulness": 1
+    }
+  ],
+  [
+    4,
+    "Conversación",
+    "Zonas íntimas",
+    "¿Qué acuerdos de privacidad y contacto consideras importantes en una situación íntima?",
+    {
+      "emotionalDepth": 2,
+      "personalExposure": 3,
+      "sensitivity": 4,
+      "playfulness": 1
+    }
+  ]
 ];
 function mdiceAllowed(cfg,age,rhythm,card,deck){return age==='adult'&&cfg?.adult===true&&Number.isInteger(cfg.adultTier)&&cfg.adultTier>=2&&cfg.adultTier<=4&&rhythm!=='light'&&deck?.adult===true&&!deck.special&&!card?.effect&&((cfg.mode==='midnight'&&deck.midnightOnly===true)||((cfg.mode==='pareja'&&cfg.adultTier>=3&&['puertacerrada','pareja-zone'].includes(deck.id))||(['amigos','fiesta','mixto'].includes(cfg.mode)&&cfg.adultTier===3&&deck.id==='puertacerrada')))}
-function mdicePool(cfg){if(cfg?.adult!==true||!['midnight','pareja','amigos','fiesta','mixto'].includes(cfg.mode))return [];const cap=Math.min(cfg.adultTier||1,cfg.maxCardIntensity||5);return [...MDICE_CONTACT,...(cap>=4?MDICE_TOPICS:[])].filter(p=>p[0]<=cap)}
+function mdicePool(cfg){if(cfg?.adult!==true||!['midnight','pareja','amigos','fiesta','mixto'].includes(cfg.mode))return [];const cap=Math.min(cfg.adultTier||1,cfg.maxCardIntensity||5);return [...MDICE_CONTACT,...(cap>=4?MDICE_TOPICS:[])].filter(p=>p[0]<=cap&&engine.intensity({dimensions:p[4]})<=(cfg.maxCardIntensity||5))}
 function mdiceDraw(cfg,players,random=Math.random){const options=mdicePool(cfg);if(!options.length)return null;const item=options[Math.floor(random()*options.length)];const who=item[1]==='Conversación'?['Quien quiera responder','Todos voluntarios']:players===2?['Ambos, si quieren','Invitación voluntaria']:['Dúo voluntario','Invita a alguien','Quien se ofrezca'];return {who:who[Math.floor(random()*who.length)],action:item[1],zone:item[2],text:item[3],topic:item[1]==='Conversación'}}
 let mdiceTimer=null,mdiceGeneration=0;
 function mdiceReset(){mdiceGeneration++;if(mdiceTimer!==null){clearTimeout(mdiceTimer);mdiceTimer=null}const panel=$('mdicePanel');if(!panel)return;panel.hidden=true;$('mdiceStage').classList.remove('rolling');$('mdiceRoll').disabled=false;$('mdiceResult').textContent='';for(const k of ['Who','Action','Zone'])$('mdice'+k).textContent='✧'}
