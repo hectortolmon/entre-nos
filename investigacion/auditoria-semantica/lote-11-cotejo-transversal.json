@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-03",
+  "method": "Review of 20 weighted lexical similarity candidates (score >= 0.48, minimum two shared content tokens) across 1909 visible prompts. No normalized exact matches before adjudication. Editorial comparison is heuristic, not exhaustive semantic equivalence proof.",
+  "decisions": [
+    [
+      "afterdark-048",
+      "mid-confess-008",
+      "differentiated: forward-looking interest vs remembered second chance"
+    ],
+    [
+      "sp-general-wild-01",
+      "sp-family-wild-02",
+      "retain: equivalent mechanics intentionally separated by context"
+    ],
+    [
+      "humor-015",
+      "sinverguenza-042",
+      "differentiate: general awkward anecdote vs surprising positive detail of a date"
+    ],
+    [
+      "conexion-051",
+      "fam-sentimos-013",
+      "retain: family variant specifically asks for a phrase, distinct audience"
+    ],
+    [
+      "conexion-034",
+      "fam-sentimos-011",
+      "retain: sharing vs explaining, distinct audience"
+    ],
+    [
+      "amistad-012",
+      "futuro-053",
+      "differentiate: existing shared custom vs personal milestone celebration"
+    ],
+    [
+      "cierre-005",
+      "mid-cierre-006",
+      "differentiate: word vs farewell soundtrack"
+    ],
+    [
+      "conexion-003",
+      "sp-general-choice-05",
+      "retain: distinct selectable game options and direct prompt"
+    ],
+    [
+      "conexion-020",
+      "mid-confess-011",
+      "retain: opinion of oneself vs another person"
+    ],
+    [
+      "mid-chispa-027",
+      "mid-zone-004",
+      "differentiate: experience of saying no vs how to receive a no"
+    ],
+    [
+      "momentos-027",
+      "futuro-046",
+      "retain: nurturing a relationship vs getting to know someone"
+    ],
+    [
+      "recuerdos-050",
+      "fam-album-029",
+      "retain: personal belonging vs family context"
+    ],
+    [
+      "afterdark-052",
+      "mid-bajollave-002",
+      "retain: attraction vs trust; trust vs familiarity"
+    ],
+    [
+      "mid-caos-006",
+      "mid-retos-001",
+      "differentiate: naming a bar vs inventing party theme and dress code"
+    ],
+    [
+      "afterdark-048",
+      "mid-confesiones-016",
+      "differentiate: initial interest vs discoveries after first date"
+    ],
+    [
+      "mid-retos-001",
+      "fam-imaginacion-044",
+      "differentiate: adult party premise vs family story title"
+    ],
+    [
+      "cierre-002",
+      "fam-cierre-006",
+      "retain: intentionally equivalent closings in separate contexts"
+    ],
+    [
+      "amistad-049",
+      "fam-sentimos-017",
+      "retain: invitation vs congratulations"
+    ],
+    [
+      "futuro-023",
+      "futuro-062",
+      "differentiate: future surprise vs changed plan in retrospect"
+    ],
+    [
+      "mid-caos-006",
+      "fam-imaginacion-044",
+      "retain: separate theme, context and group game goal"
+    ]
+  ],
+  "changes": [
+    {
+      "id": "futuro-053",
+      "before": {
+        "text": "¿Qué actividad compartida te gustaría convertir en tradición?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué tradición nueva te gustaría empezar para que un logro personal no pase desapercibido?",
+        "conceptCluster": "tradiciones_rituales"
+      }
+    },
+    {
+      "id": "futuro-062",
+      "before": {
+        "text": "¿Qué idea del futuro has aprendido a dejar abierta?",
+        "conceptCluster": "metas_futuro"
+      },
+      "after": {
+        "text": "¿Qué plan has aprendido a modificar cuando aparece una oportunidad inesperada?",
+        "conceptCluster": "metas_futuro"
+      }
+    },
+    {
+      "id": "afterdark-048",
+      "before": {
+        "text": "¿Qué detalle de alguien puede hacerte cambiar tu primera impresión?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué actitud te hace pasar de la curiosidad inicial a querer conocer de verdad a alguien?",
+        "conceptCluster": "coqueteo_citas"
+      }
+    },
+    {
+      "id": "sinverguenza-042",
+      "before": {
+        "text": "Si tienes una anécdota incómoda de una cita que ahora te hace reír, ¿cuál es?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué detalle absurdo de una cita terminó siendo lo mejor de la anécdota?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "mid-confesiones-016",
+      "before": {
+        "text": "¿Qué detalle te hizo cambiar una primera impresión equivocada?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué descubriste de alguien que no habría sido posible conocer en una primera cita?",
+        "conceptCluster": "recuerdos_anecdotas"
+      }
+    },
+    {
+      "id": "mid-retos-001",
+      "before": {
+        "text": "Quien quiera propone una palabra al azar. Elijan una e inventen con ella el nombre de una fiesta exclusiva.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen una fiesta exclusiva con un tema que no tenga nada que ver con la elegancia. Quien quiera aporta una idea para su código de vestimenta.",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "mid-cierre-006",
+      "before": {
+        "text": "¿Qué palabra describe este encuentro, sin tener que explicar por qué?",
+        "conceptCluster": "cierre_reflexion"
+      },
+      "after": {
+        "text": "Si pudieras elegir una canción para despedir esta noche, ¿cuál sería? Puedes pasar.",
+        "conceptCluster": "musica_arte"
+      }
+    },
+    {
+      "id": "mid-confess-008",
+      "before": {
+        "text": "¿Qué detalle suele hacerte cambiar una primera impresión?",
+        "display": "¿Qué detalle suele hacerte cambiar una primera impresión?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué detalle de alguien te hizo reconsiderar una primera impresión y darle otra oportunidad?",
+        "conceptCluster": "recuerdos_anecdotas"
+      }
+    },
+    {
+      "id": "mid-zone-004",
+      "before": {
+        "text": "¿Qué te hace sentir que puedes decir que no sin consecuencias?",
+        "display": "¿Qué te hace sentir que puedes decir que no sin consecuencias?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Cómo demostrarías que respetas una negativa, aunque tuvieras ilusión por la propuesta?",
+        "conceptCluster": "limites"
+      }
+    }
+  ]
+}
