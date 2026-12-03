@@ -7,15 +7,15 @@
     "closing": 44,
     "total": 1909,
     "uniqueIds": 1909,
-    "changedDimensions": 1702,
-    "increasedIntensity": 576,
+    "changedDimensions": 1700,
+    "increasedIntensity": 569,
     "decreasedIntensity": 442,
-    "unchangedIntensityWithPrior": 887,
+    "unchangedIntensityWithPrior": 894,
     "newlyRated": 4
   },
   "distribution": {
-    "1": 561,
-    "2": 680,
+    "1": 568,
+    "2": 673,
     "3": 544,
     "4": 119,
     "5": 5
@@ -501,8 +501,8 @@
       {
         "name": "general",
         "cap": 1,
-        "available": 0,
-        "index": -1
+        "available": 2,
+        "index": 4
       },
       {
         "name": "general",
@@ -531,8 +531,8 @@
       {
         "name": "midnight",
         "cap": 1,
-        "available": 0,
-        "index": -1
+        "available": 5,
+        "index": 9
       },
       {
         "name": "midnight",
@@ -629,5 +629,31 @@
     "High-only decks can require a pause; existing UI pause protection unchanged.",
     "Editorial ratings are not validated with players or independent judges.",
     "Existing age bands, adult access tiers and level fields are not recalibrated."
-  ]
+  ],
+  "cardDistribution": {
+    "1": 549,
+    "2": 655,
+    "3": 537,
+    "4": 119,
+    "5": 5
+  },
+  "dynamicTests": {
+    "rated": 90,
+    "cases": 240,
+    "failures": 0,
+    "legacyCeilingPreserved": true
+  },
+  "applicationFiles": [
+    {
+      "path": "app.js",
+      "sha": "e742a74c0bb39584514e274cb5767c057ff14dd5",
+      "syntax": "PASS"
+    },
+    {
+      "path": "app-437.js",
+      "sha": "e742a74c0bb39584514e274cb5767c057ff14dd5",
+      "syntax": "PASS"
+    }
+  ],
+  "mainHead": "84b9c1be59822eedb2022c1a1f66271f30336020"
 }
