@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-03",
+  "rows": [
+    {
+      "id": "fam-imaginacion-009",
+      "before": "Imagina un monstruo que haga reír. Puedes dibujarlo en el aire o describirlo.",
+      "after": "Imagina un monstruo gracioso. Dibújalo en el aire o descríbelo."
+    },
+    {
+      "id": "fam-imaginacion-014",
+      "before": "Inventa un sombrero para un gato. Puedes describirlo o dibujarlo en el aire.",
+      "after": "Inventa un sombrero para un gato. Descríbelo o dibújalo en el aire."
+    },
+    {
+      "id": "fam-imaginacion-019",
+      "before": "Imagina una mariposa que busca flores. Puedes mostrar cómo vuela o contarlo.",
+      "after": "Imagina una mariposa. Muestra cómo vuela o descríbelo."
+    },
+    {
+      "id": "fam-imaginacion-021",
+      "before": "¿Cómo hablaría un ratón gigante? Puedes imitar su voz o inventar sus palabras.",
+      "after": "¿Cómo hablaría un ratón gigante? Imita su voz o inventa sus palabras."
+    },
+    {
+      "id": "fam-imaginacion-025",
+      "before": "Inventa una palabra que suene como «gato». ¡Puede ser una palabra que no exista!",
+      "after": "Inventa una palabra que suene como «gato». ¡Puede no existir!"
+    },
+    {
+      "id": "fam-imaginacion-036",
+      "before": "Imagina una casa para un caracol. Puedes dibujarla en el aire o describirla.",
+      "after": "Imagina una casa para un caracol. Dibújala en el aire o descríbela."
+    },
+    {
+      "id": "fam-imaginacion-044",
+      "before": "Quien quiera propone una palabra. Con ellas, inventen el nombre de un cuento.",
+      "after": "Quien quiera aporta una palabra. Inventen un título de cuento."
+    }
+  ]
+}
