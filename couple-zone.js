@@ -98,7 +98,7 @@
     "dimensions": {
       "emotionalDepth": 4,
       "personalExposure": 4,
-      "sensitivity": 4,
+      "sensitivity": 5,
       "playfulness": 1
     },
     "conceptCluster": "fantasias",
