@@ -1,0 +1,2659 @@
+{
+  "date": "2026-12-03",
+  "scope": "111 special cards: editorial reading of display, options and instructions; repeated mechanics are intentional; no UI simulation",
+  "sourceBlob": "3048c19c55c0c644d948f8a3fe6c2535e77d4af9",
+  "cards": [
+    {
+      "id": "sp-general-wild-01",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "La siguiente historia",
+        "display": "La siguiente historia",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "La siguiente historia",
+        "display": "La siguiente historia",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-general-wild-02",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Una sorpresa a tu gusto",
+        "display": "Una sorpresa a tu gusto",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Una sorpresa a tu gusto",
+        "display": "Una sorpresa a tu gusto",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-general-wild-03",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Cambio de ambiente",
+        "display": "Cambio de ambiente",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Cambio de ambiente",
+        "display": "Cambio de ambiente",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-general-wild-04",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Otra perspectiva",
+        "display": "Otra perspectiva",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Otra perspectiva",
+        "display": "Otra perspectiva",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-general-wild-05",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Un giro de la conversación",
+        "display": "Un giro de la conversación",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Un giro de la conversación",
+        "display": "Un giro de la conversación",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-general-wild-06",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Elige el próximo momento",
+        "display": "Elige el próximo momento",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Elige el próximo momento",
+        "display": "Elige el próximo momento",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-general-wild-07",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Tu turno de dirigir",
+        "display": "Tu turno de dirigir",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Tu turno de dirigir",
+        "display": "Tu turno de dirigir",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-family-wild-01",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Sobremesa sorpresa",
+        "display": "Sobremesa sorpresa",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Sobremesa sorpresa",
+        "display": "Sobremesa sorpresa",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-family-wild-02",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "La siguiente historia familiar",
+        "display": "La siguiente historia familiar",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "La siguiente historia familiar",
+        "display": "La siguiente historia familiar",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-family-wild-03",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Un giro entre generaciones",
+        "display": "Un giro entre generaciones",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Un giro entre generaciones",
+        "display": "Un giro entre generaciones",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-family-wild-04",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Elige un nuevo recuerdo",
+        "display": "Elige un nuevo recuerdo",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Elige un nuevo recuerdo",
+        "display": "Elige un nuevo recuerdo",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-midnight-wild-01",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "La noche cambia de rumbo",
+        "display": "La noche cambia de rumbo",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "La noche cambia de rumbo",
+        "display": "La noche cambia de rumbo",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-midnight-wild-02",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Giro de medianoche",
+        "display": "Giro de medianoche",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Giro de medianoche",
+        "display": "Giro de medianoche",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-midnight-wild-03",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Elige la próxima chispa",
+        "display": "Elige la próxima chispa",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Elige la próxima chispa",
+        "display": "Elige la próxima chispa",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-midnight-wild-04",
+      "effect": "wild",
+      "status": "conservar",
+      "before": {
+        "text": "Comodín del caos",
+        "display": "Comodín del caos",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "after": {
+        "text": "Comodín del caos",
+        "display": "Comodín del caos",
+        "instruction": "Elige una baraja disponible para la próxima carta. También puedes dejar el orden como está.",
+        "options": [],
+        "conceptCluster": "eleccion_baraja"
+      },
+      "note": "Mecánica repetida de comodín intencional; no cambia."
+    },
+    {
+      "id": "sp-general-all-01",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿En qué lugar pasarías una tarde libre si pudieras estar allí ahora mismo?",
+        "display": "¿En qué lugar pasarías una tarde libre si pudieras estar allí ahora mismo?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "lugares_entorno"
+      },
+      "after": {
+        "text": "¿En qué lugar pasarías una tarde libre si pudieras estar allí ahora mismo?",
+        "display": "¿En qué lugar pasarías una tarde libre si pudieras estar allí ahora mismo?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "lugares_entorno"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-all-02",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué canción pondrías para levantar el ánimo de este grupo?",
+        "display": "¿Qué canción pondrías para levantar el ánimo de este grupo?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué canción pondrías para levantar el ánimo de este grupo?",
+        "display": "¿Qué canción pondrías para levantar el ánimo de este grupo?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "emociones"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-all-03",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué comida pedirías si esta noche hubiera una maratón de películas?",
+        "display": "¿Qué comida pedirías si esta noche hubiera una maratón de películas?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Qué comida pedirías si esta noche hubiera una maratón de películas?",
+        "display": "¿Qué comida pedirías si esta noche hubiera una maratón de películas?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "comida_gustos"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-all-04",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "Si mañana salieran de viaje sin itinerario, ¿qué objeto no dejarías en casa?",
+        "display": "Si mañana salieran de viaje sin itinerario, ¿qué objeto no dejarías en casa?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Si mañana salieran de viaje sin itinerario, ¿qué objeto imprescindible llevarías además de lo básico?",
+        "display": "Si mañana salieran de viaje sin itinerario, ¿qué objeto imprescindible llevarías además de lo básico?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-all-05",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué talento te gustaría aprender solo por diversión?",
+        "display": "¿Qué talento te gustaría aprender solo por diversión?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué talento te gustaría aprender solo por diversión?",
+        "display": "¿Qué talento te gustaría aprender solo por diversión?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-all-06",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué plan sencillo haría perfecto tu próximo fin de semana?",
+        "display": "¿Qué plan sencillo haría perfecto tu próximo fin de semana?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "dinamica_all"
+      },
+      "after": {
+        "text": "¿Qué plan sencillo haría perfecto tu próximo fin de semana?",
+        "display": "¿Qué plan sencillo haría perfecto tu próximo fin de semana?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-all-07",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "Si esta reunión fuera una película, ¿qué título le pondrías?",
+        "display": "Si esta reunión fuera una película, ¿qué título le pondrías?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Si esta reunión fuera una película, ¿qué personaje inventado aparecería de repente y qué traería consigo?",
+        "display": "Si esta reunión fuera una película, ¿qué personaje inventado aparecería de repente y qué traería consigo?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-all-01",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "Si su familia fuera protagonista de una caricatura, ¿qué animal sería su mascota?",
+        "display": "Si su familia fuera protagonista de una caricatura, ¿qué animal sería su mascota?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "Si su familia fuera protagonista de una caricatura, ¿qué animal sería su mascota?",
+        "display": "Si su familia fuera protagonista de una caricatura, ¿qué animal sería su mascota?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-all-02",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué juego te gustaría jugar con tu familia una tarde de lluvia?",
+        "display": "¿Qué juego te gustaría jugar con tu familia una tarde de lluvia?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "dinamica_all"
+      },
+      "after": {
+        "text": "¿Qué juego te gustaría jugar con tu familia una tarde de lluvia?",
+        "display": "¿Qué juego te gustaría jugar con tu familia una tarde de lluvia?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-all-03",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué platillo elegirías para cocinar entre todos?",
+        "display": "¿Qué platillo elegirías para cocinar entre todos?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Qué platillo elegirías para imaginar una comida familiar en la que cada persona pueda aportar algo?",
+        "display": "¿Qué platillo elegirías para imaginar una comida familiar en la que cada persona pueda aportar algo?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "comida_gustos"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-all-04",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué nombre le pondrías a una fiesta familiar inventada por ustedes?",
+        "display": "¿Qué nombre le pondrías a una fiesta familiar inventada por ustedes?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "dinamica_all"
+      },
+      "after": {
+        "text": "¿Qué nombre le pondrías a una fiesta familiar inventada por ustedes?",
+        "display": "¿Qué nombre le pondrías a una fiesta familiar inventada por ustedes?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-all-01",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "Si esta noche tuvieras un nombre artístico, ¿cómo te llamarías?",
+        "display": "Si esta noche tuvieras un nombre artístico, ¿cómo te llamarías?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Si esta noche tuvieras un nombre artístico, ¿cómo te llamarías?",
+        "display": "Si esta noche tuvieras un nombre artístico, ¿cómo te llamarías?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-all-02",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué palabra describe para ti una cita inolvidable?",
+        "display": "¿Qué palabra describe para ti una cita inolvidable?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué palabra describe para ti una cita inolvidable?",
+        "display": "¿Qué palabra describe para ti una cita inolvidable?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-all-03",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "Si esta reunión fuera una comedia, ¿cómo se titularía?",
+        "display": "Si esta reunión fuera una comedia, ¿cómo se titularía?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "dinamica_all"
+      },
+      "after": {
+        "text": "Si esta reunión fuera una comedia, ¿cuál sería su escena más inesperada?",
+        "display": "Si esta reunión fuera una comedia, ¿cuál sería su escena más inesperada?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-all-04",
+      "effect": "all",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué canción elegirías para hacer una entrada espectacular a una fiesta?",
+        "display": "¿Qué canción elegirías para hacer una entrada espectacular a una fiesta?",
+        "instruction": "Cada persona piensa su respuesta. A la cuenta de tres, compártanla o pasen.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué canción elegirías para una salida triunfal de una fiesta de gala?",
+        "display": "¿Qué canción elegirías para una salida triunfal de una fiesta de gala?",
+        "instruction": "Quien quiera piensa su respuesta. Compártanlas por turnos o a la cuenta de tres si les resulta cómodo. También pueden pasar.",
+        "options": [],
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-duo-01",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Imaginen que llegan tarde a una fiesta. Una persona inventa la excusa y la otra añade el detalle más absurdo.",
+        "display": "Imaginen que llegan tarde a una fiesta. Una persona inventa la excusa y la otra añade el detalle más absurdo.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Imaginen que llegan tarde a una fiesta. Una persona inventa la excusa y la otra añade el detalle más absurdo.",
+        "display": "Imaginen que llegan tarde a una fiesta. Una persona inventa la excusa y la otra añade el detalle más absurdo.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-duo-02",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Una persona inventa un producto inútil; la otra intenta venderlo como si fuera un invento revolucionario.",
+        "display": "Una persona inventa un producto inútil; la otra intenta venderlo como si fuera un invento revolucionario.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Una persona inventa un producto inútil; la otra intenta venderlo como si fuera un invento revolucionario.",
+        "display": "Una persona inventa un producto inútil; la otra intenta venderlo como si fuera un invento revolucionario.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-duo-03",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Empiecen un viaje imaginario. Alternen frases hasta que ocurra algo completamente inesperado.",
+        "display": "Empiecen un viaje imaginario. Alternen frases hasta que ocurra algo completamente inesperado.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "Empiecen un viaje imaginario. Una persona elige el destino y la otra inventa el primer imprevisto. Alternen una frase hasta encontrar un final.",
+        "display": "Empiecen un viaje imaginario. Una persona elige el destino y la otra inventa el primer imprevisto. Alternen una frase hasta encontrar un final.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-duo-04",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen un saludo de otro planeta: una persona crea las palabras y la otra explica qué significan.",
+        "display": "Inventen un saludo de otro planeta: una persona crea las palabras y la otra explica qué significan.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen un saludo de otro planeta: una persona crea las palabras y la otra explica qué significan.",
+        "display": "Inventen un saludo de otro planeta: una persona crea las palabras y la otra explica qué significan.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-duo-05",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Una persona describe una película inventada y la otra propone su título y su desenlace.",
+        "display": "Una persona describe una película inventada y la otra propone su título y su desenlace.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "Una persona describe una película inventada y la otra propone su título y su desenlace.",
+        "display": "Una persona describe una película inventada y la otra propone su título y su desenlace.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-duo-06",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Imaginen un concurso de talentos para mascotas. Inventen un concursante y su actuación.",
+        "display": "Imaginen un concurso de talentos para mascotas. Inventen un concursante y su actuación.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Imaginen un concurso de talentos para mascotas: una persona inventa la mascota y su talento; la otra presenta su actuación como narrador.",
+        "display": "Imaginen un concurso de talentos para mascotas: una persona inventa la mascota y su talento; la otra presenta su actuación como narrador.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-duo-07",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Una persona presenta un calcetín perdido como un artículo de lujo; la otra hace preguntas como cliente.",
+        "display": "Una persona presenta un calcetín perdido como un artículo de lujo; la otra hace preguntas como cliente.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Una persona presenta un calcetín perdido como un artículo de lujo; la otra hace preguntas como cliente.",
+        "display": "Una persona presenta un calcetín perdido como un artículo de lujo; la otra hace preguntas como cliente.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-duo-01",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen una receta para un dragón. Una persona propone ingredientes y la otra explica cómo prepararla.",
+        "display": "Inventen una receta para un dragón. Una persona propone ingredientes y la otra explica cómo prepararla.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen una receta para un dragón. Una persona propone ingredientes y la otra explica cómo prepararla.",
+        "display": "Inventen una receta para un dragón. Una persona propone ingredientes y la otra explica cómo prepararla.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-duo-02",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen un cuento corto: una persona empieza y la otra añade una frase. Alternen hasta encontrar un final.",
+        "display": "Inventen un cuento corto: una persona empieza y la otra añade una frase. Alternen hasta encontrar un final.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "dinamica_duo"
+      },
+      "after": {
+        "text": "Inventen un cuento corto: una persona comienza con «Había una vez…» y la otra añade una frase. Alternen hasta encontrar un final.",
+        "display": "Inventen un cuento corto: una persona comienza con «Había una vez…» y la otra añade una frase. Alternen hasta encontrar un final.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "co_creacion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-duo-03",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen un superhéroe familiar. Una persona elige su poder y la otra le da una misión divertida.",
+        "display": "Inventen un superhéroe familiar. Una persona elige su poder y la otra le da una misión divertida.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "Inventen un superhéroe familiar. Una persona elige su poder y la otra le da una misión divertida.",
+        "display": "Inventen un superhéroe familiar. Una persona elige su poder y la otra le da una misión divertida.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-duo-04",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Imaginen que viajan en una nave de cartón. Una persona elige el destino y la otra descubre qué los espera allí.",
+        "display": "Imaginen que viajan en una nave de cartón. Una persona elige el destino y la otra descubre qué los espera allí.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Imaginen que viajan en una nave de cartón. Una persona elige el destino y la otra descubre qué los espera allí.",
+        "display": "Imaginen que viajan en una nave de cartón. Una persona elige el destino y la otra descubre qué los espera allí.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-duo-01",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Improvisen una escena en recepción de un hotel elegante: una persona es un huésped excéntrico y la otra intenta resolver su petición imposible.",
+        "display": "Improvisen una escena en recepción de un hotel elegante: una persona es un huésped excéntrico y la otra intenta resolver su petición imposible.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisen una escena en la recepción de un hotel elegante: una persona inventa una petición imposible y la otra intenta resolverla.",
+        "display": "Improvisen una escena en la recepción de un hotel elegante: una persona inventa una petición imposible y la otra intenta resolverla.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-duo-02",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Imaginen una primera cita que sale de lo previsto. Una persona propone un giro inesperado y la otra improvisa cómo salvar la noche.",
+        "display": "Imaginen una primera cita que sale de lo previsto. Una persona propone un giro inesperado y la otra improvisa cómo salvar la noche.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Imaginen una primera cita en un restaurante donde solo sirven postres. Una persona propone un giro inesperado y la otra inventa cómo salvar la noche.",
+        "display": "Imaginen una primera cita en un restaurante donde solo sirven postres. Una persona propone un giro inesperado y la otra inventa cómo salvar la noche.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-duo-03",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen un club nocturno con una regla divertida. Una persona anuncia la regla y la otra intenta convencer al público de entrar.",
+        "display": "Inventen un club nocturno con una regla divertida. Una persona anuncia la regla y la otra intenta convencer al público de entrar.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "Inventen un club nocturno con una regla divertida. Una persona anuncia la regla y la otra intenta convencer al público de entrar.",
+        "display": "Inventen un club nocturno con una regla divertida. Una persona anuncia la regla y la otra intenta convencer al público de entrar.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-duo-04",
+      "effect": "duo",
+      "status": "reformular",
+      "before": {
+        "text": "Improvisen una entrevista de alfombra roja. Una persona inventa un personaje famoso y la otra le hace dos preguntas inesperadas.",
+        "display": "Improvisen una entrevista de alfombra roja. Una persona inventa un personaje famoso y la otra le hace dos preguntas inesperadas.",
+        "instruction": "Dos personas se ofrecen. El juego las selecciona entre los voluntarios. Improvisen juntas siguiendo la propuesta; cualquiera puede pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisen una entrevista de alfombra roja. Una persona inventa un personaje famoso y la otra le hace dos preguntas inesperadas.",
+        "display": "Improvisen una entrevista de alfombra roja. Una persona inventa un personaje famoso y la otra le hace dos preguntas inesperadas.",
+        "instruction": "Dos personas que quieran participar pueden ofrecerse. Improvisen juntas según la propuesta. Si no hay dos personas voluntarias o alguien cambia de idea, pueden pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-choice-01",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · ¿Prefieres recordar una aventura o imaginar la siguiente? / Cuenta una salida improvisada que salió bien. / Inventa una escapada que te gustaría organizar.",
+        "display": "¿Prefieres recordar una aventura o imaginar la siguiente?",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una salida improvisada que salió bien.",
+          "Inventa una escapada que te gustaría organizar."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos caminos · ¿Prefieres recordar una aventura o imaginar la siguiente? / Cuenta una salida improvisada que salió bien. / Inventa una escapada que te gustaría organizar.",
+        "display": "¿Prefieres recordar una aventura o imaginar la siguiente?",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una salida improvisada que salió bien.",
+          "Inventa una escapada que te gustaría organizar."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-choice-02",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · ¿Qué te gustaría descubrir de ti? / Describe una afición que nunca imaginaste disfrutar. / Cuenta qué talento te gustaría aprender y por qué.",
+        "display": "¿Qué te gustaría descubrir de ti?",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Describe una afición que nunca imaginaste disfrutar.",
+          "Cuenta qué talento te gustaría aprender y por qué."
+        ],
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "Dos caminos · ¿Qué te gustaría descubrir de ti? / Describe una afición que nunca imaginaste disfrutar. / Cuenta qué talento te gustaría aprender y por qué.",
+        "display": "¿Qué te gustaría descubrir de ti?",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Describe una afición que nunca imaginaste disfrutar.",
+          "Cuenta qué talento te gustaría aprender y por qué."
+        ],
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-choice-03",
+      "effect": "choice",
+      "status": "reformular",
+      "before": {
+        "text": "Dos caminos · Una historia de viaje con giro inesperado / Cuenta una anécdota graciosa de un viaje. / Inventa el peor itinerario posible para un viaje perfecto.",
+        "display": "Una historia de viaje con giro inesperado",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una anécdota graciosa de un viaje.",
+          "Inventa el peor itinerario posible para un viaje perfecto."
+        ],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Dos caminos · Una historia de viaje con giro inesperado / Cuenta una anécdota graciosa de un viaje, si tienes alguna. / Inventa un itinerario de vacaciones donde todo sale de manera inesperadamente divertida.",
+        "display": "Una historia de viaje con giro inesperado",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una anécdota graciosa de un viaje, si tienes alguna.",
+          "Inventa un itinerario de vacaciones donde todo sale de manera inesperadamente divertida."
+        ],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-choice-04",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Una costumbre para repetir / Cuenta una tradición que te gustaría conservar. / Propón una nueva tradición para este grupo.",
+        "display": "Una costumbre para repetir",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una tradición que te gustaría conservar.",
+          "Propón una nueva tradición para este grupo."
+        ],
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "Dos caminos · Una costumbre para repetir / Cuenta una tradición que te gustaría conservar. / Propón una nueva tradición para este grupo.",
+        "display": "Una costumbre para repetir",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una tradición que te gustaría conservar.",
+          "Propón una nueva tradición para este grupo."
+        ],
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-choice-05",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Celebremos algo pequeño / Comparte una buena noticia reciente, si quieres. / Inventa una celebración para un logro cotidiano.",
+        "display": "Celebremos algo pequeño",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Comparte una buena noticia reciente, si quieres.",
+          "Inventa una celebración para un logro cotidiano."
+        ],
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "Dos caminos · Celebremos algo pequeño / Comparte una buena noticia reciente, si quieres. / Inventa una celebración para un logro cotidiano.",
+        "display": "Celebremos algo pequeño",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Comparte una buena noticia reciente, si quieres.",
+          "Inventa una celebración para un logro cotidiano."
+        ],
+        "conceptCluster": "pequenas_victorias"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-choice-06",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Tu banda sonora o tu película / Elige una canción que describa cómo te sientes hoy. / Elige una película que represente tu semana y explica por qué.",
+        "display": "Tu banda sonora o tu película",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Elige una canción que describa cómo te sientes hoy.",
+          "Elige una película que represente tu semana y explica por qué."
+        ],
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "Dos caminos · Tu banda sonora o tu película / Elige una canción que describa cómo te sientes hoy. / Elige una película que represente tu semana y explica por qué.",
+        "display": "Tu banda sonora o tu película",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Elige una canción que describa cómo te sientes hoy.",
+          "Elige una película que represente tu semana y explica por qué."
+        ],
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-choice-07",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Las vueltas que da la vida / Cuenta una coincidencia que recuerdes con cariño. / Inventa cómo dos desconocidos terminarían siendo grandes amigos.",
+        "display": "Las vueltas que da la vida",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una coincidencia que recuerdes con cariño.",
+          "Inventa cómo dos desconocidos terminarían siendo grandes amigos."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos caminos · Las vueltas que da la vida / Cuenta una coincidencia que recuerdes con cariño. / Inventa cómo dos desconocidos terminarían siendo grandes amigos.",
+        "display": "Las vueltas que da la vida",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una coincidencia que recuerdes con cariño.",
+          "Inventa cómo dos desconocidos terminarían siendo grandes amigos."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-choice-01",
+      "effect": "choice",
+      "status": "reformular",
+      "before": {
+        "text": "Dos caminos · ¿Un juego conocido o uno inventado? / Enseña una regla de tu juego favorito. / Inventa un juego que puedan jugar todos con una sola regla.",
+        "display": "¿Un juego conocido o uno inventado?",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Enseña una regla de tu juego favorito.",
+          "Inventa un juego que puedan jugar todos con una sola regla."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos caminos · ¿Un juego conocido o uno inventado? / Explica o muestra una regla de un juego que te guste. / Inventa un juego que puedan jugar personas de distintas edades con una sola regla.",
+        "display": "¿Un juego conocido o uno inventado?",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Explica o muestra una regla de un juego que te guste.",
+          "Inventa un juego que puedan jugar personas de distintas edades con una sola regla."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-choice-02",
+      "effect": "choice",
+      "status": "metadatos",
+      "before": {
+        "text": "Dos caminos · ¿Qué merienda prepararían? / Describe tu merienda favorita y qué le agregarías. / Inventa un menú divertido para un gigante.",
+        "display": "¿Qué merienda prepararían?",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Describe tu merienda favorita y qué le agregarías.",
+          "Inventa un menú divertido para un gigante."
+        ],
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "Dos caminos · ¿Qué merienda prepararían? / Describe tu merienda favorita y qué le agregarías. / Inventa un menú divertido para un gigante.",
+        "display": "¿Qué merienda prepararían?",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Describe tu merienda favorita y qué le agregarías.",
+          "Inventa un menú divertido para un gigante."
+        ],
+        "conceptCluster": "comida_gustos"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-choice-03",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Una aventura en familia / Recuerda un paseo divertido que hayan hecho. / Imagina un lugar extraordinario que quisieras visitar en familia.",
+        "display": "Una aventura en familia",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Recuerda un paseo divertido que hayan hecho.",
+          "Imagina un lugar extraordinario que quisieras visitar en familia."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos caminos · Una aventura en familia / Recuerda un paseo divertido que hayan hecho. / Imagina un lugar extraordinario que quisieras visitar en familia.",
+        "display": "Una aventura en familia",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Recuerda un paseo divertido que hayan hecho.",
+          "Imagina un lugar extraordinario que quisieras visitar en familia."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-choice-04",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Una mascota para recordar o imaginar / Cuenta algo gracioso de una mascota real. / Inventa una mascota fantástica, su nombre y su poder.",
+        "display": "Una mascota para recordar o imaginar",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta algo gracioso de una mascota real.",
+          "Inventa una mascota fantástica, su nombre y su poder."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos caminos · Una mascota para recordar o imaginar / Cuenta algo gracioso de una mascota real. / Inventa una mascota fantástica, su nombre y su poder.",
+        "display": "Una mascota para recordar o imaginar",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta algo gracioso de una mascota real.",
+          "Inventa una mascota fantástica, su nombre y su poder."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-choice-01",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · El encanto de improvisar / Inventa una frase de presentación tan cursi que haga reír. / Crea el título de una comedia sobre una cita inesperada.",
+        "display": "El encanto de improvisar",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Inventa una frase de presentación tan cursi que haga reír.",
+          "Crea el título de una comedia sobre una cita inesperada."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos caminos · El encanto de improvisar / Inventa una frase de presentación tan cursi que haga reír. / Crea el título de una comedia sobre una cita inesperada.",
+        "display": "El encanto de improvisar",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Inventa una frase de presentación tan cursi que haga reír.",
+          "Crea el título de una comedia sobre una cita inesperada."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-choice-02",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Una anécdota o una escena inventada / Cuenta una anécdota romántica graciosa sin identificar a nadie. / Improvisa cómo rescatarías una cita que empezó con el pie izquierdo.",
+        "display": "Una anécdota o una escena inventada",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una anécdota romántica graciosa sin identificar a nadie.",
+          "Improvisa cómo rescatarías una cita que empezó con el pie izquierdo."
+        ],
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "Dos caminos · Una anécdota o una escena inventada / Cuenta una anécdota romántica graciosa sin identificar a nadie. / Improvisa cómo rescatarías una cita que empezó con el pie izquierdo.",
+        "display": "Una anécdota o una escena inventada",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Cuenta una anécdota romántica graciosa sin identificar a nadie.",
+          "Improvisa cómo rescatarías una cita que empezó con el pie izquierdo."
+        ],
+        "conceptCluster": "privacidad"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-choice-03",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Diseña la noche perfecta / Describe una fiesta a la que sí te gustaría asistir. / Inventa un código de vestimenta divertido para una fiesta temática.",
+        "display": "Diseña la noche perfecta",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Describe una fiesta a la que sí te gustaría asistir.",
+          "Inventa un código de vestimenta divertido para una fiesta temática."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos caminos · Diseña la noche perfecta / Describe una fiesta a la que sí te gustaría asistir. / Inventa un código de vestimenta divertido para una fiesta temática.",
+        "display": "Diseña la noche perfecta",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Describe una fiesta a la que sí te gustaría asistir.",
+          "Inventa un código de vestimenta divertido para una fiesta temática."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-choice-04",
+      "effect": "choice",
+      "status": "conservar",
+      "before": {
+        "text": "Dos caminos · Una identidad para esta noche / Inventa un alter ego y explica cómo se presentaría. / Crea un lema divertido que usarías al llegar a una fiesta.",
+        "display": "Una identidad para esta noche",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Inventa un alter ego y explica cómo se presentaría.",
+          "Crea un lema divertido que usarías al llegar a una fiesta."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos caminos · Una identidad para esta noche / Inventa un alter ego y explica cómo se presentaría. / Crea un lema divertido que usarías al llegar a una fiesta.",
+        "display": "Una identidad para esta noche",
+        "instruction": "Elige una de las dos propuestas y realízala a tu manera. También puedes pasar.",
+        "options": [
+          "Inventa un alter ego y explica cómo se presentaría.",
+          "Crea un lema divertido que usarías al llegar a una fiesta."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-roulette-01",
+      "effect": "roulette",
+      "status": "reformular",
+      "before": {
+        "text": "Ruleta del destino · La ruleta de los planes / Inventa el viaje de fin de semana más improvisado que puedas. / Describe un plan perfecto que no cueste casi nada. / Cuenta una ocurrencia divertida de tu infancia.",
+        "display": "La ruleta de los planes",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa el viaje de fin de semana más improvisado que puedas.",
+          "Describe un plan perfecto que no cueste casi nada.",
+          "Cuenta una ocurrencia divertida de tu infancia."
+        ],
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "Ruleta del destino · La ruleta de los planes / Inventa un viaje de fin de semana sin itinerario. / Describe un plan perfecto que no cueste casi nada. / Propón una actividad insólita para un viaje imaginario.",
+        "display": "La ruleta de los planes",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa un viaje de fin de semana sin itinerario.",
+          "Describe un plan perfecto que no cueste casi nada.",
+          "Propón una actividad insólita para un viaje imaginario."
+        ],
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-roulette-02",
+      "effect": "roulette",
+      "status": "conservar",
+      "before": {
+        "text": "Ruleta del destino · Un talento inesperado / Ponle un nombre elegante a tu platillo favorito. / Inventa el tema de una fiesta original. / Describe una habilidad que alguien podría aprender en una tarde.",
+        "display": "Un talento inesperado",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Ponle un nombre elegante a tu platillo favorito.",
+          "Inventa el tema de una fiesta original.",
+          "Describe una habilidad que alguien podría aprender en una tarde."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · Un talento inesperado / Ponle un nombre elegante a tu platillo favorito. / Inventa el tema de una fiesta original. / Describe una habilidad que alguien podría aprender en una tarde.",
+        "display": "Un talento inesperado",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Ponle un nombre elegante a tu platillo favorito.",
+          "Inventa el tema de una fiesta original.",
+          "Describe una habilidad que alguien podría aprender en una tarde."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-roulette-03",
+      "effect": "roulette",
+      "status": "metadatos",
+      "before": {
+        "text": "Ruleta del destino · Recuerdos y ocurrencias / Inventa una palabra para describir un día perfecto. / Cuenta una anécdota escolar divertida sin mencionar nombres. / Imagina qué trabajo tendría tu mascota si pudiera trabajar.",
+        "display": "Recuerdos y ocurrencias",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa una palabra para describir un día perfecto.",
+          "Cuenta una anécdota escolar divertida sin mencionar nombres.",
+          "Imagina qué trabajo tendría tu mascota si pudiera trabajar."
+        ],
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Ruleta del destino · Recuerdos y ocurrencias / Inventa una palabra para describir un día perfecto. / Cuenta una anécdota escolar divertida sin mencionar nombres. / Imagina qué trabajo tendría tu mascota si pudiera trabajar.",
+        "display": "Recuerdos y ocurrencias",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa una palabra para describir un día perfecto.",
+          "Cuenta una anécdota escolar divertida sin mencionar nombres.",
+          "Imagina qué trabajo tendría tu mascota si pudiera trabajar."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-roulette-04",
+      "effect": "roulette",
+      "status": "conservar",
+      "before": {
+        "text": "Ruleta del destino · Un giro en el camino / Elige una canción para una escena de aventura. / Inventa una regla para un juego de sobremesa. / Cuenta un plan que salió mejor de lo esperado.",
+        "display": "Un giro en el camino",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Elige una canción para una escena de aventura.",
+          "Inventa una regla para un juego de sobremesa.",
+          "Cuenta un plan que salió mejor de lo esperado."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · Un giro en el camino / Elige una canción para una escena de aventura. / Inventa una regla para un juego de sobremesa. / Cuenta un plan que salió mejor de lo esperado.",
+        "display": "Un giro en el camino",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Elige una canción para una escena de aventura.",
+          "Inventa una regla para un juego de sobremesa.",
+          "Cuenta un plan que salió mejor de lo esperado."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-roulette-05",
+      "effect": "roulette",
+      "status": "conservar",
+      "before": {
+        "text": "Ruleta del destino · La imaginación al mando / Inventa un museo de objetos cotidianos y su pieza estrella. / Propón una afición poco común que probarías. / Inventa un festival de un día y su actividad principal.",
+        "display": "La imaginación al mando",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa un museo de objetos cotidianos y su pieza estrella.",
+          "Propón una afición poco común que probarías.",
+          "Inventa un festival de un día y su actividad principal."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · La imaginación al mando / Inventa un museo de objetos cotidianos y su pieza estrella. / Propón una afición poco común que probarías. / Inventa un festival de un día y su actividad principal.",
+        "display": "La imaginación al mando",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa un museo de objetos cotidianos y su pieza estrella.",
+          "Propón una afición poco común que probarías.",
+          "Inventa un festival de un día y su actividad principal."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-roulette-06",
+      "effect": "roulette",
+      "status": "reformular",
+      "before": {
+        "text": "Ruleta del destino · Pequeñas improvisaciones / Cuenta una historia utilizando exactamente tres palabras. / Inventa una excusa graciosa para llegar tarde. / Describe tu lugar ideal para descansar.",
+        "display": "Pequeñas improvisaciones",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Cuenta una historia utilizando exactamente tres palabras.",
+          "Inventa una excusa graciosa para llegar tarde.",
+          "Describe tu lugar ideal para descansar."
+        ],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Ruleta del destino · Pequeñas improvisaciones / Inventa el título de una historia utilizando exactamente tres palabras. / Inventa una excusa graciosa para llegar tarde. / Describe tu lugar ideal para descansar.",
+        "display": "Pequeñas improvisaciones",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa el título de una historia utilizando exactamente tres palabras.",
+          "Inventa una excusa graciosa para llegar tarde.",
+          "Describe tu lugar ideal para descansar."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-roulette-07",
+      "effect": "roulette",
+      "status": "metadatos",
+      "before": {
+        "text": "Ruleta del destino · El momento del espectáculo / Inventa una fiesta para celebrar un pequeño logro. / Propón una categoría insólita para un concurso de talentos. / Describe la portada de una revista dedicada a este grupo.",
+        "display": "El momento del espectáculo",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa una fiesta para celebrar un pequeño logro.",
+          "Propón una categoría insólita para un concurso de talentos.",
+          "Describe la portada de una revista dedicada a este grupo."
+        ],
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "Ruleta del destino · El momento del espectáculo / Inventa una fiesta para celebrar un pequeño logro. / Propón una categoría insólita para un concurso de talentos. / Describe la portada de una revista dedicada a este grupo.",
+        "display": "El momento del espectáculo",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa una fiesta para celebrar un pequeño logro.",
+          "Propón una categoría insólita para un concurso de talentos.",
+          "Describe la portada de una revista dedicada a este grupo."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-roulette-01",
+      "effect": "roulette",
+      "status": "reformular",
+      "before": {
+        "text": "Ruleta del destino · Una misión de imaginación / Haz el sonido de una nave espacial inventada. / Inventa una palabra graciosa y su significado. / Describe una casa fantástica y quién viviría allí.",
+        "display": "Una misión de imaginación",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Haz el sonido de una nave espacial inventada.",
+          "Inventa una palabra graciosa y su significado.",
+          "Describe una casa fantástica y quién viviría allí."
+        ],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Ruleta del destino · Una misión de imaginación / Inventa el sonido de una nave espacial. Puedes hacerlo o describirlo. / Inventa una palabra graciosa y su significado. / Describe una casa fantástica y quién viviría allí.",
+        "display": "Una misión de imaginación",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa el sonido de una nave espacial. Puedes hacerlo o describirlo.",
+          "Inventa una palabra graciosa y su significado.",
+          "Describe una casa fantástica y quién viviría allí."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-roulette-02",
+      "effect": "roulette",
+      "status": "conservar",
+      "before": {
+        "text": "Ruleta del destino · Hora de inventar / Cuenta un cuento corto que empiece con una puerta mágica. / Inventa una receta que solo le gustaría a un robot. / Propón un juego en el que todos sean animales.",
+        "display": "Hora de inventar",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Cuenta un cuento corto que empiece con una puerta mágica.",
+          "Inventa una receta que solo le gustaría a un robot.",
+          "Propón un juego en el que todos sean animales."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · Hora de inventar / Cuenta un cuento corto que empiece con una puerta mágica. / Inventa una receta que solo le gustaría a un robot. / Propón un juego en el que todos sean animales.",
+        "display": "Hora de inventar",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Cuenta un cuento corto que empiece con una puerta mágica.",
+          "Inventa una receta que solo le gustaría a un robot.",
+          "Propón un juego en el que todos sean animales."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-roulette-03",
+      "effect": "roulette",
+      "status": "conservar",
+      "before": {
+        "text": "Ruleta del destino · Una tarde de aventuras / Elige un color y di qué superpoder tendría. / Cuenta un recuerdo divertido de un paseo. / Describe una atracción de un parque de juegos flotante.",
+        "display": "Una tarde de aventuras",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Elige un color y di qué superpoder tendría.",
+          "Cuenta un recuerdo divertido de un paseo.",
+          "Describe una atracción de un parque de juegos flotante."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · Una tarde de aventuras / Elige un color y di qué superpoder tendría. / Cuenta un recuerdo divertido de un paseo. / Describe una atracción de un parque de juegos flotante.",
+        "display": "Una tarde de aventuras",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Elige un color y di qué superpoder tendría.",
+          "Cuenta un recuerdo divertido de un paseo.",
+          "Describe una atracción de un parque de juegos flotante."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-roulette-04",
+      "effect": "roulette",
+      "status": "metadatos",
+      "before": {
+        "text": "Ruleta del destino · El mundo al revés / Inventa un saludo divertido sin tocar a nadie. / Describe un superpoder que ayudaría en casa. / Imagina una materia que enseñarían en una escuela de gatos.",
+        "display": "El mundo al revés",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa un saludo divertido sin tocar a nadie.",
+          "Describe un superpoder que ayudaría en casa.",
+          "Imagina una materia que enseñarían en una escuela de gatos."
+        ],
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "Ruleta del destino · El mundo al revés / Inventa un saludo divertido sin tocar a nadie. / Describe un superpoder que ayudaría en casa. / Imagina una materia que enseñarían en una escuela de gatos.",
+        "display": "El mundo al revés",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa un saludo divertido sin tocar a nadie.",
+          "Describe un superpoder que ayudaría en casa.",
+          "Imagina una materia que enseñarían en una escuela de gatos."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-roulette-01",
+      "effect": "roulette",
+      "status": "conservar",
+      "before": {
+        "text": "Ruleta del destino · La ruleta del encanto / Inventa una invitación original para una primera cita. / Crea un eslogan de perfume que haga reír. / Ponle nombre a un club secreto de buenos conversadores.",
+        "display": "La ruleta del encanto",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa una invitación original para una primera cita.",
+          "Crea un eslogan de perfume que haga reír.",
+          "Ponle nombre a un club secreto de buenos conversadores."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · La ruleta del encanto / Inventa una invitación original para una primera cita. / Crea un eslogan de perfume que haga reír. / Ponle nombre a un club secreto de buenos conversadores.",
+        "display": "La ruleta del encanto",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa una invitación original para una primera cita.",
+          "Crea un eslogan de perfume que haga reír.",
+          "Ponle nombre a un club secreto de buenos conversadores."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-roulette-02",
+      "effect": "roulette",
+      "status": "conservar",
+      "before": {
+        "text": "Ruleta del destino · Una noche de película / Improvisa el inicio de una comedia romántica. / Haz un brindis imaginario dedicado a los planes espontáneos. / Inventa un alter ego elegante y su frase de entrada.",
+        "display": "Una noche de película",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Improvisa el inicio de una comedia romántica.",
+          "Haz un brindis imaginario dedicado a los planes espontáneos.",
+          "Inventa un alter ego elegante y su frase de entrada."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · Una noche de película / Improvisa el inicio de una comedia romántica. / Haz un brindis imaginario dedicado a los planes espontáneos. / Inventa un alter ego elegante y su frase de entrada.",
+        "display": "Una noche de película",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Improvisa el inicio de una comedia romántica.",
+          "Haz un brindis imaginario dedicado a los planes espontáneos.",
+          "Inventa un alter ego elegante y su frase de entrada."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-roulette-03",
+      "effect": "roulette",
+      "status": "reformular",
+      "before": {
+        "text": "Ruleta del destino · El arte de romper el hielo / Inventa un título de película para esta reunión. / Crea una invitación misteriosa que dé curiosidad aceptar. / Inventa un cumplido original que no se refiera al físico.",
+        "display": "El arte de romper el hielo",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa un título de película para esta reunión.",
+          "Crea una invitación misteriosa que dé curiosidad aceptar.",
+          "Inventa un cumplido original que no se refiera al físico."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · El arte de romper el hielo / Inventa el nombre de un cóctel ficticio inspirado en esta reunión. / Crea una invitación que despierte curiosidad sin comprometer a nadie. / Inventa un cumplido original que no se refiera al físico.",
+        "display": "El arte de romper el hielo",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Inventa el nombre de un cóctel ficticio inspirado en esta reunión.",
+          "Crea una invitación que despierte curiosidad sin comprometer a nadie.",
+          "Inventa un cumplido original que no se refiera al físico."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-roulette-04",
+      "effect": "roulette",
+      "status": "reformular",
+      "before": {
+        "text": "Ruleta del destino · Un final inesperado / Describe cómo una fiesta elegante termina en karaoke. / Elige una canción para entrar a una fiesta como estrella. / Inventa un premio divertido para la mejor excusa ficticia.",
+        "display": "Un final inesperado",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Describe cómo una fiesta elegante termina en karaoke.",
+          "Elige una canción para entrar a una fiesta como estrella.",
+          "Inventa un premio divertido para la mejor excusa ficticia."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Ruleta del destino · Un final inesperado / Describe cómo una fiesta elegante termina en karaoke. / Elige una canción para una despedida de película. / Inventa un premio divertido para la mejor excusa ficticia.",
+        "display": "Un final inesperado",
+        "instruction": "Gira la ruleta para descubrir una propuesta. Puedes responder o pasar.",
+        "options": [
+          "Describe cómo una fiesta elegante termina en karaoke.",
+          "Elige una canción para una despedida de película.",
+          "Inventa un premio divertido para la mejor excusa ficticia."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-frequency-01",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · Si pudieran escapar de la rutina este fin de semana, ¿qué plan escogerían? / Viajar sin itinerario / Una sobremesa larga / Explorar un lugar nuevo / Maratón de películas en casa",
+        "display": "Si pudieran escapar de la rutina este fin de semana, ¿qué plan escogerían?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Viajar sin itinerario",
+          "Una sobremesa larga",
+          "Explorar un lugar nuevo",
+          "Maratón de películas en casa"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · Si pudieran escapar de la rutina este fin de semana, ¿qué plan escogerían? / Un viaje sin itinerario / Una sobremesa larga / Un recorrido por un museo o parque cercano / Maratón de películas en casa",
+        "display": "Si pudieran escapar de la rutina este fin de semana, ¿qué plan escogerían?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Un viaje sin itinerario",
+          "Una sobremesa larga",
+          "Un recorrido por un museo o parque cercano",
+          "Maratón de películas en casa"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-frequency-02",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · Si tuvieran un poder durante 24 horas, ¿cuál elegirían? / Hablar con animales / Teletransportarse / Respirar bajo el agua / Entender cualquier idioma",
+        "display": "Si tuvieran un poder durante 24 horas, ¿cuál elegirían?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Hablar con animales",
+          "Teletransportarse",
+          "Respirar bajo el agua",
+          "Entender cualquier idioma"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · Si tuvieran un poder durante 24 horas, ¿cuál elegirían? / Hablar con animales / Teletransportarse / Respirar bajo el agua / Entender cualquier idioma",
+        "display": "Si tuvieran un poder durante 24 horas, ¿cuál elegirían?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Hablar con animales",
+          "Teletransportarse",
+          "Respirar bajo el agua",
+          "Entender cualquier idioma"
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-frequency-03",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · ¿Qué detalle convierte una reunión normal en una noche memorable? / Una conversación inesperada / Comida que todos disfruten / Una canción que todos canten / Una aventura improvisada",
+        "display": "¿Qué detalle convierte una reunión normal en una noche memorable?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Una conversación inesperada",
+          "Comida que todos disfruten",
+          "Una canción que todos canten",
+          "Una aventura improvisada"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · ¿Qué detalle convierte una reunión normal en una noche memorable? / Una conversación inesperada / Comida que todos disfruten / Una canción que todos canten / Una aventura improvisada",
+        "display": "¿Qué detalle convierte una reunión normal en una noche memorable?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Una conversación inesperada",
+          "Comida que todos disfruten",
+          "Una canción que todos canten",
+          "Una aventura improvisada"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-frequency-01",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · Si hoy pudieran crear una nueva tradición familiar, ¿cuál sería? / Una noche de talentos / Un postre inventado entre todos / Un álbum de historias graciosas / Una búsqueda del tesoro anual",
+        "display": "Si hoy pudieran crear una nueva tradición familiar, ¿cuál sería?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Una noche de talentos",
+          "Un postre inventado entre todos",
+          "Un álbum de historias graciosas",
+          "Una búsqueda del tesoro anual"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · Si hoy pudieran crear una nueva tradición familiar, ¿cuál sería? / Una noche de talentos / Un postre inventado entre todos / Un álbum de historias graciosas / Una búsqueda del tesoro anual",
+        "display": "Si hoy pudieran crear una nueva tradición familiar, ¿cuál sería?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Una noche de talentos",
+          "Un postre inventado entre todos",
+          "Un álbum de historias graciosas",
+          "Una búsqueda del tesoro anual"
+        ],
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-frequency-02",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · ¿Qué destino elegirían para una excursión familiar de fantasía? / Una montaña de chocolate / Una piscina con toboganes infinitos / Una biblioteca donde los cuentos cobran vida / Una isla de animales amistosos",
+        "display": "¿Qué destino elegirían para una excursión familiar de fantasía?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Una montaña de chocolate",
+          "Una piscina con toboganes infinitos",
+          "Una biblioteca donde los cuentos cobran vida",
+          "Una isla de animales amistosos"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · ¿Qué destino elegirían para una excursión familiar de fantasía? / Una montaña de chocolate / Una piscina con toboganes infinitos / Una biblioteca donde los cuentos cobran vida / Una isla de animales amistosos",
+        "display": "¿Qué destino elegirían para una excursión familiar de fantasía?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Una montaña de chocolate",
+          "Una piscina con toboganes infinitos",
+          "Una biblioteca donde los cuentos cobran vida",
+          "Una isla de animales amistosos"
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-frequency-03",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · Si escondieran un tesoro en casa, ¿qué pista sería más divertida? / Un mapa dibujado a mano / Una adivinanza / Una canción con claves secretas / Un dibujo que deben interpretar",
+        "display": "Si escondieran un tesoro en casa, ¿qué pista sería más divertida?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Un mapa dibujado a mano",
+          "Una adivinanza",
+          "Una canción con claves secretas",
+          "Un dibujo que deben interpretar"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · Si escondieran un tesoro en casa, ¿qué pista sería más divertida? / Un mapa con símbolos / Una adivinanza / Una canción con claves secretas / Una serie de huellas imaginarias",
+        "display": "Si escondieran un tesoro en casa, ¿qué pista sería más divertida?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Un mapa con símbolos",
+          "Una adivinanza",
+          "Una canción con claves secretas",
+          "Una serie de huellas imaginarias"
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-frequency-01",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · Si esta noche pudiera tener un ambiente completamente diferente, ¿cuál elegirían? / Una terraza con música y luces bajas / Un bar de karaoke con amigos / Una fiesta de disfraces elegantes / Una sobremesa íntima hasta tarde",
+        "display": "Si esta noche pudiera tener un ambiente completamente diferente, ¿cuál elegirían?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Una terraza con música y luces bajas",
+          "Un bar de karaoke con amigos",
+          "Una fiesta de disfraces elegantes",
+          "Una sobremesa íntima hasta tarde"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · Si esta noche pudiera tener un ambiente completamente diferente, ¿cuál elegirían? / Una terraza con música y luces bajas / Un bar de karaoke con amigos / Una fiesta de disfraces elegantes / Una sobremesa íntima hasta tarde",
+        "display": "Si esta noche pudiera tener un ambiente completamente diferente, ¿cuál elegirían?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Una terraza con música y luces bajas",
+          "Un bar de karaoke con amigos",
+          "Una fiesta de disfraces elegantes",
+          "Una sobremesa íntima hasta tarde"
+        ],
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-frequency-02",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · ¿Qué gesto rompe mejor el hielo cuando apenas conocen a alguien? / Un cumplido genuino / Una broma espontánea / Una pregunta inesperada / Una presentación divertida",
+        "display": "¿Qué gesto rompe mejor el hielo cuando apenas conocen a alguien?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Un cumplido genuino",
+          "Una broma espontánea",
+          "Una pregunta inesperada",
+          "Una presentación divertida"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · ¿Qué gesto rompe mejor el hielo cuando apenas conocen a alguien? / Un cumplido genuino / Una broma espontánea / Una pregunta inesperada / Una presentación divertida",
+        "display": "¿Qué gesto rompe mejor el hielo cuando apenas conocen a alguien?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Un cumplido genuino",
+          "Una broma espontánea",
+          "Una pregunta inesperada",
+          "Una presentación divertida"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-frequency-03",
+      "effect": "frequency",
+      "status": "reformular",
+      "before": {
+        "text": "Frecuencia compartida · ¿Qué ingrediente hace más interesante una cita? / Un plan fuera de lo común / Mucho sentido del humor / La sorpresa de descubrir afinidades / Una conversación sin prisas",
+        "display": "¿Qué ingrediente hace más interesante una cita?",
+        "instruction": "Cada persona elige una opción en silencio. Compartan sus elecciones a la cuenta de tres y conversen sobre las coincidencias.",
+        "options": [
+          "Un plan fuera de lo común",
+          "Mucho sentido del humor",
+          "La sorpresa de descubrir afinidades",
+          "Una conversación sin prisas"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Frecuencia compartida · ¿Qué ingrediente hace más interesante una cita? / Un plan fuera de lo común / Mucho sentido del humor / La sorpresa de descubrir afinidades / Una conversación sin prisas",
+        "display": "¿Qué ingrediente hace más interesante una cita?",
+        "instruction": "Quien quiera elige una opción en silencio. Compartan las elecciones por turnos o a la cuenta de tres. Las diferencias también valen; pueden pasar.",
+        "options": [
+          "Un plan fuera de lo común",
+          "Mucho sentido del humor",
+          "La sorpresa de descubrir afinidades",
+          "Una conversación sin prisas"
+        ],
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-scene-01",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · Al abrir un libro de segunda mano, encuentran una llave y una nota: «Solo se abre de noche». / La llave pertenece a una caja de música que guarda un mensaje inesperado.",
+        "display": "Al abrir un libro de segunda mano, encuentran una llave y una nota: «Solo se abre de noche».",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "La llave pertenece a una caja de música que guarda un mensaje inesperado."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · Al abrir un libro de segunda mano, encuentran una llave y una nota: «Solo se abre de noche». / La llave pertenece a una caja de música que guarda un mensaje inesperado.",
+        "display": "Al abrir un libro de segunda mano, encuentran una llave y una nota: «Solo se abre de noche».",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "La llave pertenece a una caja de música que guarda un mensaje inesperado."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-scene-02",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · Su tren se detiene en una estación que no aparece en ningún mapa. / Un loro con uniforme anuncia que solo podrán salir si inventan un acertijo.",
+        "display": "Su tren se detiene en una estación que no aparece en ningún mapa.",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "Un loro con uniforme anuncia que solo podrán salir si inventan un acertijo."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · Su tren se detiene en una estación que no aparece en ningún mapa. / Un loro con uniforme anuncia que solo podrán salir si inventan un acertijo.",
+        "display": "Su tren se detiene en una estación que no aparece en ningún mapa.",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "Un loro con uniforme anuncia que solo podrán salir si inventan un acertijo."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-scene-03",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · Reciben una invitación fechada hace cien años, pero lleva sus nombres. / La persona que los recibe tiene un reloj que adelanta los recuerdos.",
+        "display": "Reciben una invitación fechada hace cien años, pero lleva sus nombres.",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "La persona que los recibe tiene un reloj que adelanta los recuerdos."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · Reciben una invitación fechada hace cien años, pero lleva sus nombres. / La persona que los recibe tiene un reloj que adelanta los recuerdos.",
+        "display": "Reciben una invitación fechada hace cien años, pero lleva sus nombres.",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "La persona que los recibe tiene un reloj que adelanta los recuerdos."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-scene-01",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · Una tortuga decide abrir una escuela de baile, aunque nunca ha bailado. / Su primer alumno es un pulpo que quiere aprender ocho pasos a la vez.",
+        "display": "Una tortuga decide abrir una escuela de baile, aunque nunca ha bailado.",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "Su primer alumno es un pulpo que quiere aprender ocho pasos a la vez."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · Una tortuga decide abrir una escuela de baile, aunque nunca ha bailado. / Su primer alumno es un pulpo que quiere aprender ocho pasos a la vez.",
+        "display": "Una tortuga decide abrir una escuela de baile, aunque nunca ha bailado.",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "Su primer alumno es un pulpo que quiere aprender ocho pasos a la vez."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-scene-02",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · Un gato se convierte en alcalde por accidente y promete mejorar la ciudad. / Todos los vecinos quieren que invente una canción oficial para la ciudad.",
+        "display": "Un gato se convierte en alcalde por accidente y promete mejorar la ciudad.",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "Todos los vecinos quieren que invente una canción oficial para la ciudad."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · Un gato se convierte en alcalde por accidente y promete mejorar la ciudad. / Todos los vecinos quieren que invente una canción oficial para la ciudad.",
+        "display": "Un gato se convierte en alcalde por accidente y promete mejorar la ciudad.",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "Todos los vecinos quieren que invente una canción oficial para la ciudad."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-scene-03",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · Una familia descubre una puerta diminuta en el jardín y decide investigar. / Detrás de la puerta hay un concurso de pasteles que juzgan unos duendes.",
+        "display": "Una familia descubre una puerta diminuta en el jardín y decide investigar.",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "Detrás de la puerta hay un concurso de pasteles que juzgan unos duendes."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · Una familia descubre una puerta diminuta en el jardín y decide investigar. / Detrás de la puerta hay un concurso de pasteles que juzgan unos duendes.",
+        "display": "Una familia descubre una puerta diminuta en el jardín y decide investigar.",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "Detrás de la puerta hay un concurso de pasteles que juzgan unos duendes."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-scene-01",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · En una fiesta de gala, descubren que todas las personas recibieron una invitación con un nombre distinto al suyo. / Alguien anuncia un premio a quien improvise la identidad más convincente.",
+        "display": "En una fiesta de gala, descubren que todas las personas recibieron una invitación con un nombre distinto al suyo.",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "Alguien anuncia un premio a quien improvise la identidad más convincente."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · En una fiesta de gala, descubren que todas las personas recibieron una invitación con un nombre distinto al suyo. / Alguien anuncia un premio a quien improvise la identidad más convincente.",
+        "display": "En una fiesta de gala, descubren que todas las personas recibieron una invitación con un nombre distinto al suyo.",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "Alguien anuncia un premio a quien improvise la identidad más convincente."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-scene-02",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · Dos huéspedes llegan al mismo tiempo a un hotel y descubren que reservaron la misma habitación. / La recepción les propone participar en una escena improvisada para conseguir una nueva reserva.",
+        "display": "Dos huéspedes llegan al mismo tiempo a un hotel y descubren que reservaron la misma habitación.",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "La recepción les propone participar en una escena improvisada para conseguir una nueva reserva."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · Dos huéspedes llegan al mismo tiempo a un hotel y descubren que reservaron la misma habitación. / La recepción les propone participar en una escena improvisada para conseguir una nueva reserva.",
+        "display": "Dos huéspedes llegan al mismo tiempo a un hotel y descubren que reservaron la misma habitación.",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "La recepción les propone participar en una escena improvisada para conseguir una nueva reserva."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-scene-03",
+      "effect": "scene",
+      "status": "reformular",
+      "before": {
+        "text": "La escena perdida · Llegan a un club privado cuya contraseña nadie parece recordar. / La puerta se abre únicamente cuando alguien hace reír al encargado.",
+        "display": "Llegan a un club privado cuya contraseña nadie parece recordar.",
+        "instruction": "Una persona empieza la historia. Las demás añaden una frase por turno. Cuando quieran, revelen el giro e inventen juntos un final.",
+        "options": [
+          "La puerta se abre únicamente cuando alguien hace reír al encargado."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "La escena perdida · Llegan a un club privado cuya contraseña nadie parece recordar. / La puerta se abre únicamente cuando alguien hace reír al encargado.",
+        "display": "Llegan a un club privado cuya contraseña nadie parece recordar.",
+        "instruction": "Quien quiera empieza la historia. Las demás personas pueden añadir una frase por turno. Cuando quieran, revelen el giro e inventen un final.",
+        "options": [
+          "La puerta se abre únicamente cuando alguien hace reír al encargado."
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-guess-01",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · Después de un día agotador, ¿qué plan elegiría la persona protagonista? / Una cena con buena compañía / Una tarde sin compromisos / Una salida improvisada / Una película y algo rico",
+        "display": "Después de un día agotador, ¿qué plan elegiría la persona protagonista?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "Una cena con buena compañía",
+          "Una tarde sin compromisos",
+          "Una salida improvisada",
+          "Una película y algo rico"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · Después de un día agotador, ¿qué plan elegiría la persona protagonista? / Una cena con buena compañía / Una tarde sin compromisos / Una salida improvisada / Una película y algo rico",
+        "display": "Después de un día agotador, ¿qué plan elegiría la persona protagonista?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "Una cena con buena compañía",
+          "Una tarde sin compromisos",
+          "Una salida improvisada",
+          "Una película y algo rico"
+        ],
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-guess-02",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · Si la persona protagonista tuviera un fin de semana libre, ¿adónde preferiría ir? / A una cabaña en la montaña / A un pueblo que no conoce / A una playa tranquila / A una ciudad llena de actividades",
+        "display": "Si la persona protagonista tuviera un fin de semana libre, ¿adónde preferiría ir?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "A una cabaña en la montaña",
+          "A un pueblo que no conoce",
+          "A una playa tranquila",
+          "A una ciudad llena de actividades"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · Si la persona protagonista tuviera un fin de semana libre, ¿adónde preferiría ir? / A una cabaña en la montaña / A un pueblo que no conoce / A una playa tranquila / A una ciudad llena de actividades",
+        "display": "Si la persona protagonista tuviera un fin de semana libre, ¿adónde preferiría ir?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "A una cabaña en la montaña",
+          "A un pueblo que no conoce",
+          "A una playa tranquila",
+          "A una ciudad llena de actividades"
+        ],
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-guess-03",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · Si pudiera dominar un talento de inmediato, ¿cuál elegiría la persona protagonista? / Cocinar como un chef / Tomar fotografías increíbles / Tocar un instrumento / Hablar varios idiomas",
+        "display": "Si pudiera dominar un talento de inmediato, ¿cuál elegiría la persona protagonista?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "Cocinar como un chef",
+          "Tomar fotografías increíbles",
+          "Tocar un instrumento",
+          "Hablar varios idiomas"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · Si pudiera dominar un talento de inmediato, ¿cuál elegiría la persona protagonista? / Cocinar como un chef / Tomar fotografías increíbles / Tocar un instrumento / Hablar varios idiomas",
+        "display": "Si pudiera dominar un talento de inmediato, ¿cuál elegiría la persona protagonista?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "Cocinar como un chef",
+          "Tomar fotografías increíbles",
+          "Tocar un instrumento",
+          "Hablar varios idiomas"
+        ],
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-guess-01",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · Si pudiera tener una mascota fantástica por un día, ¿cuál elegiría la persona protagonista? / Un dragón que vuela / Un gato que habla / Un perro que canta / Un pingüino bailarín",
+        "display": "Si pudiera tener una mascota fantástica por un día, ¿cuál elegiría la persona protagonista?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "Un dragón que vuela",
+          "Un gato que habla",
+          "Un perro que canta",
+          "Un pingüino bailarín"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · Si pudiera tener una mascota fantástica por un día, ¿cuál elegiría la persona protagonista? / Un dragón que vuela / Un gato que habla / Un perro que canta / Un pingüino bailarín",
+        "display": "Si pudiera tener una mascota fantástica por un día, ¿cuál elegiría la persona protagonista?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "Un dragón que vuela",
+          "Un gato que habla",
+          "Un perro que canta",
+          "Un pingüino bailarín"
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-guess-02",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · Si organizara una tarde de juegos en familia, ¿qué actividad elegiría la persona protagonista? / Un concurso de adivinanzas / Una carrera de aviones de papel / Inventar un cuento entre todos / Una búsqueda del tesoro",
+        "display": "Si organizara una tarde de juegos en familia, ¿qué actividad elegiría la persona protagonista?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "Un concurso de adivinanzas",
+          "Una carrera de aviones de papel",
+          "Inventar un cuento entre todos",
+          "Una búsqueda del tesoro"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · Si organizara una tarde de juegos en familia, ¿qué actividad elegiría la persona protagonista? / Un concurso de adivinanzas / Una carrera de aviones de papel / Inventar un cuento entre todos / Una búsqueda del tesoro",
+        "display": "Si organizara una tarde de juegos en familia, ¿qué actividad elegiría la persona protagonista?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "Un concurso de adivinanzas",
+          "Una carrera de aviones de papel",
+          "Inventar un cuento entre todos",
+          "Una búsqueda del tesoro"
+        ],
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-guess-03",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · Si pudiera entrar en un mundo de fantasía, ¿cuál visitaría la persona protagonista? / Un castillo lleno de secretos / Una nave rumbo a otro planeta / Un bosque con animales que hablan / Una ciudad bajo el mar",
+        "display": "Si pudiera entrar en un mundo de fantasía, ¿cuál visitaría la persona protagonista?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "Un castillo lleno de secretos",
+          "Una nave rumbo a otro planeta",
+          "Un bosque con animales que hablan",
+          "Una ciudad bajo el mar"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · Si pudiera entrar en un mundo de fantasía, ¿cuál visitaría la persona protagonista? / Un castillo lleno de secretos / Una nave rumbo a otro planeta / Un bosque con animales que hablan / Una ciudad bajo el mar",
+        "display": "Si pudiera entrar en un mundo de fantasía, ¿cuál visitaría la persona protagonista?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "Un castillo lleno de secretos",
+          "Una nave rumbo a otro planeta",
+          "Un bosque con animales que hablan",
+          "Una ciudad bajo el mar"
+        ],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-guess-01",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · Al conocer a alguien en una fiesta, ¿qué llamaría primero la atención de la persona protagonista? / Su sentido del humor / Su manera de conversar / Su estilo personal / Su seguridad y naturalidad",
+        "display": "Al conocer a alguien en una fiesta, ¿qué llamaría primero la atención de la persona protagonista?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "Su sentido del humor",
+          "Su manera de conversar",
+          "Su estilo personal",
+          "Su seguridad y naturalidad"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · Al conocer a alguien en una fiesta, ¿qué llamaría primero la atención de la persona protagonista? / Su sentido del humor / Su manera de conversar / Su estilo personal / Su seguridad y naturalidad",
+        "display": "Al conocer a alguien en una fiesta, ¿qué llamaría primero la atención de la persona protagonista?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "Su sentido del humor",
+          "Su manera de conversar",
+          "Su estilo personal",
+          "Su seguridad y naturalidad"
+        ],
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-guess-02",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · ¿Qué invitación inesperada le costaría más rechazar a la persona protagonista? / Una cena con vistas a la ciudad / Una fiesta privada de música en vivo / Una escapada espontánea / Una sobremesa que dure hasta el amanecer",
+        "display": "¿Qué invitación inesperada le costaría más rechazar a la persona protagonista?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "Una cena con vistas a la ciudad",
+          "Una fiesta privada de música en vivo",
+          "Una escapada espontánea",
+          "Una sobremesa que dure hasta el amanecer"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · ¿Cuál de estas invitaciones inesperadas disfrutaría más la persona protagonista? / Una cena con vistas a la ciudad / Una fiesta privada de música en vivo / Una escapada espontánea / Una sobremesa que dure hasta el amanecer",
+        "display": "¿Cuál de estas invitaciones inesperadas disfrutaría más la persona protagonista?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "Una cena con vistas a la ciudad",
+          "Una fiesta privada de música en vivo",
+          "Una escapada espontánea",
+          "Una sobremesa que dure hasta el amanecer"
+        ],
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-guess-03",
+      "effect": "guess",
+      "status": "reformular",
+      "before": {
+        "text": "Cómplices · En una noche con mucha química, ¿qué disfrutaría más la persona protagonista? / Una conversación que fluye sola / Una pista de baile con buena música / Un intercambio de miradas cómplices / Las risas de una broma compartida",
+        "display": "En una noche con mucha química, ¿qué disfrutaría más la persona protagonista?",
+        "instruction": "Elijan a una persona protagonista. Esa persona escoge una opción en secreto. Los demás intentan adivinarla; después revela su elección si quiere.",
+        "options": [
+          "Una conversación que fluye sola",
+          "Una pista de baile con buena música",
+          "Un intercambio de miradas cómplices",
+          "Las risas de una broma compartida"
+        ],
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cómplices · En una noche con mucha química, ¿qué disfrutaría más la persona protagonista? / Una conversación que fluye sola / Una pista de baile con buena música / Un intercambio de miradas cómplices / Las risas de una broma compartida",
+        "display": "En una noche con mucha química, ¿qué disfrutaría más la persona protagonista?",
+        "instruction": "Inviten a una persona que quiera ser protagonista. Puede elegir una opción en secreto; las demás personas intentan adivinar. Revelarla es opcional.",
+        "options": [
+          "Una conversación que fluye sola",
+          "Una pista de baile con buena música",
+          "Un intercambio de miradas cómplices",
+          "Las risas de una broma compartida"
+        ],
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-flash-01",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Inventa tres usos sorprendentes para una cuchara que no tengan que ver con comer.",
+        "display": "Inventa tres usos sorprendentes para una cuchara que no tengan que ver con comer.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Inventa tres usos sorprendentes para una cuchara que no tengan que ver con comer.",
+        "display": "Inventa tres usos sorprendentes para una cuchara que no tengan que ver con comer.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-flash-02",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Ponle título a una película de aventuras protagonizada por una tostadora.",
+        "display": "Ponle título a una película de aventuras protagonizada por una tostadora.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Ponle título a una película de aventuras protagonizada por una tostadora.",
+        "display": "Ponle título a una película de aventuras protagonizada por una tostadora.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-general-flash-03",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Crea un anuncio breve que convenza a alguien de pasar sus vacaciones en la Luna.",
+        "display": "Crea un anuncio breve que convenza a alguien de pasar sus vacaciones en la Luna.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Crea un anuncio breve que convenza a alguien de pasar sus vacaciones en la Luna.",
+        "display": "Crea un anuncio breve que convenza a alguien de pasar sus vacaciones en la Luna.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-flash-01",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Inventa tres nombres graciosos para un dinosaurio que va a una fiesta.",
+        "display": "Inventa tres nombres graciosos para un dinosaurio que va a una fiesta.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Inventa hasta tres nombres graciosos para un dinosaurio que va a una fiesta.",
+        "display": "Inventa hasta tres nombres graciosos para un dinosaurio que va a una fiesta.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-flash-02",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Inventa un sabor de helado imposible y ponle un nombre.",
+        "display": "Inventa un sabor de helado imposible y ponle un nombre.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Inventa un sabor de helado imposible y ponle un nombre.",
+        "display": "Inventa un sabor de helado imposible y ponle un nombre.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-family-flash-03",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Inventa una regla divertida para una escuela donde todos los alumnos son robots.",
+        "display": "Inventa una regla divertida para una escuela donde todos los alumnos son robots.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Inventa una regla divertida para una escuela donde todos los alumnos son robots.",
+        "display": "Inventa una regla divertida para una escuela donde todos los alumnos son robots.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-flash-01",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Improvisa un anuncio de lujo para vender un objeto que tengas a la vista.",
+        "display": "Improvisa un anuncio de lujo para vender un objeto que tengas a la vista.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Improvisa un anuncio de lujo para un servicio imaginario que rescate fiestas aburridas.",
+        "display": "Improvisa un anuncio de lujo para un servicio imaginario que rescate fiestas aburridas.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-flash-02",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Inventa tres títulos de comedia para una noche llena de malentendidos.",
+        "display": "Inventa tres títulos de comedia para una noche llena de malentendidos.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Inventa tres títulos de comedia para una noche llena de malentendidos.",
+        "display": "Inventa tres títulos de comedia para una noche llena de malentendidos.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    },
+    {
+      "id": "sp-midnight-flash-03",
+      "effect": "flash",
+      "status": "reformular",
+      "before": {
+        "text": "Improvisa un brindis ingenioso dedicado a la casualidad de que estén juntos esta noche.",
+        "display": "Improvisa un brindis ingenioso dedicado a la casualidad de que estén juntos esta noche.",
+        "instruction": "Inténtalo en 20 segundos, o sin reloj si lo prefieres. También puedes pasar.",
+        "options": [],
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Improvisa un brindis ingenioso dedicado a la casualidad de que estén juntos esta noche.",
+        "display": "Improvisa un brindis ingenioso dedicado a la casualidad de que estén juntos esta noche.",
+        "instruction": "Inténtalo en 20 segundos si quieres usar reloj. También puedes hacerlo sin límite de tiempo o pasar.",
+        "options": [],
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Revisión del contenido visible, opciones, instrucciones y posibilidad de pasar."
+    }
+  ],
+  "counts": {
+    "total": 111,
+    "conservar": 34,
+    "reformular": 73,
+    "metadatos": 4
+  }
+}
