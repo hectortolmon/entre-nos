@@ -84,3 +84,6 @@ Homologar códigos, ampliar bibliografía de 2020–2026, revisar individualment
 
 ## RC8.9 — una actividad a la vez
 - Dados, Fuera de Guion y dinámicas sociales pasan a una pantalla modal exclusiva intercalada al avanzar tras al menos tres cartas normales y con al menos cuatro posiciones entre interludios. Evita cartas especiales vecinas, ritmo ligero, menores y modalidades incompatibles. Solo cartas desactiva interludios. El código de complicidad sigue accesible por etiqueta. Navegación principal sin paneles apilados, avisos abreviados y controles secundarios en menú desplegable. Cache v436. QA antes de publicar.
+
+## RC8.9.3 — auditoría editorial de cartas especiales
+- Se inspeccionaron las 111 cartas: se reescribieron 96 (8 tipos de dinámica); los 15 comodines conservan su función. Preguntas de Cómplices identifican a la persona protagonista, opciones paralelas y concretas; propuestas de Medianoche nivel 1 más sociales y apropiadas para adultos, sin cambiar permisos, niveles, IDs ni metadatos. Se sincronizó la entrada autónoma. No equivale a validación empírica de atractivo o comprensión.

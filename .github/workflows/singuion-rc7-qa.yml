@@ -40,6 +40,7 @@ jobs:
           node tests/puerta-grupo.cjs
           node tests/surprise-flow.cjs
           node tests/recovery.cjs
+          node tests/special-editorial.cjs
       - name: Install browsers
         run: |
           npm install --no-save --package-lock=false playwright@1.51.1
