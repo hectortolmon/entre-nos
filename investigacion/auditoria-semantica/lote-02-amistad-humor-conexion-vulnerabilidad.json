@@ -1,0 +1,3985 @@
+{
+  "date": "2026-12-03",
+  "sourceBlob": "e9dd51c120bd94c09f0a96188d74f6b6209a7885",
+  "method": "Lectura individual editorial de los textos recuperados; correcciones explícitas de redacción y cluster; sin validación empírica ni examen completo de dimensiones en este lote.",
+  "decks": {
+    "amistad": {
+      "total": 82,
+      "conservar": 47,
+      "metadatos": 6,
+      "reformular": 29
+    },
+    "humor": {
+      "total": 82,
+      "conservar": 45,
+      "metadatos": 8,
+      "reformular": 29
+    },
+    "conexion": {
+      "total": 70,
+      "conservar": 41,
+      "metadatos": 5,
+      "reformular": 24
+    },
+    "vulnerabilidad": {
+      "total": 70,
+      "conservar": 39,
+      "metadatos": 15,
+      "reformular": 16
+    }
+  },
+  "cards": [
+    {
+      "id": "amistad-001",
+      "status": "metadatos",
+      "note": "Plan compartido, no ficción.",
+      "before": {
+        "text": "¿Qué plan improvisado te gustaría repetir con alguien de aquí?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué plan improvisado te gustaría repetir con alguien de aquí?",
+        "conceptCluster": "planes_aventuras"
+      }
+    },
+    {
+      "id": "amistad-002",
+      "status": "reformular",
+      "note": "Evitar género y concretar.",
+      "before": {
+        "text": "¿Qué tipo de amigo eres cuando toca organizar una salida?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cuando organizan una salida, ¿qué papel sueles tomar?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-003",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué frase de alguien de aquí se te quedó grabada?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué frase de alguien de aquí se te quedó grabada?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-004",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Ponle un título divertido a la historia del grupo.",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Ponle un título divertido a la historia del grupo.",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-005",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué detalle hace que sientas que una amistad es genuina?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué detalle hace que sientas que una amistad es genuina?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-006",
+      "status": "reformular",
+      "note": "No presupone confianza previa.",
+      "before": {
+        "text": "¿Qué fue lo que te hizo sentir en confianza conmigo o con este grupo?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué suele ayudarte a entrar en confianza con gente nueva?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-007",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué amistad inesperada te enseñó algo importante?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué amistad inesperada te enseñó algo importante?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-008",
+      "status": "reformular",
+      "note": "Evitar género.",
+      "before": {
+        "text": "¿Qué gesto cotidiano te hace sentir incluido?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué gesto cotidiano te hace sentir parte del grupo?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-009",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué disfrutas de la gente con la que puedes estar en silencio?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué disfrutas de la gente con la que puedes estar en silencio?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-010",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cosa admiras de una persona presente que rara vez le dices?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué cosa admiras de una persona presente que rara vez le dices?",
+        "conceptCluster": "gratitud"
+      }
+    },
+    {
+      "id": "amistad-011",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué hace que una salida sea memorable aunque no ocurra nada extraordinario?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué hace que una salida sea memorable aunque no ocurra nada extraordinario?",
+        "conceptCluster": "recuerdos_anecdotas"
+      }
+    },
+    {
+      "id": "amistad-012",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué costumbre compartida te gustaría convertir en tradición?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué costumbre compartida te gustaría convertir en tradición?",
+        "conceptCluster": "tradiciones_rituales"
+      }
+    },
+    {
+      "id": "amistad-013",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Prefieres que una amistad te escuche o te proponga soluciones cuando tienes problemas?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Prefieres que una amistad te escuche o te proponga soluciones cuando tienes problemas?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-014",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Cuenta una anécdota en la que alguien de aquí te hizo reír de verdad.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Cuenta una anécdota en la que alguien de aquí te hizo reír de verdad.",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "amistad-015",
+      "status": "reformular",
+      "note": "La distancia no es un tipo de amistad.",
+      "before": {
+        "text": "¿Qué tipo de amistad te resulta más fácil mantener a distancia?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué haces para mantener una amistad cuando viven lejos?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-016",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cómo te das cuenta de que ya puedes ser tú sin filtros con alguien?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Cómo te das cuenta de que ya puedes ser tú sin filtros con alguien?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "amistad-017",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿En qué momento de tu vida agradeciste especialmente que alguien se quedara a tu lado?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿En qué momento de tu vida agradeciste especialmente que alguien se quedara a tu lado?",
+        "conceptCluster": "gratitud"
+      }
+    },
+    {
+      "id": "amistad-018",
+      "status": "reformular",
+      "note": "Evita presuponer aislamiento.",
+      "before": {
+        "text": "¿Qué necesitas de una amistad cuando te estás aislando?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cuando necesitas estar a solas, ¿cómo te gustaría que una amistad se mantuviera cerca?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-019",
+      "status": "reformular",
+      "note": "Evita género y juicio.",
+      "before": {
+        "text": "¿Qué error te ha enseñado a ser mejor amigo?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué error te enseñó a cuidar mejor una amistad?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-020",
+      "status": "reformular",
+      "note": "Aclara la expectativa implícita.",
+      "before": {
+        "text": "¿Qué cosas esperas de la lealtad sin necesidad de decirlas?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué significa para ti que una amistad sea leal?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-021",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te cuesta pedir incluso a tus amigos cercanos?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué te cuesta pedir incluso a tus amigos cercanos?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-022",
+      "status": "reformular",
+      "note": "Aclara contraste.",
+      "before": {
+        "text": "¿Qué diferencia hay para ti entre tener compañía y sentirte acompañado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre estar con alguien y sentir que de verdad te acompaña?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "amistad-023",
+      "status": "reformular",
+      "note": "Evita género.",
+      "before": {
+        "text": "¿Cuándo te has sentido comprendido por alguien que pensaba distinto?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cuándo alguien te entendió aunque tuviera una opinión diferente?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "amistad-024",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué conversación pendiente te gustaría tener con una amistad, sin decir nombres?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué conversación pendiente te gustaría tener con una amistad, sin decir nombres?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-025",
+      "status": "reformular",
+      "note": "Enfoca recuerdo compartido.",
+      "before": {
+        "text": "¿Qué te gustaría que las personas presentes recordaran de esta etapa de sus vidas?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué momento de esta etapa te gustaría recordar junto a estas personas?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-026",
+      "status": "metadatos",
+      "note": "Reconocimiento, no humor.",
+      "before": {
+        "text": "Dile a alguien qué cualidad suya admiras y, si quieres, cuenta cuándo la notaste.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Dile a alguien qué cualidad suya admiras y, si quieres, cuenta cuándo la notaste.",
+        "conceptCluster": "gratitud"
+      }
+    },
+    {
+      "id": "amistad-027",
+      "status": "metadatos",
+      "note": "Distancia interpersonal, no gratitud.",
+      "before": {
+        "text": "¿Qué te hace poner distancia con alguien que aprecias?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué te hace poner distancia con alguien que aprecias?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "amistad-028",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué límite te costó aprender a marcar en tus amistades?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué límite te costó aprender a marcar en tus amistades?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "amistad-029",
+      "status": "reformular",
+      "note": "Simplifica y conserva salida.",
+      "before": {
+        "text": "Si alguna amistad terminó y te apetece hablar de ello, ¿qué te gustaría que se comprendiera de esa experiencia?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Si quieres, ¿qué aprendiste de una amistad que terminó? No hace falta contar detalles.",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-030",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te gustaría que una amistad pudiera decirte con total sinceridad?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que una amistad pudiera decirte con total sinceridad?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-031",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué pequeño favor recuerdas con más cariño de una amistad?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué pequeño favor recuerdas con más cariño de una amistad?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-032",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué plan sencillo te hace sentir parte de un grupo?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué plan sencillo te hace sentir parte de un grupo?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-033",
+      "status": "reformular",
+      "note": "Distinguir de 006 y 016.",
+      "before": {
+        "text": "¿Cómo reconoces que una amistad está entrando en confianza?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué detalle te hace notar que una amistad ya puede pedirte un favor con confianza?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-034",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué afición de alguien presente te gustaría conocer mejor?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué afición de alguien presente te gustaría conocer mejor?",
+        "conceptCluster": "habilidades_aficiones"
+      }
+    },
+    {
+      "id": "amistad-035",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué detalle incorporarías a nuestras reuniones?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué detalle incorporarías a nuestras reuniones?",
+        "conceptCluster": "preferencias_cotidianas"
+      }
+    },
+    {
+      "id": "amistad-036",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué aprendiste de una amistad muy diferente a ti?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué aprendiste de una amistad muy diferente a ti?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-037",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué conversación disfrutas en un camino largo?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación disfrutas en un camino largo?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "amistad-038",
+      "status": "reformular",
+      "note": "Hospitalidad es formal.",
+      "before": {
+        "text": "¿Qué gesto de hospitalidad te parece generoso?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cuando alguien te invita a su casa, ¿qué detalle te hace sentir a gusto?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-039",
+      "status": "metadatos",
+      "note": "Despedida cotidiana no es duelo.",
+      "before": {
+        "text": "¿Qué hace que una despedida se sienta como un hasta pronto?",
+        "conceptCluster": "duelo_ausencias"
+      },
+      "after": {
+        "text": "¿Qué hace que una despedida se sienta como un hasta pronto?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-040",
+      "status": "reformular",
+      "note": "No presupone elogios.",
+      "before": {
+        "text": "¿Qué aprecian tus amistades de ti que tú sueles minimizar?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué cualidad tuya crees que una amistad podría apreciar más de lo que imaginas?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-041",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué costumbre de amistad conservarías aunque cambien las circunstancias?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué costumbre de amistad conservarías aunque cambien las circunstancias?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-042",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cómo celebras cuando alguien cercano consigue algo importante?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Cómo celebras cuando alguien cercano consigue algo importante?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-043",
+      "status": "reformular",
+      "note": "Evita género.",
+      "before": {
+        "text": "¿Qué actividad disfrutarías con un amigo sin necesidad de conversar?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué actividad te gustaría hacer en compañía sin necesidad de conversar?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-044",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué compañía prefieres en un día complicado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué compañía prefieres en un día complicado?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "amistad-045",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué ha cambiado en tu manera de hacer amistades?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué ha cambiado en tu manera de hacer amistades?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-046",
+      "status": "reformular",
+      "note": "Evita género.",
+      "before": {
+        "text": "¿Qué te gustaría que un amigo recordara de tus gustos?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué pequeño detalle de tus gustos te alegraría que una amistad recordara?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-047",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué amistad comenzó de una forma que jamás habrías imaginado?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué amistad comenzó de una forma que jamás habrías imaginado?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-048",
+      "status": "reformular",
+      "note": "Distinguir de 013.",
+      "before": {
+        "text": "¿Qué diferencia encuentras entre acompañar y aconsejar?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Si una amistad tiene un problema que no puedes resolver, ¿cómo podrías acompañarla?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "amistad-049",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué hace que una invitación se sienta sincera?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué hace que una invitación se sienta sincera?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-050",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué espacio necesitas para sentirte libre dentro de una amistad?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué espacio necesitas para sentirte libre dentro de una amistad?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-051",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué podemos hacer para que nadie se sienta invisible en una reunión?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué podemos hacer para que nadie se sienta invisible en una reunión?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-052",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué señal indica que alguien escucha con atención?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué señal indica que alguien escucha con atención?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "amistad-053",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué aprenderías de alguna persona presente?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué aprenderías de alguna persona presente?",
+        "conceptCluster": "habilidades_aficiones"
+      }
+    },
+    {
+      "id": "amistad-054",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué recuerdo compartido resume nuestra complicidad?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué recuerdo compartido resume nuestra complicidad?",
+        "conceptCluster": "recuerdos_anecdotas"
+      }
+    },
+    {
+      "id": "amistad-055",
+      "status": "metadatos",
+      "note": "Aviso de incomodidad, no gusto.",
+      "before": {
+        "text": "¿Cómo prefieres que te avisen cuando algo incomoda?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Cómo prefieres que te avisen cuando algo incomoda?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "amistad-056",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué tema nuevo te gustaría explorar con alguien que conoces desde hace años?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué tema nuevo te gustaría explorar con alguien que conoces desde hace años?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-057",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué facilita acercarte después de un tiempo sin hablar?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué facilita acercarte después de un tiempo sin hablar?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-058",
+      "status": "reformular",
+      "note": "Más natural.",
+      "before": {
+        "text": "¿Qué humor une sin excluir a nadie?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué tipo de broma hace reír a un grupo sin dejar a nadie fuera?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-059",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cómo distingues una broma cercana de una que cruza tus límites?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Cómo distingues una broma cercana de una que cruza tus límites?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "amistad-060",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué compromiso pequeño vuelve más fuerte una amistad?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué compromiso pequeño vuelve más fuerte una amistad?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-061",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué descubriste de alguien al verlo fuera de su ambiente habitual?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué descubriste de alguien al verlo fuera de su ambiente habitual?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-062",
+      "status": "reformular",
+      "note": "Reduce presión y formalidad.",
+      "before": {
+        "text": "¿Qué promesa pequeña te gustaría poder hacerle a una amistad sin sentirte sobrecargado?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué pequeño gesto te gustaría tener con una amistad cuando no tienes mucho tiempo?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-063",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué facilitaría aceptar ayuda de alguien querido?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué facilitaría aceptar ayuda de alguien querido?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "amistad-064",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cambio personal quisieras que tus amigos comprendieran mejor?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué cambio personal quisieras que tus amigos comprendieran mejor?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-065",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué significa para ti que respeten decisiones con las que no coinciden?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué significa para ti que respeten decisiones con las que no coinciden?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-066",
+      "status": "reformular",
+      "note": "Aclara sintaxis.",
+      "before": {
+        "text": "¿Cuándo una amistad te permitió sentir orgullo por ser diferente?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Recuerdas una ocasión en que una amistad te hizo sentir bien por ser diferente?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "amistad-067",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué gesto recibirías con gusto después de una conversación difícil?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué gesto recibirías con gusto después de una conversación difícil?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "amistad-068",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué merece celebrarse de nuestra manera de acompañarnos?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué merece celebrarse de nuestra manera de acompañarnos?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "amistad-069",
+      "status": "metadatos",
+      "note": "Mantener vínculo, no geografía.",
+      "before": {
+        "text": "¿Cómo seguiríamos presentes viviendo en ciudades distintas?",
+        "conceptCluster": "lugares_entorno"
+      },
+      "after": {
+        "text": "¿Cómo seguiríamos presentes viviendo en ciudades distintas?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-070",
+      "status": "reformular",
+      "note": "No presupone que todos sean amigos.",
+      "before": {
+        "text": "¿Qué pregunta nos ayudaría a ser mejores amigos?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué pregunta te gustaría que nos hiciéramos más seguido?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-071",
+      "status": "reformular",
+      "note": "Distinguir de hielo-070.",
+      "before": {
+        "text": "¿Qué pequeña curiosidad te gustaría compartir con alguien que acabas de conocer?",
+        "conceptCluster": "curiosidad_compartida"
+      },
+      "after": {
+        "text": "¿Qué dato inesperado sobre un tema que te encanta compartirías con alguien que acabas de conocer?",
+        "conceptCluster": "curiosidad_compartida"
+      }
+    },
+    {
+      "id": "amistad-072",
+      "status": "reformular",
+      "note": "Más concreto.",
+      "before": {
+        "text": "¿Qué detalle te hace sentir que una conversación tiene espacio para ti?",
+        "conceptCluster": "escucha_preferencias"
+      },
+      "after": {
+        "text": "¿Qué hace que te den ganas de participar en una conversación de grupo?",
+        "conceptCluster": "escucha_preferencias"
+      }
+    },
+    {
+      "id": "amistad-073",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué tema cotidiano podrías escuchar durante horas aunque no sepas mucho de él?",
+        "conceptCluster": "curiosidad_compartida"
+      },
+      "after": {
+        "text": "¿Qué tema cotidiano podrías escuchar durante horas aunque no sepas mucho de él?",
+        "conceptCluster": "curiosidad_compartida"
+      }
+    },
+    {
+      "id": "amistad-074",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué pregunta sobre un pasatiempo te daría gusto que alguien te hiciera?",
+        "conceptCluster": "curiosidad_compartida"
+      },
+      "after": {
+        "text": "¿Qué pregunta sobre un pasatiempo te daría gusto que alguien te hiciera?",
+        "conceptCluster": "curiosidad_compartida"
+      }
+    },
+    {
+      "id": "amistad-075",
+      "status": "reformular",
+      "note": "Distinguir de 052.",
+      "before": {
+        "text": "¿Qué forma de responder te hace sentir que una persona realmente te está escuchando?",
+        "conceptCluster": "escucha_preferencias"
+      },
+      "after": {
+        "text": "Cuando cuentas algo importante, ¿qué respuesta te hace sentir que valió la pena compartirlo?",
+        "conceptCluster": "escucha_preferencias"
+      }
+    },
+    {
+      "id": "amistad-076",
+      "status": "reformular",
+      "note": "Menos abstracta.",
+      "before": {
+        "text": "¿Qué desacuerdo pequeño podría convertirse en una conversación divertida sin buscar quién tiene razón?",
+        "conceptCluster": "perspectivas_respetuosas"
+      },
+      "after": {
+        "text": "¿Sobre qué tema ligero podrían tener opiniones opuestas y aun así divertirse conversando?",
+        "conceptCluster": "perspectivas_respetuosas"
+      }
+    },
+    {
+      "id": "amistad-077",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Quien quiera cuenta una anécdota breve. Otra persona puede agradecerla o decir qué detalle le llamó la atención.",
+        "conceptCluster": "escucha_reciprocidad"
+      },
+      "after": {
+        "text": "Quien quiera cuenta una anécdota breve. Otra persona puede agradecerla o decir qué detalle le llamó la atención.",
+        "conceptCluster": "escucha_reciprocidad"
+      }
+    },
+    {
+      "id": "amistad-078",
+      "status": "reformular",
+      "note": "Mecánica clara, sin votar por personas.",
+      "before": {
+        "text": "Cada quien puede proponer un tema que le dé curiosidad; elijan uno sin votar por la persona.",
+        "conceptCluster": "curiosidad_compartida"
+      },
+      "after": {
+        "text": "Quien quiera propone un tema curioso. Elijan uno entre todos y conversen un minuto; pueden cambiarlo.",
+        "conceptCluster": "curiosidad_compartida"
+      }
+    },
+    {
+      "id": "amistad-079",
+      "status": "reformular",
+      "note": "Naturalidad.",
+      "before": {
+        "text": "Inventen una tradición de amistad que no requiera gastar dinero ni estar siempre disponibles.",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Inventen una tradición de amistad que puedan hacer incluso cuando tienen poco tiempo o dinero.",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "amistad-080",
+      "status": "reformular",
+      "note": "Define participantes y número de aportaciones.",
+      "before": {
+        "text": "Compartan dos gustos diferentes y encuentren una coincidencia inesperada, si la hay.",
+        "conceptCluster": "perspectivas_respetuosas"
+      },
+      "after": {
+        "text": "Cada quien que quiera dice un gusto. Busquen una coincidencia inesperada entre las respuestas.",
+        "conceptCluster": "perspectivas_respetuosas"
+      }
+    },
+    {
+      "id": "amistad-081",
+      "status": "reformular",
+      "note": "Define turno.",
+      "before": {
+        "text": "Elijan un objeto imaginario y construyan una historia: cada aportación es opcional.",
+        "conceptCluster": "co_creacion"
+      },
+      "after": {
+        "text": "Elijan un objeto imaginario. Quien quiera añade una frase a una historia en la que aparezca.",
+        "conceptCluster": "co_creacion"
+      }
+    },
+    {
+      "id": "amistad-082",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Quien quiera comparte algo bonito de su día. Los demás pueden celebrarlo con un gesto o una palabra amable, sin pedir explicaciones.",
+        "conceptCluster": "escucha_reciprocidad"
+      },
+      "after": {
+        "text": "Quien quiera comparte algo bonito de su día. Los demás pueden celebrarlo con un gesto o una palabra amable, sin pedir explicaciones.",
+        "conceptCluster": "escucha_reciprocidad"
+      }
+    },
+    {
+      "id": "humor-001",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cosa te hace reír cuando definitivamente no deberías reírte?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué cosa te hace reír cuando definitivamente no deberías reírte?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-002",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cuál sería tu peor nombre artístico?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Cuál sería tu peor nombre artístico?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-003",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué compra inútil defendiste como inversión inteligente?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué compra inútil defendiste como inversión inteligente?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-004",
+      "status": "reformular",
+      "note": "Distinguir de hielo-052.",
+      "before": {
+        "text": "¿Qué canción elegirías para entrar a una sala dramáticamente?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué canción elegirías como banda sonora de una salida triunfal después de una tarea ridículamente fácil?",
+        "conceptCluster": "musica_arte"
+      }
+    },
+    {
+      "id": "humor-005",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué superstición sigues por si las dudas?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué superstición sigues por si las dudas?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-006",
+      "status": "metadatos",
+      "note": "Imitación, no gratitud.",
+      "before": {
+        "text": "¿Qué haría un imitador tuyo para que todos te reconocieran?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué haría un imitador tuyo para que todos te reconocieran?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-007",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué excusa inventarías para llegar tarde a una reunión de superhéroes?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué excusa inventarías para llegar tarde a una reunión de superhéroes?",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-008",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Improvisa una noticia de última hora sobre algo que está ocurriendo en la habitación.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa una noticia de última hora sobre algo que está ocurriendo en la habitación.",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-009",
+      "status": "metadatos",
+      "note": "Reto creativo, no preferencia.",
+      "before": {
+        "text": "Haz un anuncio de lujo para un objeto barato que tengas cerca.",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Haz un anuncio de lujo para un objeto barato que tengas cerca.",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-010",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Describe a un gato como si estuvieras haciendo una entrevista de trabajo.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Describe a un gato como si estuvieras haciendo una entrevista de trabajo.",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-011",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Imita un GPS que se siente personalmente ofendido por una vuelta equivocada.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Imita un GPS que se siente personalmente ofendido por una vuelta equivocada.",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-012",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Inventa un brindis para un acontecimiento absolutamente trivial.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un brindis para un acontecimiento absolutamente trivial.",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-013",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Di una frase de villano de telenovela sobre la última botana que comiste.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Di una frase de villano de telenovela sobre la última botana que comiste.",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-014",
+      "status": "reformular",
+      "note": "Alternativa accesible.",
+      "before": {
+        "text": "Haz una pose de portada de revista de viajes sin levantarte.",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "Si quieres, haz una pose de portada de revista de viajes sin levantarte, o descríbela.",
+        "conceptCluster": "planes_aventuras"
+      }
+    },
+    {
+      "id": "humor-015",
+      "status": "reformular",
+      "note": "No presupone vergüenza.",
+      "before": {
+        "text": "¿Qué situación social te hizo querer desaparecer y ahora te da risa?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Si tienes una anécdota incómoda que ahora te da risa, ¿cuál es?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-016",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué palabra pronunciaste mal durante años?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué palabra pronunciaste mal durante años?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-017",
+      "status": "reformular",
+      "note": "Anécdota real; lenguaje neutral.",
+      "before": {
+        "text": "¿Qué cosa absurda has hecho convencido de que nadie te veía?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué cosa absurda has hecho pensando que nadie te veía?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-018",
+      "status": "reformular",
+      "note": "Evitar tono de confesión.",
+      "before": {
+        "text": "Confiesa una ocasión en la que asentiste sin haber entendido nada.",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Recuerdas una ocasión en que asentiste sin entender nada?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "humor-019",
+      "status": "reformular",
+      "note": "Evitar confesión.",
+      "before": {
+        "text": "Confiesa una búsqueda de internet inocente pero muy rara.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué pregunta inocente y muy rara has buscado en internet?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-020",
+      "status": "reformular",
+      "note": "Evitar confesión.",
+      "before": {
+        "text": "Confiesa una vez que reíste de un chiste antes de entenderlo.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Alguna vez te reíste de un chiste antes de entenderlo? ¿Qué pasó?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-021",
+      "status": "reformular",
+      "note": "Premisa concreta.",
+      "before": {
+        "text": "¿Qué frase utilizarías para describir tu capacidad de ligar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Si tu manera de coquetear fuera el título de una comedia, ¿cómo se llamaría?",
+        "conceptCluster": "coqueteo_citas"
+      }
+    },
+    {
+      "id": "humor-022",
+      "status": "reformular",
+      "note": "Completar dilema.",
+      "before": {
+        "text": "¿Que tu risa suene como bocina o que tus estornudos suenen como aplausos?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Preferirías que tu risa sonara como una bocina o que tus estornudos sonaran como aplausos?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-023",
+      "status": "reformular",
+      "note": "Completar dilema, no comida.",
+      "before": {
+        "text": "¿Tener que rimar al pedir comida o hablar como narrador al hacer compras?",
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Preferirías tener que rimar cada vez que pides comida o narrar en voz alta todo lo que compras?",
+        "conceptCluster": "humor_ficcion"
+      }
+    },
+    {
+      "id": "humor-024",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Improvisa una declaración de amor a un mueble.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa una declaración de amor a un mueble.",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-025",
+      "status": "reformular",
+      "note": "Explica dinámica.",
+      "before": {
+        "text": "Cuenta una historia real y cambia un detalle; que el grupo adivine cuál.",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "Cuenta una anécdota ligera y cambia un detalle. Las demás personas intentan adivinar qué inventaste.",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "humor-026",
+      "status": "reformular",
+      "note": "No presupone empleo.",
+      "before": {
+        "text": "Describe tu último día de trabajo como si fuera un tráiler épico.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Describe un día normal de tu vida como si fuera el tráiler de una película épica.",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-027",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Inventa un eslogan para cada participante que quiera escuchar el suyo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un eslogan para cada participante que quiera escuchar el suyo.",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-028",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Haz tu mejor imitación de una persona que presume un viaje desastroso.",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "Haz tu mejor imitación de una persona que presume un viaje desastroso.",
+        "conceptCluster": "planes_aventuras"
+      }
+    },
+    {
+      "id": "humor-029",
+      "status": "reformular",
+      "note": "Reduce presión.",
+      "before": {
+        "text": "Confiesa una ocasión en la que intentaste impresionar a alguien y salió al revés.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Alguna vez intentaste impresionar a alguien y salió al revés? Cuenta solo si te da risa recordarlo.",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-030",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cosa que antes te avergonzaba ahora presumes sin problema?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué cosa que antes te avergonzaba ahora presumes sin problema?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-031",
+      "status": "reformular",
+      "note": "Distinguir de reunión de superhéroes 007.",
+      "before": {
+        "text": "¿Qué excusa absurda darías por llegar tarde a una reunión de pingüinos?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué excusa daría un pingüino que llega tarde a una clase de natación?",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-032",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué objeto cotidiano te ha hecho quedar en ridículo?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué objeto cotidiano te ha hecho quedar en ridículo?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-033",
+      "status": "metadatos",
+      "note": "Confusión lingüística no es duelo.",
+      "before": {
+        "text": "¿Cuál fue tu confusión más divertida con una palabra extranjera?",
+        "conceptCluster": "duelo_ausencias"
+      },
+      "after": {
+        "text": "¿Cuál fue tu confusión más divertida con una palabra extranjera?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-034",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué frase de tu familia sonaría rarísima fuera de contexto?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué frase de tu familia sonaría rarísima fuera de contexto?",
+        "conceptCluster": "familia_origen"
+      }
+    },
+    {
+      "id": "humor-035",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cosa haces con mucha seguridad hasta que alguien te corrige?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué cosa haces con mucha seguridad hasta que alguien te corrige?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-036",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué comida has pedido creyendo que era otra?",
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Qué comida has pedido creyendo que era otra?",
+        "conceptCluster": "comida_gustos"
+      }
+    },
+    {
+      "id": "humor-037",
+      "status": "reformular",
+      "note": "No presupone lunes laboral.",
+      "before": {
+        "text": "¿Qué película describe tu peor mañana de lunes?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué película describe una de esas mañanas en que todo sale al revés?",
+        "conceptCluster": "musica_arte"
+      }
+    },
+    {
+      "id": "humor-038",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué sonido harías para anunciar que tienes hambre?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué sonido harías para anunciar que tienes hambre?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-039",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué look antiguo debería permanecer bajo secreto de Estado?",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Qué look antiguo debería permanecer bajo secreto de Estado?",
+        "conceptCluster": "privacidad"
+      }
+    },
+    {
+      "id": "humor-040",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué pequeña derrota narrarías como documental épico?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué pequeña derrota narrarías como documental épico?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-041",
+      "status": "reformular",
+      "note": "Distinguir de 003.",
+      "before": {
+        "text": "¿Qué compra te hizo pensar que tu yo del pasado tenía demasiado optimismo?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué compraste con grandes planes y terminaste usando para algo completamente distinto?",
+        "conceptCluster": "recuerdos_anecdotas"
+      }
+    },
+    {
+      "id": "humor-042",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué aplicación inventarías para solucionar un problema ridículamente específico?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué aplicación inventarías para solucionar un problema ridículamente específico?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-043",
+      "status": "metadatos",
+      "note": "Experiencia real, no ficción.",
+      "before": {
+        "text": "¿Qué consejo absurdo recibiste y sorprendentemente funcionó?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué consejo absurdo recibiste y sorprendentemente funcionó?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-044",
+      "status": "reformular",
+      "note": "Accesible sin empleo.",
+      "before": {
+        "text": "¿Qué momento te hizo reír justo cuando intentabas parecer profesional?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué momento te hizo reír justo cuando intentabas parecer una persona muy seria?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-045",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cosa aprendiste demasiado tarde que era obvia para los demás?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué cosa aprendiste demasiado tarde que era obvia para los demás?",
+        "conceptCluster": "habilidades_aficiones"
+      }
+    },
+    {
+      "id": "humor-046",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué desastre de organización terminó siendo un buen chiste?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué desastre de organización terminó siendo un buen chiste?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-047",
+      "status": "metadatos",
+      "note": "Actividad hipotética.",
+      "before": {
+        "text": "¿Qué actividad ordinaria convertirías en deporte olímpico?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué actividad ordinaria convertirías en deporte olímpico?",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-048",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Recuerdas alguna confusión graciosa por chat que puedas contar sin revelar mensajes privados ni nombres?",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Recuerdas alguna confusión graciosa por chat que puedas contar sin revelar mensajes privados ni nombres?",
+        "conceptCluster": "privacidad"
+      }
+    },
+    {
+      "id": "humor-049",
+      "status": "conservar",
+      "note": "Conservar; ejercicio de ficción.",
+      "before": {
+        "text": "¿Qué diálogo imaginario tendría tu refrigerador contigo?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué diálogo imaginario tendría tu refrigerador contigo?",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-050",
+      "status": "reformular",
+      "note": "Evita calificar fracaso.",
+      "before": {
+        "text": "¿Cuál fue tu intento de cocinar más optimista y menos exitoso?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué intento de preparar comida terminó convirtiéndose en una anécdota divertida?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-051",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué objeto de tu infancia habría sido una terrible inversión para coleccionistas?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué objeto de tu infancia habría sido una terrible inversión para coleccionistas?",
+        "conceptCluster": "infancia"
+      }
+    },
+    {
+      "id": "humor-052",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué instrucción sencilla entendiste al revés y qué ocurrió?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué instrucción sencilla entendiste al revés y qué ocurrió?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "humor-053",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué anécdota sobre ti suele contar otra persona mejor que tú?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué anécdota sobre ti suele contar otra persona mejor que tú?",
+        "conceptCluster": "recuerdos_anecdotas"
+      }
+    },
+    {
+      "id": "humor-054",
+      "status": "metadatos",
+      "note": "Ficción, no infancia.",
+      "before": {
+        "text": "¿Qué personaje de una telenovela exageraría tu problema más pequeño?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué personaje de una telenovela exageraría tu problema más pequeño?",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-055",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué frase de película dijiste en un momento que no correspondía?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué frase de película dijiste en un momento que no correspondía?",
+        "conceptCluster": "musica_arte"
+      }
+    },
+    {
+      "id": "humor-056",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué error de autocorrector te hizo reír?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué error de autocorrector te hizo reír?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-057",
+      "status": "reformular",
+      "note": "Evita presión por vergüenza.",
+      "before": {
+        "text": "¿Qué accidente de vestuario puedes recordar sin avergonzarte?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué anécdota divertida sobre tu ropa te gusta recordar?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-058",
+      "status": "reformular",
+      "note": "Distinguir de calcetines 071.",
+      "before": {
+        "text": "¿Qué teoría conspirativa inofensiva inventarías sobre tus calcetines perdidos?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué explicación absurda inventarías para las llaves que desaparecen justo cuando tienes prisa?",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-059",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué chiste interno surgió de una situación inesperada?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué chiste interno surgió de una situación inesperada?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-060",
+      "status": "metadatos",
+      "note": "Orientación espacial, no diversidad relacional.",
+      "before": {
+        "text": "¿Qué recuerdo demuestra que tu sentido de la orientación es cuestionable?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué recuerdo demuestra que tu sentido de la orientación es cuestionable?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-061",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué frase ensayaste mil veces y acabaste diciendo de una manera completamente distinta?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué frase ensayaste mil veces y acabaste diciendo de una manera completamente distinta?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-062",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué momento solemne se descompuso por una tontería?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué momento solemne se descompuso por una tontería?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-063",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué episodio de tu vida titularías El plan era otro?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué episodio de tu vida titularías El plan era otro?",
+        "conceptCluster": "planes_aventuras"
+      }
+    },
+    {
+      "id": "humor-064",
+      "status": "reformular",
+      "note": "No exige grabación.",
+      "before": {
+        "text": "¿Qué habilidad creías dominar hasta que te grabaron haciéndola?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué habilidad creías dominar hasta que intentaste enseñársela a alguien?",
+        "conceptCluster": "habilidades_aficiones"
+      }
+    },
+    {
+      "id": "humor-065",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué frase ridícula te gustaría que apareciera en tu biografía?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué frase ridícula te gustaría que apareciera en tu biografía?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-066",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Si entraras a un concurso de televisión, ¿qué prueba te haría reír de tus propios intentos?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Si entraras a un concurso de televisión, ¿qué prueba te haría reír de tus propios intentos?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-067",
+      "status": "metadatos",
+      "note": "Fracaso leve no adversidad.",
+      "before": {
+        "text": "¿Qué pequeño fracaso merece un aplauso por el esfuerzo?",
+        "conceptCluster": "dolor_adversidad"
+      },
+      "after": {
+        "text": "¿Qué pequeño fracaso merece un aplauso por el esfuerzo?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-068",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué anécdota propia te gustaría volver a contar porque hizo reír al grupo?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué anécdota propia te gustaría volver a contar porque hizo reír al grupo?",
+        "conceptCluster": "humor_anecdotas"
+      }
+    },
+    {
+      "id": "humor-069",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué hábito del grupo sería un excelente sketch de comedia?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué hábito del grupo sería un excelente sketch de comedia?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "humor-070",
+      "status": "reformular",
+      "note": "Distinguir de hielo-018.",
+      "before": {
+        "text": "¿Qué nombre de banda pondrías a este grupo de personas?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué nombre tendría una película de comedia protagonizada por este grupo?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "humor-071",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué nombre tendría un restaurante para calcetines perdidos?",
+        "conceptCluster": "humor_ficcion"
+      },
+      "after": {
+        "text": "¿Qué nombre tendría un restaurante para calcetines perdidos?",
+        "conceptCluster": "humor_ficcion"
+      }
+    },
+    {
+      "id": "humor-072",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué objeto cotidiano sería un pésimo alcalde y por qué?",
+        "conceptCluster": "humor_ficcion"
+      },
+      "after": {
+        "text": "¿Qué objeto cotidiano sería un pésimo alcalde y por qué?",
+        "conceptCluster": "humor_ficcion"
+      }
+    },
+    {
+      "id": "humor-073",
+      "status": "reformular",
+      "note": "Distinguir de 009.",
+      "before": {
+        "text": "¿Qué invento inútil anunciarías como si fuera un lujo exclusivo?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué objeto imposible venderías en un anuncio de madrugada y qué prometería hacer?",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-074",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué título pondrías a un documental sobre el último pedazo de pizza?",
+        "conceptCluster": "humor_ficcion"
+      },
+      "after": {
+        "text": "¿Qué título pondrías a un documental sobre el último pedazo de pizza?",
+        "conceptCluster": "humor_ficcion"
+      }
+    },
+    {
+      "id": "humor-075",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Si una paloma pudiera escribir reseñas, ¿de qué se quejaría?",
+        "conceptCluster": "humor_ficcion"
+      },
+      "after": {
+        "text": "Si una paloma pudiera escribir reseñas, ¿de qué se quejaría?",
+        "conceptCluster": "humor_ficcion"
+      }
+    },
+    {
+      "id": "humor-076",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué frase sería terrible como eslogan de una tienda de almohadas?",
+        "conceptCluster": "humor_ficcion"
+      },
+      "after": {
+        "text": "¿Qué frase sería terrible como eslogan de una tienda de almohadas?",
+        "conceptCluster": "humor_ficcion"
+      }
+    },
+    {
+      "id": "humor-077",
+      "status": "reformular",
+      "note": "Define turnos; distinguir de 008.",
+      "before": {
+        "text": "Inventen una noticia completamente absurda sobre un barrio de objetos perdidos.",
+        "conceptCluster": "co_creacion"
+      },
+      "after": {
+        "text": "Inventen una noticia absurda sobre un barrio de objetos perdidos. Una persona empieza con el titular y las demás pueden añadir detalles.",
+        "conceptCluster": "co_creacion"
+      }
+    },
+    {
+      "id": "humor-078",
+      "status": "reformular",
+      "note": "Resultado claro.",
+      "before": {
+        "text": "Cada quien añade una palabra para inventar un nombre de platillo imposible; pueden pasar.",
+        "conceptCluster": "co_creacion"
+      },
+      "after": {
+        "text": "Cada persona que quiera añade una palabra al nombre de un platillo imposible. Al final, imaginen cómo se prepara.",
+        "conceptCluster": "co_creacion"
+      }
+    },
+    {
+      "id": "humor-079",
+      "status": "reformular",
+      "note": "Más natural.",
+      "before": {
+        "text": "Si quieren, inventen una explicación elegante para un reloj que siempre llega tarde.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen una excusa elegante para un reloj que siempre llega tarde.",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-080",
+      "status": "reformular",
+      "note": "Premisa más clara.",
+      "before": {
+        "text": "Propongan dos usos imaginarios para una cuchara que quiere cambiar de profesión.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Si una cuchara dejara la cocina para dedicarse a otra profesión, ¿cuál sería y por qué?",
+        "conceptCluster": "improvisacion_ficcion"
+      }
+    },
+    {
+      "id": "humor-081",
+      "status": "reformular",
+      "note": "Define acción y opción de pasar.",
+      "before": {
+        "text": "Imaginen el diálogo entre una maleta y una puerta giratoria. Una frase por persona.",
+        "conceptCluster": "co_creacion"
+      },
+      "after": {
+        "text": "Imaginen que una maleta discute con una puerta giratoria. Quien quiera añade una frase al diálogo.",
+        "conceptCluster": "co_creacion"
+      }
+    },
+    {
+      "id": "humor-082",
+      "status": "reformular",
+      "note": "Mecánica concreta.",
+      "before": {
+        "text": "Inventen un premio ridículo para una actividad cotidiana, sin señalar a nadie.",
+        "conceptCluster": "humor_ficcion"
+      },
+      "after": {
+        "text": "Inventen un premio ridículo para una tarea cotidiana y denle un nombre. No hace falta elegir un ganador.",
+        "conceptCluster": "humor_ficcion"
+      }
+    },
+    {
+      "id": "conexion-001",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué tipo de mensaje te alegra recibir de la nada?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué tipo de mensaje te alegra recibir de la nada?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-002",
+      "status": "reformular",
+      "note": "Revisar pertenencia; no forzar confianza.",
+      "before": {
+        "text": "¿Qué detalle te hace sentir bienvenido en un lugar?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué detalle te hace sentir que eres bien recibido en un lugar?",
+        "conceptCluster": "amistad_pertenencia"
+      }
+    },
+    {
+      "id": "conexion-003",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cómo prefieres celebrar tus pequeños logros?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Cómo prefieres celebrar tus pequeños logros?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "conexion-004",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cumplido sincero te gustaría escuchar más?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué cumplido sincero te gustaría escuchar más?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-005",
+      "status": "reformular",
+      "note": "Más concreto.",
+      "before": {
+        "text": "¿Qué te hace sentir que alguien está realmente prestando atención?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué hace alguien al escucharte que te dan ganas de seguir contando?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-006",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué gesto de cariño entiendes mejor que las palabras?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué gesto de cariño entiendes mejor que las palabras?",
+        "conceptCluster": "amor_vinculo"
+      }
+    },
+    {
+      "id": "conexion-007",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te ayuda a relajarte en compañía?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a relajarte en compañía?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-008",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué conversación reciente te dejó una sensación bonita?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación reciente te dejó una sensación bonita?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-009",
+      "status": "reformular",
+      "note": "Evita personas adecuadas como juicio.",
+      "before": {
+        "text": "¿Qué parte de tu personalidad sale con las personas adecuadas?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué parte de tu personalidad aparece cuando estás con gente de confianza?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "conexion-010",
+      "status": "reformular",
+      "note": "Evita género.",
+      "before": {
+        "text": "¿Qué hábito de otra persona te ha hecho sentir cuidado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué costumbre de otra persona te ha hecho sentir que se preocupa por ti?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-011",
+      "status": "reformular",
+      "note": "Participación voluntaria.",
+      "before": {
+        "text": "Cada persona menciona una cosa que agradece de estar aquí.",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "Quien quiera menciona algo que agradece de estar aquí.",
+        "conceptCluster": "gratitud"
+      }
+    },
+    {
+      "id": "conexion-012",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te gusta que recuerden de ti?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué te gusta que recuerden de ti?",
+        "conceptCluster": "recuerdos_anecdotas"
+      }
+    },
+    {
+      "id": "conexion-013",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué necesitas cuando tu día salió mal y no quieres hablar todavía?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué necesitas cuando tu día salió mal y no quieres hablar todavía?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "conexion-014",
+      "status": "reformular",
+      "note": "Claridad y tema afectivo.",
+      "before": {
+        "text": "¿Qué diferencia hay para ti entre ser querido y sentirte querido?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre saber que alguien te quiere y sentir su cariño?",
+        "conceptCluster": "amor_vinculo"
+      }
+    },
+    {
+      "id": "conexion-015",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué emoción te cuesta explicar con palabras?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué emoción te cuesta explicar con palabras?",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "conexion-016",
+      "status": "reformular",
+      "note": "Evita género.",
+      "before": {
+        "text": "¿Qué forma de apoyo te resulta más útil cuando estás frustrado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué tipo de apoyo te resulta más útil cuando algo te frustra?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-017",
+      "status": "reformular",
+      "note": "Concreta metáfora.",
+      "before": {
+        "text": "¿Qué te hace sentir visto de verdad?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué detalle te hace sentir que alguien se fija de verdad en cómo estás?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-018",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué has descubierto sobre la manera en que das cariño?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué has descubierto sobre la manera en que das cariño?",
+        "conceptCluster": "amor_vinculo"
+      }
+    },
+    {
+      "id": "conexion-019",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te gustaría aprender de cómo otras personas reciben afecto?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué te gustaría aprender de cómo otras personas reciben afecto?",
+        "conceptCluster": "amor_vinculo"
+      }
+    },
+    {
+      "id": "conexion-020",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué conversación te hizo cambiar la opinión que tenías de ti?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación te hizo cambiar la opinión que tenías de ti?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-021",
+      "status": "reformular",
+      "note": "Menos clínica.",
+      "before": {
+        "text": "¿Qué emoción positiva te cuesta permitirte disfrutar?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué alegría te gustaría disfrutar sin preocuparte por lo que viene después?",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "conexion-022",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cómo sabes cuándo necesitas espacio y cuándo necesitas compañía?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Cómo sabes cuándo necesitas espacio y cuándo necesitas compañía?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-023",
+      "status": "reformular",
+      "note": "No obliga a responder en voz alta.",
+      "before": {
+        "text": "Completa en voz alta: «Me hace bien cuando alguien…».",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "Completa, si quieres: «Me hace bien cuando alguien…».",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-024",
+      "status": "reformular",
+      "note": "Evitar reparación abstracta.",
+      "before": {
+        "text": "¿Qué pequeña reparación te ayuda a recuperar la conexión después de una discusión?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Después de una discusión, ¿qué gesto pequeño te ayuda a volver a hablar con calma?",
+        "conceptCluster": "conflictos_acuerdos"
+      }
+    },
+    {
+      "id": "conexion-025",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿En qué situaciones te cuesta aceptar ayuda aunque la necesites?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿En qué situaciones te cuesta aceptar ayuda aunque la necesites?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-026",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué necesitas escuchar cuando dudas de tu propio valor?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué necesitas escuchar cuando dudas de tu propio valor?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-027",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te ha enseñado alguien sobre querer sin controlar?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué te ha enseñado alguien sobre querer sin controlar?",
+        "conceptCluster": "amor_vinculo"
+      }
+    },
+    {
+      "id": "conexion-028",
+      "status": "reformular",
+      "note": "Evitar presión sobre historia personal.",
+      "before": {
+        "text": "¿Qué parte de tu historia explica cómo recibes el cariño hoy?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "Si te apetece, ¿qué experiencia te enseñó una manera de recibir cariño?",
+        "conceptCluster": "amor_vinculo"
+      }
+    },
+    {
+      "id": "conexion-029",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué señal de confianza te gustaría poder ofrecer con más frecuencia?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué señal de confianza te gustaría poder ofrecer con más frecuencia?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-030",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué significa para ti acompañar a alguien sin intentar cambiarlo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué significa para ti acompañar a alguien sin intentar cambiarlo?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-031",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué pequeña noticia de esta semana quisieras compartir?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué pequeña noticia de esta semana quisieras compartir?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-032",
+      "status": "metadatos",
+      "note": "Regulación y presencia, no escucha.",
+      "before": {
+        "text": "¿Qué actividad te devuelve al presente?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué actividad te devuelve al presente?",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "conexion-033",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué detalle de una conversación te deja pensando con cariño?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué detalle de una conversación te deja pensando con cariño?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-034",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué emoción te resulta fácil compartir?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué emoción te resulta fácil compartir?",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "conexion-035",
+      "status": "reformular",
+      "note": "Concreta y distingue de 005.",
+      "before": {
+        "text": "¿Cómo notas que alguien disfruta escucharte?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué señal te hace pensar que alguien disfruta la historia que le estás contando?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-036",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué rutina podría convertirse en un momento de conexión?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué rutina podría convertirse en un momento de conexión?",
+        "conceptCluster": "tradiciones_rituales"
+      }
+    },
+    {
+      "id": "conexion-037",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué pregunta te hace detenerte y pensar en cómo estás de verdad?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué pregunta te hace detenerte y pensar en cómo estás de verdad?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-038",
+      "status": "metadatos",
+      "note": "Gesto de apoyo.",
+      "before": {
+        "text": "¿Qué gesto te devuelve la calma sin palabras?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué gesto te devuelve la calma sin palabras?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-039",
+      "status": "metadatos",
+      "note": "Compartir observación agradable.",
+      "before": {
+        "text": "¿Qué cosa bella viste últimamente y quisieras mostrar a alguien?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué cosa bella viste últimamente y quisieras mostrar a alguien?",
+        "conceptCluster": "preferencias_cotidianas"
+      }
+    },
+    {
+      "id": "conexion-040",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te hace sentir que tu entusiasmo importa?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir que tu entusiasmo importa?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-041",
+      "status": "reformular",
+      "note": "Recuerdo opcional.",
+      "before": {
+        "text": "Recuerda una ocasión en que alguien te acompañó sin tener que decir mucho. ¿Qué hizo la diferencia?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Recuerda, si quieres, una ocasión en que alguien te acompañó sin decir mucho. ¿Qué hizo la diferencia?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-042",
+      "status": "reformular",
+      "note": "Distinguir de 003.",
+      "before": {
+        "text": "¿Cómo te gusta recibir felicitaciones cuando algo te sale bien?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que alguien celebrara contigo algo que te costó mucho conseguir?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "conexion-043",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué conversación cambió tu impresión de una persona?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación cambió tu impresión de una persona?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-044",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué parte de una buena noticia disfrutas contar primero?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué parte de una buena noticia disfrutas contar primero?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "conexion-045",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué costumbre tuya revela que estás en confianza?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué costumbre tuya revela que estás en confianza?",
+        "conceptCluster": "tradiciones_rituales"
+      }
+    },
+    {
+      "id": "conexion-046",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué haces cuando deseas escuchar mejor a alguien?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué haces cuando deseas escuchar mejor a alguien?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-047",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cuándo agradeces que te pregunten más en lugar de cambiar de tema?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cuándo agradeces que te pregunten más en lugar de cambiar de tema?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-048",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué aprendiste al escuchar una opinión inesperada?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué aprendiste al escuchar una opinión inesperada?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-049",
+      "status": "metadatos",
+      "note": "Recibir afecto, no gratitud.",
+      "before": {
+        "text": "¿Qué formas de cariño reconoces con mayor facilidad?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué formas de cariño reconoces con mayor facilidad?",
+        "conceptCluster": "amor_vinculo"
+      }
+    },
+    {
+      "id": "conexion-050",
+      "status": "reformular",
+      "note": "Evita género.",
+      "before": {
+        "text": "¿Qué momento reciente te hizo sentir comprendido?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué momento reciente te hizo sentir que alguien entendía tu punto de vista?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-051",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te ayuda a explicar lo que sientes cuando no encuentras palabras?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a explicar lo que sientes cuando no encuentras palabras?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-052",
+      "status": "reformular",
+      "note": "Distinguir de 041.",
+      "before": {
+        "text": "¿Cuándo has notado que alguien estaba contigo de verdad, aunque no dijera mucho?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué puede hacer alguien para mostrar que está contigo sin interrumpir lo que cuentas?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-053",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué necesitas para hablar sin sentir que debes impresionar?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué necesitas para hablar sin sentir que debes impresionar?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-054",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cómo podríamos demostrar interés por nuestras vidas cotidianas?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo podríamos demostrar interés por nuestras vidas cotidianas?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-055",
+      "status": "reformular",
+      "note": "Reduce exposición.",
+      "before": {
+        "text": "¿Qué parte de tu historia quisieras compartir con más tranquilidad?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Hay alguna historia que te gustaría contar con más calma? No necesitas contarla ahora.",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "conexion-056",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué conversación te dejó una sensación de alivio?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación te dejó una sensación de alivio?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-057",
+      "status": "reformular",
+      "note": "Naturalidad.",
+      "before": {
+        "text": "¿Qué te permite celebrar el éxito ajeno sin compararte?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a alegrarte por un logro de alguien más sin compararlo con los tuyos?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "conexion-058",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cómo notas que una pregunta nace del interés y no del chisme?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo notas que una pregunta nace del interés y no del chisme?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-059",
+      "status": "reformular",
+      "note": "Concreta acción.",
+      "before": {
+        "text": "¿Qué hábito de escucha te gustaría practicar aquí?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué podríamos hacer durante esta partida para escucharnos mejor?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-060",
+      "status": "reformular",
+      "note": "Evitar género.",
+      "before": {
+        "text": "¿Cómo te gustaría ser recibido después de un día agotador?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "Después de un día agotador, ¿qué bienvenida te haría bien?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-061",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué señal te permite confiar en que alguien no minimizará tus sentimientos?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué señal te permite confiar en que alguien no minimizará tus sentimientos?",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "conexion-062",
+      "status": "reformular",
+      "note": "Aclara suposición.",
+      "before": {
+        "text": "¿Qué suposición sobre ti quisieras que cambiáramos por una pregunta?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que la gente te preguntara en lugar de darlo por hecho?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-063",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué emoción te gustaría entender mejor en los demás?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué emoción te gustaría entender mejor en los demás?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-064",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Cuando alguien se queda callado, ¿qué te ayuda a respetar su momento?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Cuando alguien se queda callado, ¿qué te ayuda a respetar su momento?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "conexion-065",
+      "status": "metadatos",
+      "note": "Señales cotidianas de afecto.",
+      "before": {
+        "text": "¿Qué detalle cotidiano te recuerda que alguien piensa en ti?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué detalle cotidiano te recuerda que alguien piensa en ti?",
+        "conceptCluster": "amor_vinculo"
+      }
+    },
+    {
+      "id": "conexion-066",
+      "status": "reformular",
+      "note": "Más claro, cotejo con amistad-013 pendiente.",
+      "before": {
+        "text": "Cuando cuentas algo que te preocupa, ¿qué diferencia notas entre recibir un consejo y que te escuchen primero?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "Cuando algo te preocupa, ¿prefieres que primero te escuchen o que te ayuden a pensar qué hacer?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-067",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué necesitas cuando te cuesta compartir una buena noticia?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué necesitas cuando te cuesta compartir una buena noticia?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "conexion-068",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué conversación te gustaría continuar otro día sin prisas?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación te gustaría continuar otro día sin prisas?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-069",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué descubrimiento reciente acerca de ti merece ser escuchado?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué descubrimiento reciente acerca de ti merece ser escuchado?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "conexion-070",
+      "status": "reformular",
+      "note": "Distinguir de 059.",
+      "before": {
+        "text": "¿Qué gesto sencillo nos ayudaría a escucharnos mejor hoy?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué detalle de una conversación te gustaría llevarte de esta partida?",
+        "conceptCluster": "cierre_reflexion"
+      }
+    },
+    {
+      "id": "vulnerabilidad-001",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cosa nueva te gustaría intentar aunque te dé pena ser principiante?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué cosa nueva te gustaría intentar aunque te dé pena ser principiante?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-002",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cualidad tuya estás aprendiendo a valorar?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué cualidad tuya estás aprendiendo a valorar?",
+        "conceptCluster": "valores_legado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-003",
+      "status": "metadatos",
+      "note": "Cambio de opinión y autoconocimiento, no gratitud.",
+      "before": {
+        "text": "¿Qué opinión cambiaste después de reconocer que te habías equivocado?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué opinión cambiaste después de reconocer que te habías equivocado?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-004",
+      "status": "reformular",
+      "note": "Menos clínica.",
+      "before": {
+        "text": "¿Qué tipo de incertidumbre te cuesta tolerar?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué tipo de situación te cuesta manejar cuando no sabes cómo va a terminar?",
+        "conceptCluster": "miedos_futuro"
+      }
+    },
+    {
+      "id": "vulnerabilidad-005",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué expectativa ajena te gustaría dejar de cargar?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué expectativa ajena te gustaría dejar de cargar?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-006",
+      "status": "metadatos",
+      "note": "Crecer no implica necesariamente familia.",
+      "before": {
+        "text": "¿Qué parte de crecer te tomó por sorpresa?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué parte de crecer te tomó por sorpresa?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-007",
+      "status": "metadatos",
+      "note": "Juicio ajeno, identidad.",
+      "before": {
+        "text": "¿Qué te gustaría hacer sin preocuparte tanto por el juicio ajeno?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué te gustaría hacer sin preocuparte tanto por el juicio ajeno?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-008",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué conversación te resulta difícil empezar aunque sepas que conviene tenerla?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación te resulta difícil empezar aunque sepas que conviene tenerla?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "vulnerabilidad-009",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Cuando tienes demasiadas cosas en la cabeza, ¿qué te ayuda a recuperar la calma?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Cuando tienes demasiadas cosas en la cabeza, ¿qué te ayuda a recuperar la calma?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-010",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué parte de tu personalidad suele malinterpretarse?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué parte de tu personalidad suele malinterpretarse?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-011",
+      "status": "metadatos",
+      "note": "Aprendizaje de etapa difícil.",
+      "before": {
+        "text": "¿Qué aprendiste de una etapa que no salió como esperabas?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué aprendiste de una etapa que no salió como esperabas?",
+        "conceptCluster": "dolor_adversidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-012",
+      "status": "metadatos",
+      "note": "Autocompasión, no conflicto interpersonal.",
+      "before": {
+        "text": "¿Qué cosas te gustaría perdonarte más fácilmente?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué cosas te gustaría perdonarte más fácilmente?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-013",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué logro tuyo minimizaste en lugar de celebrarlo?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué logro tuyo minimizaste en lugar de celebrarlo?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "vulnerabilidad-014",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué límites te ayudan a cuidar tu energía?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué límites te ayudan a cuidar tu energía?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "vulnerabilidad-015",
+      "status": "metadatos",
+      "note": "Reconocer desconocimiento.",
+      "before": {
+        "text": "¿Cuándo te cuesta reconocer que no sabes algo?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Cuándo te cuesta reconocer que no sabes algo?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-016",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Si alguna vez te exigiste demasiado, ¿qué te habría ayudado a bajar esa exigencia?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "Si alguna vez te exigiste demasiado, ¿qué te habría ayudado a bajar esa exigencia?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-017",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué necesidad has confundido alguna vez con una debilidad?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué necesidad has confundido alguna vez con una debilidad?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-018",
+      "status": "reformular",
+      "note": "Aclara metáfora.",
+      "before": {
+        "text": "¿Qué versión de ti ya no necesitas seguir defendiendo?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Hay alguna idea sobre quién eres que ya no sientes que debas defender?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-019",
+      "status": "reformular",
+      "note": "Evita asumir fingimiento.",
+      "before": {
+        "text": "¿Qué te gustaría dejar de fingir que no te importa?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Hay algo que te importa más de lo que sueles admitir? Comparte solo si quieres.",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-020",
+      "status": "reformular",
+      "note": "Evita género y gratitud incorrecta.",
+      "before": {
+        "text": "¿Qué te cuesta reconocer cuando te sientes herido?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "Cuando algo te duele emocionalmente, ¿qué te cuesta reconocer de lo que sientes?",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "vulnerabilidad-021",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué tipo de disculpa te permite recuperar confianza?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué tipo de disculpa te permite recuperar confianza?",
+        "conceptCluster": "conflictos_acuerdos"
+      }
+    },
+    {
+      "id": "vulnerabilidad-022",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué aprendiste acerca de pedir perdón sin justificarte?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué aprendiste acerca de pedir perdón sin justificarte?",
+        "conceptCluster": "conflictos_acuerdos"
+      }
+    },
+    {
+      "id": "vulnerabilidad-023",
+      "status": "reformular",
+      "note": "No presupone reconstrucción.",
+      "before": {
+        "text": "¿Qué parte de tu vida estás reconstruyendo con paciencia?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué aspecto de tu vida te gustaría cuidar con más paciencia en este momento?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-024",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te ayudaría a sentir seguridad al hablar de algo difícil?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayudaría a sentir seguridad al hablar de algo difícil?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-025",
+      "status": "metadatos",
+      "note": "Comprensión del comportamiento.",
+      "before": {
+        "text": "¿Qué comportamiento propio te gustaría comprender antes de intentar cambiarlo?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué comportamiento propio te gustaría comprender antes de intentar cambiarlo?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-026",
+      "status": "metadatos",
+      "note": "Decisión y autoconocimiento.",
+      "before": {
+        "text": "¿Qué te enseñó una decisión que nadie más entendió?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te enseñó una decisión que nadie más entendió?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-027",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué verdad sobre ti te ha costado aceptar, si te apetece compartirla?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué verdad sobre ti te ha costado aceptar, si te apetece compartirla?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-028",
+      "status": "reformular",
+      "note": "Evita despedida ambigua.",
+      "before": {
+        "text": "¿Qué has dejado atrás que todavía merece ser despedido con cariño?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "Si hay una etapa que dejaste atrás y quieres recordarla, ¿qué detalle bueno te gustaría conservar?",
+        "conceptCluster": "recuerdos_anecdotas"
+      }
+    },
+    {
+      "id": "vulnerabilidad-029",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué miedo te gustaría que no dirigiera tus decisiones?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué miedo te gustaría que no dirigiera tus decisiones?",
+        "conceptCluster": "miedos_futuro"
+      }
+    },
+    {
+      "id": "vulnerabilidad-030",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué pregunta difícil preferirías que te hicieran con delicadeza?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué pregunta difícil preferirías que te hicieran con delicadeza?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "vulnerabilidad-031",
+      "status": "reformular",
+      "note": "Evita vergüenza presupuesta.",
+      "before": {
+        "text": "¿Qué afición te da pena admitir que aún disfrutas?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Hay alguna afición que disfrutes aunque no suelas hablar de ella?",
+        "conceptCluster": "habilidades_aficiones"
+      }
+    },
+    {
+      "id": "vulnerabilidad-032",
+      "status": "metadatos",
+      "note": "Error cotidiano no infancia.",
+      "before": {
+        "text": "¿Qué error pequeño terminó enseñándote algo útil?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué error pequeño terminó enseñándote algo útil?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "vulnerabilidad-033",
+      "status": "metadatos",
+      "note": "Admiración de habilidades.",
+      "before": {
+        "text": "¿Qué talento ajeno admiras sin querer tenerlo tú?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué talento ajeno admiras sin querer tenerlo tú?",
+        "conceptCluster": "habilidades_aficiones"
+      }
+    },
+    {
+      "id": "vulnerabilidad-034",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te gustaría aprender sin exigirte perfección?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué te gustaría aprender sin exigirte perfección?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-035",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cumplido te resulta difícil aceptar?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué cumplido te resulta difícil aceptar?",
+        "conceptCluster": "gratitud"
+      }
+    },
+    {
+      "id": "vulnerabilidad-036",
+      "status": "reformular",
+      "note": "Naturalidad.",
+      "before": {
+        "text": "¿Qué límite cotidiano estás practicando poner?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué límite cotidiano estás aprendiendo a poner?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "vulnerabilidad-037",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué parte de tu rutina quieres proteger del estrés?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué parte de tu rutina quieres proteger del estrés?",
+        "conceptCluster": "tradiciones_rituales"
+      }
+    },
+    {
+      "id": "vulnerabilidad-038",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué situación antes te intimidaba y ahora manejas mejor?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué situación antes te intimidaba y ahora manejas mejor?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-039",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué decisión reciente te hizo sentir valiente?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué decisión reciente te hizo sentir valiente?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-040",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Cómo ha cambiado tu idea de lo que significa tener éxito?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Cómo ha cambiado tu idea de lo que significa tener éxito?",
+        "conceptCluster": "pequenas_victorias"
+      }
+    },
+    {
+      "id": "vulnerabilidad-041",
+      "status": "reformular",
+      "note": "Distinguir de expectativa futura 005.",
+      "before": {
+        "text": "¿Qué expectativa ajena has dejado de intentar cumplir?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué expectativa de otras personas has conseguido dejar de cumplir?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-042",
+      "status": "metadatos",
+      "note": "Expresión emocional.",
+      "before": {
+        "text": "¿Qué emoción te cuesta mostrar en compañía, si te apetece hablar de ella?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué emoción te cuesta mostrar en compañía, si te apetece hablar de ella?",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "vulnerabilidad-043",
+      "status": "reformular",
+      "note": "Aclara acción.",
+      "before": {
+        "text": "¿Qué te gustaría decir cuando necesitas descansar?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría pedir un descanso sin tener que justificarte?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "vulnerabilidad-044",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te ayuda a regresar a una conversación después de molestarte?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a regresar a una conversación después de molestarte?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-045",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué comparación quisieras dejar atrás?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué comparación quisieras dejar atrás?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-046",
+      "status": "metadatos",
+      "note": "Proyecto difícil y apoyo.",
+      "before": {
+        "text": "Si quieres, cuenta un proyecto que no salió bien. ¿Qué habría hecho más llevadero ese momento?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "Si quieres, cuenta un proyecto que no salió bien. ¿Qué habría hecho más llevadero ese momento?",
+        "conceptCluster": "dolor_adversidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-047",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Sin tener que contar un recuerdo difícil, ¿cómo te gustaría que alguien te escuchara si decidieras hablar de él?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "Sin tener que contar un recuerdo difícil, ¿cómo te gustaría que alguien te escuchara si decidieras hablar de él?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "vulnerabilidad-048",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿En qué situación te gustaría tratarte con más paciencia?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿En qué situación te gustaría tratarte con más paciencia?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-049",
+      "status": "metadatos",
+      "note": "Reconocer errores, no gratitud.",
+      "before": {
+        "text": "¿Qué te permite reconocer una equivocación sin sentir vergüenza?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué te permite reconocer una equivocación sin sentir vergüenza?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-050",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué límite te ayudó a cuidar una relación?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué límite te ayudó a cuidar una relación?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "vulnerabilidad-051",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué parte de pedir perdón te resulta más difícil?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué parte de pedir perdón te resulta más difícil?",
+        "conceptCluster": "conflictos_acuerdos"
+      }
+    },
+    {
+      "id": "vulnerabilidad-052",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué necesitas cuando una situación te recuerda una pérdida?",
+        "conceptCluster": "duelo_ausencias"
+      },
+      "after": {
+        "text": "¿Qué necesitas cuando una situación te recuerda una pérdida?",
+        "conceptCluster": "duelo_ausencias"
+      }
+    },
+    {
+      "id": "vulnerabilidad-053",
+      "status": "reformular",
+      "note": "Evita género y presuposición.",
+      "before": {
+        "text": "¿Qué has comprendido de una etapa en que no te sentías acompañado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Si te apetece hablar de ello, ¿qué has aprendido de una etapa en que necesitabas más compañía?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-054",
+      "status": "reformular",
+      "note": "Aclara sentido.",
+      "before": {
+        "text": "¿Qué te gustaría que la gente no confundiera con indiferencia?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué gesto tuyo podría parecer indiferencia aunque en realidad signifique otra cosa?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-055",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué responsabilidad te cuesta soltar?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué responsabilidad te cuesta soltar?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-056",
+      "status": "reformular",
+      "note": "Naturalidad.",
+      "before": {
+        "text": "¿Qué forma de apoyo no te ayuda aunque venga de buena intención?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué tipo de ayuda no te sirve aunque venga con buena intención?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-057",
+      "status": "metadatos",
+      "note": "Tolerancia a incertidumbre, no habilidad.",
+      "before": {
+        "text": "¿Hay algo que has aprendido a dejar abierto, aunque todavía no tengas una respuesta?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Hay algo que has aprendido a dejar abierto, aunque todavía no tengas una respuesta?",
+        "conceptCluster": "miedos_futuro"
+      }
+    },
+    {
+      "id": "vulnerabilidad-058",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te hace sentir a salvo al expresar desacuerdo?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir a salvo al expresar desacuerdo?",
+        "conceptCluster": "conflictos_acuerdos"
+      }
+    },
+    {
+      "id": "vulnerabilidad-059",
+      "status": "reformular",
+      "note": "Evita género.",
+      "before": {
+        "text": "¿Qué te ayudaría a ser menos duro contigo al recordar una decisión pasada?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayudaría a tratarte con más amabilidad al recordar una decisión pasada?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-060",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te gustaría recuperar de una versión anterior de ti?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué te gustaría recuperar de una versión anterior de ti?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-061",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué parte de tu historia ha cambiado la forma en que cuidas a los demás?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué parte de tu historia ha cambiado la forma en que cuidas a los demás?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-062",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué miedo has aprendido a nombrar con menos dificultad?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué miedo has aprendido a nombrar con menos dificultad?",
+        "conceptCluster": "miedos_futuro"
+      }
+    },
+    {
+      "id": "vulnerabilidad-063",
+      "status": "reformular",
+      "note": "Menos estigmatizante.",
+      "before": {
+        "text": "¿Qué necesitas escuchar cuando te sientes insuficiente?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué palabras te ayudan cuando sientes que no estás haciendo suficiente?",
+        "conceptCluster": "escucha_comunicacion"
+      }
+    },
+    {
+      "id": "vulnerabilidad-064",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué te gustaría que respetáramos cuando dices que no quieres hablar?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que respetáramos cuando dices que no quieres hablar?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "vulnerabilidad-065",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "En días tristes, ¿qué forma de cariño agradeces, si te apetece contarlo?",
+        "conceptCluster": "dolor_adversidad"
+      },
+      "after": {
+        "text": "En días tristes, ¿qué forma de cariño agradeces, si te apetece contarlo?",
+        "conceptCluster": "dolor_adversidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-066",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué cambio te costó aceptar pero ahora entiendes mejor?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué cambio te costó aceptar pero ahora entiendes mejor?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    },
+    {
+      "id": "vulnerabilidad-067",
+      "status": "metadatos",
+      "note": "Establecer límite, no preferencia.",
+      "before": {
+        "text": "¿Cómo te gustaría avisar que hay un tema del que prefieres no hablar?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría avisar que hay un tema del que prefieres no hablar?",
+        "conceptCluster": "consentimiento_limites"
+      }
+    },
+    {
+      "id": "vulnerabilidad-068",
+      "status": "reformular",
+      "note": "Evita género.",
+      "before": {
+        "text": "¿Qué emoción te gustaría dejar de juzgar en ti mismo?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué emoción te gustaría permitirte sentir sin juzgarte?",
+        "conceptCluster": "emociones"
+      }
+    },
+    {
+      "id": "vulnerabilidad-069",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "Cuando una etapa se siente larga o complicada, ¿qué apoyo podría hacerte bien?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Cuando una etapa se siente larga o complicada, ¿qué apoyo podría hacerte bien?",
+        "conceptCluster": "apoyo_cuidado"
+      }
+    },
+    {
+      "id": "vulnerabilidad-070",
+      "status": "conservar",
+      "note": "Leída individualmente; no se detectó cambio de redacción o cluster prioritario en esta pasada. Cotejo transversal y calibración de dimensiones pendientes.",
+      "before": {
+        "text": "¿Qué harías de otra manera si no sintieras que debes demostrar nada?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué harías de otra manera si no sintieras que debes demostrar nada?",
+        "conceptCluster": "autoimagen_identidad"
+      }
+    }
+  ]
+}
