@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-03",
+  "branch": "semantic-audit-20261203",
+  "method": "Static parsing of five runtime card source files. Normalized exact text; token Jaccard >= .72 with at least four content tokens; mechanical flags only. Special titles can intentionally repeat; scores are candidates not confirmed duplicates. Does not include closing strings or Atelier prompts or live runtime-generated cards, which need separate inventory.",
+  "inventory": [
+    {
+      "path": "cards.js",
+      "sha": "5804e212c46f48630e0c4a00f4ffa7e90a77435d",
+      "count": 1266,
+      "decks": 24
+    },
+    {
+      "path": "family.js",
+      "sha": "a905650ff8a716385dad89f505d11b853c170b4e",
+      "count": 344,
+      "decks": 11
+    },
+    {
+      "path": "special.js",
+      "sha": "3048c19c55c0c644d948f8a3fe6c2535e77d4af9",
+      "count": 111,
+      "decks": 3
+    },
+    {
+      "path": "midnight-expansion.js",
+      "sha": "5f08ee1aff31b332b94eeb6a3b7bafcee9953c30",
+      "count": 108,
+      "decks": 9
+    },
+    {
+      "path": "couple-zone.js",
+      "sha": "abd496acb0af994e63ff0c60fa39bcdb6bf042bd",
+      "count": 36,
+      "decks": 1
+    }
+  ],
+  "total": 1865,
+  "uniqueIds": 1865,
+  "decks": 46,
+  "exactGroups": [],
+  "duplicateIds": [],
+  "nearCandidates": [],
+  "flags": [
+    {
+      "id": "sp-general-choice-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-choice-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-choice-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-choice-04",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-choice-05",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-choice-06",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-choice-07",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-choice-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-choice-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-choice-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-choice-04",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-choice-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-choice-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-choice-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-choice-04",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-roulette-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-roulette-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-roulette-03",
+      "file": "special.js",
+      "flags": [
+        "long_text",
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-roulette-04",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-roulette-05",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-roulette-06",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-roulette-07",
+      "file": "special.js",
+      "flags": [
+        "long_text",
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-roulette-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-roulette-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-roulette-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-roulette-04",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-roulette-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-roulette-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-roulette-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-roulette-04",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-frequency-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-frequency-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-frequency-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-frequency-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-frequency-02",
+      "file": "special.js",
+      "flags": [
+        "long_text",
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-frequency-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-frequency-01",
+      "file": "special.js",
+      "flags": [
+        "long_text",
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-frequency-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-frequency-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-scene-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-scene-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-scene-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-scene-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-scene-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-scene-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-scene-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-scene-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-scene-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-guess-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-guess-02",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-general-guess-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-guess-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-guess-02",
+      "file": "special.js",
+      "flags": [
+        "long_text",
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-family-guess-03",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-guess-01",
+      "file": "special.js",
+      "flags": [
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-guess-02",
+      "file": "special.js",
+      "flags": [
+        "long_text",
+        "display_differs"
+      ]
+    },
+    {
+      "id": "sp-midnight-guess-03",
+      "file": "special.js",
+      "flags": [
+        "long_text",
+        "display_differs"
+      ]
+    }
+  ],
+  "byFlag": {
+    "display_differs": 57,
+    "long_text": 7
+  }
+}
