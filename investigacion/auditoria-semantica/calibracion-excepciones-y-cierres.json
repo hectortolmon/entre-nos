@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-03",
+  "rows": [
+    {
+      "id": "vulnerabilidad-027",
+      "before": {
+        "emotionalDepth": 4,
+        "personalExposure": 4,
+        "sensitivity": 4,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 5,
+        "personalExposure": 4,
+        "sensitivity": 4,
+        "playfulness": 1
+      },
+      "reason": "Exceptional sensitivity or depth: optional disclosure concerning loss, difficult self-acceptance or personally intimate preferences. Keep access fields unchanged."
+    },
+    {
+      "id": "vulnerabilidad-052",
+      "before": {
+        "emotionalDepth": 4,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 4,
+        "personalExposure": 3,
+        "sensitivity": 5,
+        "playfulness": 1
+      },
+      "reason": "Exceptional sensitivity or depth: optional disclosure concerning loss, difficult self-acceptance or personally intimate preferences. Keep access fields unchanged."
+    },
+    {
+      "id": "recuerdos-063",
+      "before": {
+        "emotionalDepth": 4,
+        "personalExposure": 3,
+        "sensitivity": 3,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 4,
+        "personalExposure": 4,
+        "sensitivity": 5,
+        "playfulness": 1
+      },
+      "reason": "Exceptional sensitivity or depth: optional disclosure concerning loss, difficult self-acceptance or personally intimate preferences. Keep access fields unchanged."
+    },
+    {
+      "id": "puertacerrada-022",
+      "before": {
+        "emotionalDepth": 4,
+        "personalExposure": 4,
+        "sensitivity": 4,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 4,
+        "personalExposure": 4,
+        "sensitivity": 5,
+        "playfulness": 1
+      },
+      "reason": "Exceptional sensitivity or depth: optional disclosure concerning loss, difficult self-acceptance or personally intimate preferences. Keep access fields unchanged."
+    },
+    {
+      "id": "pareja-zone-005",
+      "before": {
+        "emotionalDepth": 4,
+        "personalExposure": 4,
+        "sensitivity": 4,
+        "playfulness": 1
+      },
+      "after": {
+        "emotionalDepth": 4,
+        "personalExposure": 4,
+        "sensitivity": 5,
+        "playfulness": 1
+      },
+      "reason": "Exceptional sensitivity or depth: optional disclosure concerning loss, difficult self-acceptance or personally intimate preferences. Keep access fields unchanged."
+    },
+    {
+      "id": "littleClosing-1",
+      "before": null,
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 2
+      },
+      "reason": "Optional low-demand early-years closing."
+    },
+    {
+      "id": "littleClosing-2",
+      "before": null,
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 3
+      },
+      "reason": "Optional low-demand early-years closing."
+    },
+    {
+      "id": "littleClosing-3",
+      "before": null,
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 2
+      },
+      "reason": "Optional low-demand early-years closing."
+    },
+    {
+      "id": "littleClosing-4",
+      "before": null,
+      "after": {
+        "emotionalDepth": 1,
+        "personalExposure": 1,
+        "sensitivity": 1,
+        "playfulness": 2
+      },
+      "reason": "Optional low-demand early-years closing."
+    }
+  ]
+}
