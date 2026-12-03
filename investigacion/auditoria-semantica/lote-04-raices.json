@@ -1,0 +1,4547 @@
+{
+  "date": "2026-12-03",
+  "scope": "344 RAÍCES; lectura editorial de texto y cluster, no validación de edades, bandas o dimensiones",
+  "sourceBlob": "a905650ff8a716385dad89f505d11b853c170b4e",
+  "decks": {
+    "fam-imaginacion": {
+      "total": 44,
+      "conservar": 28,
+      "reformular": 16,
+      "metadatos": 0
+    },
+    "fam-raices": {
+      "total": 30,
+      "conservar": 20,
+      "reformular": 7,
+      "metadatos": 3
+    },
+    "fam-infancia": {
+      "total": 30,
+      "conservar": 22,
+      "reformular": 6,
+      "metadatos": 2
+    },
+    "fam-album": {
+      "total": 30,
+      "conservar": 22,
+      "reformular": 6,
+      "metadatos": 2
+    },
+    "fam-generaciones": {
+      "total": 30,
+      "conservar": 22,
+      "reformular": 3,
+      "metadatos": 5
+    },
+    "fam-sostiene": {
+      "total": 30,
+      "conservar": 20,
+      "reformular": 9,
+      "metadatos": 1
+    },
+    "fam-sentimos": {
+      "total": 30,
+      "conservar": 21,
+      "reformular": 9,
+      "metadatos": 0
+    },
+    "fam-risas": {
+      "total": 30,
+      "conservar": 19,
+      "reformular": 2,
+      "metadatos": 9
+    },
+    "fam-querernos": {
+      "total": 30,
+      "conservar": 19,
+      "reformular": 6,
+      "metadatos": 5
+    },
+    "fam-diferente": {
+      "total": 30,
+      "conservar": 20,
+      "reformular": 5,
+      "metadatos": 5
+    },
+    "fam-legado": {
+      "total": 30,
+      "conservar": 20,
+      "reformular": 6,
+      "metadatos": 4
+    }
+  },
+  "cards": [
+    {
+      "id": "fam-imaginacion-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿De qué color sería tu planeta?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿De qué color sería tu planeta?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué nombre le pondrías a una nube?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Qué nombre le pondrías a una nube?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué animal viviría en un castillo de gelatina?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Qué animal viviría en un castillo de gelatina?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿A dónde viajaría una caja con alas?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿A dónde viajaría una caja con alas?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué guardarías en un bolsillo mágico?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Qué guardarías en un bolsillo mágico?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diría una estrella si pudiera hablar?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Qué diría una estrella si pudiera hablar?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo sería una casa para una mariquita?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Cómo sería una casa para una mariquita?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué haría un dinosaurio en la luna?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Qué haría un dinosaurio en la luna?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-009",
+      "status": "reformular",
+      "before": {
+        "text": "Dibuja un monstruo que haga reír.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Imagina un monstruo que haga reír. Puedes dibujarlo en el aire o describirlo.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-010",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una flor con tres colores.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Inventa una flor con tres colores.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-011",
+      "status": "conservar",
+      "before": {
+        "text": "Dibuja en el aire una fruta gigante.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Dibuja en el aire una fruta gigante.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-012",
+      "status": "reformular",
+      "before": {
+        "text": "Haz un dibujo con solo tres círculos.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Imagina un dibujo hecho con solo tres círculos. ¿Qué sería?",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-013",
+      "status": "conservar",
+      "before": {
+        "text": "Imagina un árbol de caramelos. ¿Cómo se ve?",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Imagina un árbol de caramelos. ¿Cómo se ve?",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-014",
+      "status": "reformular",
+      "before": {
+        "text": "Dibuja un sombrero para un gato.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Inventa un sombrero para un gato. Puedes describirlo o dibujarlo en el aire.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-015",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa un juguete hecho de nubes.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Inventa un juguete hecho de nubes.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-016",
+      "status": "reformular",
+      "before": {
+        "text": "Haz una cara feliz con tus manos.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Imagina una cara feliz. Puedes hacerla con tus manos o describirla.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-017",
+      "status": "reformular",
+      "before": {
+        "text": "Haz el sonido de un tren dormido.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "¿Cómo sonaría un tren dormido? Puedes imitarlo o contarlo.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-018",
+      "status": "reformular",
+      "before": {
+        "text": "Camina como un pingüino contento.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "¿Cómo caminaría un pingüino contento? Puedes mostrarlo o describirlo.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-019",
+      "status": "reformular",
+      "before": {
+        "text": "Imita una mariposa que busca flores.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "Imagina una mariposa que busca flores. Puedes mostrar cómo vuela o contarlo.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-020",
+      "status": "reformular",
+      "before": {
+        "text": "Inventa un saludo con tus manos.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "Inventa un saludo. Puedes hacerlo con las manos o describirlo.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-021",
+      "status": "reformular",
+      "before": {
+        "text": "Haz una voz para un ratón gigante.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "¿Cómo hablaría un ratón gigante? Puedes imitar su voz o inventar sus palabras.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-022",
+      "status": "reformular",
+      "before": {
+        "text": "Finge que soplas una burbuja enorme.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "Imagina una burbuja enorme. ¿Qué habría dentro?",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-023",
+      "status": "reformular",
+      "before": {
+        "text": "Mueve tus brazos como un árbol con viento.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "¿Cómo se movería un árbol con viento? Puedes mostrarlo o describirlo.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-024",
+      "status": "reformular",
+      "before": {
+        "text": "Haz el ruido de una lluvia de estrellas.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "¿Cómo sonaría una lluvia de estrellas? Puedes hacer el ruido o contarlo.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-025",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué rima con gato?",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Inventa una palabra que suene como «gato». ¡Puede ser una palabra que no exista!",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-026",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa un nombre para un dragón amable.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Inventa un nombre para un dragón amable.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-027",
+      "status": "conservar",
+      "before": {
+        "text": "Completa: una tortuga encontró una...",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Completa: una tortuga encontró una...",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra te hace reír?",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "¿Qué palabra te hace reír?",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-029",
+      "status": "conservar",
+      "before": {
+        "text": "Cuenta una historia con un sol y una rana.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Cuenta una historia con un sol y una rana.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué compraría un oso en una tienda?",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "¿Qué compraría un oso en una tienda?",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-031",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una palabra para un abrazo de oso.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Inventa una palabra para un abrazo de oso.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-032",
+      "status": "conservar",
+      "before": {
+        "text": "Completa: el pez salió a pasear y...",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Completa: el pez salió a pasear y...",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gusta del lugar donde vives? Quien quiera puede contar algo del lugar donde vivía a tu edad.",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué te gusta del lugar donde vives? Quien quiera puede contar algo del lugar donde vivía a tu edad.",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué juego conocían las personas mayores de la familia cuando eran niñas?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué juego conocían las personas mayores de la familia cuando eran niñas?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué comida te gustaría aprender a preparar con alguien querido?",
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Qué comida te gustaría aprender a preparar con alguien querido?",
+        "conceptCluster": "comida_gustos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué nombre o apodo tiene una historia bonita en tu familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué nombre o apodo tiene una historia bonita en tu familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo imaginas que era la escuela antes? Quien la recuerde puede contar cómo era.",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Cómo imaginas que era la escuela antes? Quien la recuerde puede contar cómo era.",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué objeto antiguo guarda una historia que podemos contar?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué objeto antiguo guarda una historia que podemos contar?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-007",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué canción se escucha en tu casa? Alguien mayor puede compartir una de su infancia.",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué canción se escucha en tu casa? Alguien mayor puede compartir una de su infancia.",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué animal recuerdas de tu infancia?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué animal recuerdas de tu infancia?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cosa de la vida diaria se hacía de otra manera antes de que nacieras?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué cosa de la vida diaria se hacía de otra manera antes de que nacieras?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué lugar de nuestra historia familiar te gustaría conocer?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué lugar de nuestra historia familiar te gustaría conocer?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia de la infancia de una persona mayor te sorprendió al conocerla?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué historia de la infancia de una persona mayor te sorprendió al conocerla?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué costumbre de tu infancia ya casi nadie practica?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué costumbre de tu infancia ya casi nadie practica?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-013",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué diferencias hay entre cómo aprendían antes y cómo aprendemos hoy?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué diferencias hay entre cómo aprendían antes y cómo aprendemos hoy?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia de una mudanza o de un viaje familiar quieres compartir?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué historia de una mudanza o de un viaje familiar quieres compartir?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué parte de la historia de tu familia conociste recientemente?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué parte de la historia de tu familia conociste recientemente?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-016",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué palabra o expresión heredaste de alguien cercano?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué palabra o expresión heredaste de alguien cercano?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-017",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué historia familiar conoces gracias a alguien que decidió contártela?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Quién te contó una historia familiar que te gustó escuchar?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué objeto describe mejor la época en la que creciste?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué objeto describe mejor la época en la que creciste?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué experiencia de otra generación te gustaría entender mejor?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué experiencia de otra generación te gustaría entender mejor?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pregunta harías a una persona de tu familia sobre el lugar donde creció?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué pregunta harías a una persona de tu familia sobre el lugar donde creció?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-021",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué relato de nuestra historia familiar ha influido en cómo te entiendes a ti mismo?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué historia de tu familia te ayudó a entender algo sobre ti?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-022",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué versión de una historia conociste de adulto y cambió tu perspectiva?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué versión de una historia conociste más adelante y te hizo pensar distinto?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tradición familiar tiene un origen que apenas conocemos?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué tradición familiar tiene un origen que apenas conocemos?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué decisiones de una generación anterior cambiaron el rumbo de la familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué decisiones de una generación anterior cambiaron el rumbo de la familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-025",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué valores has heredado y cuáles has elegido por ti mismo?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué valores aprendiste de tu familia y cuáles has elegido por tu cuenta?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-026",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué historias de quienes cuidaron de ti deberían quedar registradas?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Si quienes las cuentan están de acuerdo, ¿qué historias de las personas que te cuidaron te gustaría conservar?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-027",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué aspecto de nuestro origen merece ser comprendido sin juzgarlo desde el presente?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué costumbre de otra época de tu familia te gustaría entender mejor?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia de migración, trabajo o estudio podemos conservar si alguien desea compartirla?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué historia de migración, trabajo o estudio podemos conservar si alguien desea compartirla?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-raices-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué voces de nuestra historia familiar han recibido menos espacio?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Hay alguna persona de tu historia familiar cuyas historias te gustaría escuchar más?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-raices-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué relato de nuestra familia te gustaría transmitir con tus propias palabras?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué relato de nuestra familia te gustaría transmitir con tus propias palabras?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Con qué juguete te gusta o te gustaba jugar una y otra vez?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Con qué juguete te gusta o te gustaba jugar una y otra vez?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué escondite imaginario construirías con cobijas?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué escondite imaginario construirías con cobijas?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-003",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué merienda te gusta o te gustaba mucho de pequeño?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué merienda disfrutas ahora o disfrutabas durante tu infancia?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-infancia-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué juego de patio te gustaría enseñar a los demás?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué juego de patio te gustaría enseñar a los demás?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué dibujo hiciste alguna vez que te dio orgullo?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué dibujo hiciste alguna vez que te dio orgullo?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cuento te gusta escuchar o contar antes de dormir?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué cuento te gusta escuchar o contar antes de dormir?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué es lo más divertido de un día sin clases?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué es lo más divertido de un día sin clases?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Tienes o recuerdas una prenda que te encantaba usar?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Tienes o recuerdas una prenda que te encantaba usar?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué animal te divierte imitar?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué animal te divierte imitar?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué día de juegos recuerdas con una gran sonrisa?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué día de juegos recuerdas con una gran sonrisa?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-011",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué idea curiosa tenías antes y después descubriste que era diferente?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué creías que era cierto cuando eras más joven y después descubriste que no era así?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-infancia-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué afición de tu infancia recuperaste o te gustaría recuperar?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué afición de tu infancia recuperaste o te gustaría recuperar?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-013",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué recuerdo de tu primer día en una escuela te resulta curioso?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué recuerdo curioso tienes de tus primeros días de clases, si quieres compartirlo?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-infancia-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué actividad te hacía sentir que podías hacer cosas por tu cuenta?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué actividad te hacía sentir que podías hacer cosas por tu cuenta?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué persona te ayudó a descubrir un talento?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué persona te ayudó a descubrir un talento?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué aventura imaginaria inventabas con tus amistades?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué aventura imaginaria inventabas con tus amistades?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-017",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué pequeña responsabilidad disfrutabas asumir cuando crecías?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué pequeña responsabilidad disfrutabas asumir cuando crecías?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-infancia-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momento te hizo sentir que estabas aprendiendo algo importante?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué momento te hizo sentir que estabas aprendiendo algo importante?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cosa te parecía enorme antes y ahora te parece pequeña?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué cosa te parecía enorme antes y ahora te parece pequeña?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué recuerdo de una tarde en casa te gustaría contar a alguien de otra edad?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué recuerdo de una tarde en casa te gustaría contar a alguien de otra edad?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-021",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué aprendiste sobre el cariño a través de los juegos de tu infancia?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué gesto de cariño recuerdas de tus momentos de juego?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-infancia-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué aspecto de tu niñez comprendes de otra manera ahora?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué aspecto de tu niñez comprendes de otra manera ahora?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-023",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te hubiera gustado que un adulto reconociera de ti cuando eras pequeño?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "Si quieres, ¿qué te habría gustado que una persona adulta notara de ti durante tu infancia?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-infancia-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué actividad de tu infancia te recuerda lo que disfrutas sin necesidad de competir?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué actividad de tu infancia te recuerda lo que disfrutas sin necesidad de competir?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-025",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué expectativa sobre crecer resultó muy distinta de la realidad?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué expectativa sobre crecer resultó muy distinta de la realidad?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-infancia-026",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué recuerdo de haber aprendido algo difícil te inspira hoy?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué recuerdo de haber aprendido algo difícil te inspira hoy?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momentos de tu niñez te enseñaron a valorar la compañía?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué momentos de tu niñez te enseñaron a valorar la compañía?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué parte de tu manera de jugar sigue presente en tu vida adulta?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué parte de tu manera de jugar sigue presente en tu vida adulta?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-infancia-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué permiso te darías hoy para disfrutar como cuando eras pequeño?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué actividad divertida de tu infancia te gustaría volver a hacer sin preocuparte por hacerlo bien?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-infancia-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué experiencia bonita de tu infancia quisieras compartir con las nuevas generaciones?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué experiencia bonita de tu infancia quisieras compartir con las nuevas generaciones?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué día familiar recuerdas por la comida que compartimos?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué día familiar recuerdas por la comida que compartimos?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué paseo te gustaría recordar con un dibujo?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué paseo te gustaría recordar con un dibujo?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momento guardarías en una foto imaginaria?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué momento guardarías en una foto imaginaria?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué sonido te recuerda un día divertido en casa?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué sonido te recuerda un día divertido en casa?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué juego compartido merece una medalla imaginaria?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué juego compartido merece una medalla imaginaria?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cumpleaños recuerdas por un detalle bonito?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué cumpleaños recuerdas por un detalle bonito?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué olor te recuerda una visita agradable?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué olor te recuerda una visita agradable?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué mascota o animal aparece en un recuerdo divertido?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué mascota o animal aparece en un recuerdo divertido?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué paisaje recuerdas de un paseo con alguien querido?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué paisaje recuerdas de un paseo con alguien querido?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué día común terminó siendo muy especial?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué día común terminó siendo muy especial?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Hay un momento que tú recuerdes de manera distinta a otra persona?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Hay un momento que tú recuerdes de manera distinta a otra persona?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué recuerdo te gusta contar aunque ya lo hayan escuchado?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué recuerdo te gusta contar aunque ya lo hayan escuchado?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-013",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué detalle de un encuentro familiar parecía pequeño pero se quedó contigo?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué detalle de un encuentro familiar parecía pequeño pero se quedó contigo?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-album-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué celebración recuerdas por las personas y no por los regalos?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué celebración recuerdas por las personas y no por los regalos?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-015",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué recuerdo te gustaría reconstruir escuchando las versiones de los demás?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué recuerdo compartido te gustaría escuchar desde el punto de vista de otra persona?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-album-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conversación te gustaría guardar como si fuera una fotografía?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué conversación te gustaría guardar como si fuera una fotografía?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué escena cotidiana te recuerda una etapa que disfrutaste?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué escena cotidiana te recuerda una etapa que disfrutaste?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué viaje recuerdas por una sorpresa agradable?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué viaje recuerdas por una sorpresa agradable?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-019",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué momento te hizo sentir incluido en un plan familiar?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué momento te hizo sentir parte de un plan familiar?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-album-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia de alguien querido te gustaría escuchar otra vez?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué historia de alguien querido te gustaría escuchar otra vez?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué recuerdo familiar ha adquirido un significado distinto con los años?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué recuerdo familiar ha adquirido un significado distinto con los años?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué escena de un hogar anterior conservas con especial cariño?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué escena de un hogar anterior conservas con especial cariño?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué recuerdo de alguien ausente quisieras compartir hoy, si te apetece?",
+        "conceptCluster": "duelo_ausencias"
+      },
+      "after": {
+        "text": "¿Qué recuerdo de alguien ausente quisieras compartir hoy, si te apetece?",
+        "conceptCluster": "duelo_ausencias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-024",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Hay algún detalle bonito de una etapa pasada que quieras recordar, sin necesidad de hablar de lo difícil?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Hay algún detalle bonito de una etapa pasada que quieras recordar, sin necesidad de hablar de lo difícil?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-album-025",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué historia familiar te gustaría contar sin convertirla en una competencia de versiones?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué historia familiar sería interesante escuchar en dos versiones, sin buscar quién tiene razón?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-album-026",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué día difícil recuerdas por una muestra de cuidado que recibiste?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Si te apetece, ¿qué gesto de cuidado recuerdas de un día difícil?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-album-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué instante te gustaría rescatar de una etapa que pasó muy rápido?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué instante te gustaría rescatar de una etapa que pasó muy rápido?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-album-028",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué recuerdo eliges conservar sin necesidad de revivir todo lo ocurrido?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué detalle bonito de una historia prefieres conservar sin contar todo lo que ocurrió?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-album-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué momento de encuentro familiar te enseñó algo sobre pertenecer?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué momento familiar te hizo sentir que había un lugar para ti?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-album-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia de hoy merece su lugar en nuestro álbum invisible?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué historia de hoy merece su lugar en nuestro álbum invisible?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué juego de hoy enseñarías a alguien mayor?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué juego de hoy enseñarías a alguien mayor?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué juego antiguo quieres que te enseñen?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué juego antiguo quieres que te enseñen?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué música elegirían personas de edades diferentes para bailar juntas?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué música elegirían personas de edades diferentes para bailar juntas?",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué invento de hoy sorprendería a alguien de hace muchos años?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué invento de hoy sorprendería a alguien de hace muchos años?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué receta aprenderías de otra generación?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué receta aprenderías de otra generación?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra de otra época te causa curiosidad?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué palabra de otra época te causa curiosidad?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-007",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué actividad podrían disfrutar juntos niños y mayores?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué actividad podrían disfrutar juntos niños y mayores?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-generaciones-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia de otra época te gustaría escuchar?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué historia de otra época te gustaría escuchar?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-009",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué objeto moderno le explicarías a alguien con un dibujo?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué objeto moderno le explicarías a alguien con un dibujo?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-generaciones-010",
+      "status": "conservar",
+      "before": {
+        "text": "Enseñen, si quieren, una palabra, un juego o un truco sencillo que otra persona no conozca.",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "Enseñen, si quieren, una palabra, un juego o un truco sencillo que otra persona no conozca.",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-011",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia entre generaciones te parece interesante en lugar de molesta?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué costumbre distinta entre personas de diferentes edades te da curiosidad?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-generaciones-012",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué costumbre de la juventud actual quisieras explicar sin que la juzguen?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué costumbre de la gente joven te gustaría explicar a alguien de otra edad?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-generaciones-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué oficio de otra época te gustaría ver en acción?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué oficio de otra época te gustaría ver en acción?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tecnología cambió la vida cotidiana de alguien de la familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué tecnología cambió la vida cotidiana de alguien de la familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué consejo de otra generación te ha resultado útil?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué consejo de otra generación te ha resultado útil?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿De qué te gustaría platicar con alguien de otra edad sin que nadie tenga que ganar la discusión?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿De qué te gustaría platicar con alguien de otra edad sin que nadie tenga que ganar la discusión?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra tiene un significado diferente para personas de distintas generaciones?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué palabra tiene un significado diferente para personas de distintas generaciones?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-018",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué actividad te ayuda a entender cómo era la vida de alguien antes?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué actividad te ayuda a entender cómo era la vida de alguien antes?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-generaciones-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué suposición sobre tu generación te gustaría corregir?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué suposición sobre tu generación te gustaría corregir?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cambio social de otra época te provoca curiosidad?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué cambio social de otra época te provoca curiosidad?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ideas sobre educación cambiaron de una generación a otra en tu familia?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué ideas sobre educación cambiaron de una generación a otra en tu familia?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué norma de otra época puedes entender sin necesariamente compartirla?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué norma de otra época puedes entender sin necesariamente compartirla?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos conversar cuando dos generaciones ven las cosas de manera diferente?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Cómo podemos conversar cuando dos generaciones ven las cosas de manera diferente?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-024",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué aprendizaje de generaciones jóvenes te ha permitido cambiar de opinión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué aprendizaje de generaciones jóvenes te ha permitido cambiar de opinión?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-generaciones-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué oportunidades que antes no existían merecen reconocerse hoy?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué oportunidades que antes no existían merecen reconocerse hoy?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-026",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué prejuicio generacional quisieras sustituir por una conversación?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué idea que suele repetirse sobre una generación te gustaría conversar con alguien de esa edad?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-generaciones-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conocimiento de una generación mayor podría perderse si no lo compartimos?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué conocimiento de una generación mayor podría perderse si no lo compartimos?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-028",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué significa respetar a alguien mayor sin renunciar a tus propias decisiones?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué significa respetar a alguien mayor sin renunciar a tus propias decisiones?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-generaciones-029",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué descubrimiento te gustaría hacer de un adulto al conocer su historia de juventud?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué descubrimiento te gustaría hacer de un adulto al conocer su historia de juventud?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-generaciones-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué acuerdo podría acercar a personas que crecieron en épocas muy diferentes?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué acuerdo podría acercar a personas que crecieron en épocas muy diferentes?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Quién te enseñó a hacer algo que al principio parecía difícil?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Quién te enseñó a hacer algo que al principio parecía difícil?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te ayuda cuando una tarea no sale a la primera?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayuda cuando una tarea no sale a la primera?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-003",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué pequeño gesto te anima cuando estás cansado?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué pequeño gesto te anima cuando tienes cansancio?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué equipo familiar inventarías para resolver un problema sencillo?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué equipo familiar inventarías para resolver un problema sencillo?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-005",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué actividad haces para sentirte tranquilo cuando un plan cambia?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué actividad te ayuda a recuperar la calma cuando cambia un plan?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo te gusta que te ayuden cuando no encuentras algo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Cómo te gusta que te ayuden cuando no encuentras algo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-007",
+      "status": "metadatos",
+      "before": {
+        "text": "Cuando un dibujo o una construcción no sale como querías, ¿qué te gustaría intentar después?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "Cuando un dibujo o una construcción no sale como querías, ¿qué te gustaría intentar después?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase amable te gusta escuchar cuando intentas algo nuevo?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué frase amable te gusta escuchar cuando intentas algo nuevo?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué podemos hacer juntos cuando un paseo se cancela?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué podemos hacer juntos cuando un paseo se cancela?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cualidad tiene alguien de aquí que ayuda al grupo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué cualidad tiene alguien de aquí que ayuda al grupo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué apoyo prefieres cuando tienes una semana complicada?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué apoyo prefieres cuando tienes una semana complicada?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cambio de planes terminó abriendo una posibilidad bonita?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué cambio de planes terminó abriendo una posibilidad bonita?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué habilidad de tu familia resulta útil cuando aparece un imprevisto?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué habilidad de tu familia resulta útil cuando aparece un imprevisto?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-014",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto demuestra que puedes pedir ayuda sin sentirte una carga?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué puede hacer alguien para que te resulte fácil pedir ayuda?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué has aprendido de un error que pudiste corregir?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Qué has aprendido de un error que pudiste corregir?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te ayuda a recuperar el ánimo después de un mal resultado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a recuperar el ánimo después de un mal resultado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos dividir tareas para que nadie tenga que hacer todo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Cómo podemos dividir tareas para que nadie tenga que hacer todo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-018",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué persona fuera de la familia forma parte de tu red de apoyo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿A quién fuera de tu familia podrías pedir ayuda si la necesitaras?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pequeño logro merece reconocerse después de un esfuerzo difícil?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué pequeño logro merece reconocerse después de un esfuerzo difícil?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-020",
+      "status": "conservar",
+      "before": {
+        "text": "Cuando estás pasando por un cambio importante, ¿qué compañía te hace bien?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Cuando estás pasando por un cambio importante, ¿qué compañía te hace bien?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-021",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué ayuda concreta podrías agradecer cuando tu vida cambia mucho?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué ayuda concreta te gustaría recibir durante un cambio importante?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-022",
+      "status": "conservar",
+      "before": {
+        "text": "Si deseas hablar de una etapa difícil, ¿qué apoyo te habría hecho bien entonces?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Si deseas hablar de una etapa difícil, ¿qué apoyo te habría hecho bien entonces?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos reconocer el esfuerzo de quien suele cuidar a otras personas?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Cómo podemos reconocer el esfuerzo de quien suele cuidar a otras personas?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-024",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia encuentras entre ayudar y asumir responsabilidades ajenas?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre ayudar a alguien y hacer por esa persona todo lo que le toca?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-025",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué apoyo práctico te habría facilitado atravesar una época complicada?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Si quieres recordarlo, ¿qué ayuda práctica te habría servido en una etapa complicada?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-026",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto de cuidado has visto cuando alguien necesitaba ayuda?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué gesto de cuidado has visto cuando alguien necesitaba ayuda?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-027",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo podríamos repartir mejor el cuidado sin darlo por sentado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué tarea de cuidado podríamos repartir de una manera más justa?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cambio merece celebrarse aunque todavía haya asuntos pendientes?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué cambio merece celebrarse aunque todavía haya asuntos pendientes?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sostiene-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué personas o lugares fuera de la familia les han brindado apoyo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué lugar o persona fuera de la familia les ha hecho sentir que podían contar con ayuda?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sostiene-030",
+      "status": "conservar",
+      "before": {
+        "text": "Cuando las cosas se ponen difíciles, ¿qué te ayuda a mirar hacia adelante con esperanza?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Cuando las cosas se ponen difíciles, ¿qué te ayuda a mirar hacia adelante con esperanza?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué color elegirías para explicar cómo te sientes hoy?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué color elegirías para explicar cómo te sientes hoy?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cosa te hizo sonreír esta mañana?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué cosa te hizo sonreír esta mañana?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-003",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué haces cuando estás nervioso antes de intentar algo nuevo?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué haces cuando sientes nervios antes de intentar algo nuevo?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué lugar te ayuda a descansar?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué lugar te ayuda a descansar?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué música pondrías cuando tienes mucha energía?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué música pondrías cuando tienes mucha energía?",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gusta hacer cuando necesitas un rato tranquilo?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué te gusta hacer cuando necesitas un rato tranquilo?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos saber que quieres compañía?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Cómo podemos saber que quieres compañía?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra usarías para contar una sorpresa bonita?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué palabra usarías para contar una sorpresa bonita?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te ayuda cuando un juego no sale como querías?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayuda cuando un juego no sale como querías?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-010",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto te gusta recibir cuando estás contento?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué gesto te gusta recibir cuando sientes alegría?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué emoción te resulta más fácil explicar?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué emoción te resulta más fácil explicar?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-012",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia notas entre estar cansado y estar molesto?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Cómo notas la diferencia entre el cansancio y el enojo?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase te ayuda cuando no encuentras palabras para lo que sientes?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué frase te ayuda cuando no encuentras palabras para lo que sientes?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría que alguien preguntara antes de ofrecerte un consejo?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que alguien preguntara antes de ofrecerte un consejo?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos mostrarte que te escuchamos aunque pensemos distinto?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo podemos mostrarte que te escuchamos aunque pensemos distinto?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué necesitas cuando prefieres unos minutos de tranquilidad?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué necesitas cuando prefieres unos minutos de tranquilidad?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-017",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué hace que una felicitación se sienta genuina?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué hace que una felicitación se sienta sincera?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo notas en tu cuerpo que necesitas descansar?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Cómo notas en tu cuerpo que necesitas descansar?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-019",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te ayuda a compartir una preocupación sin sentirte observado?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a contar una preocupación sin sentir que todas las miradas están sobre ti?",
+        "conceptCluster": "miedos_futuro"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué podemos hacer para celebrar una buena noticia a tu manera?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué podemos hacer para celebrar una buena noticia a tu manera?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué aprendiste sobre expresar emociones al crecer?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué aprendiste sobre expresar emociones al crecer?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué sentimiento has aprendido a nombrar con mayor precisión?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué sentimiento has aprendido a nombrar con mayor precisión?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-023",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia hay entre comprender una emoción y estar de acuerdo con una decisión?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Cómo podrías comprender que alguien está molesto aunque no estés de acuerdo con lo que decidió?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-024",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo te gustaría que acompañáramos tu tristeza sin intentar resolverla inmediatamente?",
+        "conceptCluster": "dolor_adversidad"
+      },
+      "after": {
+        "text": "Cuando sientes tristeza, ¿qué compañía te gustaría recibir sin que intenten resolver todo de inmediato?",
+        "conceptCluster": "dolor_adversidad"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué respuesta familiar te ayuda a hablar de una preocupación con calma?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué respuesta familiar te ayuda a hablar de una preocupación con calma?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-026",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué mensaje sobre las emociones te gustaría transmitir de manera diferente?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué mensaje sobre las emociones te gustaría transmitir de manera diferente?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-027",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te permite poner un límite cuando estás emocionalmente agotado?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría pedir un descanso cuando tienes demasiadas emociones a la vez?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué emoción te gustaría reconocer sin juzgarte por sentirla?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué emoción te gustaría reconocer sin juzgarte por sentirla?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-sentimos-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué ejemplo de autocuidado quisieras ofrecer a alguien más joven?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Qué ejemplo de cómo cuidarte te gustaría compartir con alguien de otra edad?",
+        "conceptCluster": "emociones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-sentimos-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos ofrecer apoyo sin exigir que la otra persona explique lo que siente?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Cómo podemos ofrecer apoyo sin exigir que la otra persona explique lo que siente?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra inventada usaría nuestra familia para decir hola?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué palabra inventada usaría nuestra familia para decir hola?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-002",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué voz haría un gato si pudiera organizar la cena?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué voz haría un gato si pudiera organizar la cena?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ocurrencia recuerdas de una visita familiar?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué ocurrencia recuerdas de una visita familiar?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-004",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué comida quedaría graciosa con un nombre elegante?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué comida quedaría graciosa con un nombre elegante?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué baile inventarías para celebrar que terminamos de ordenar?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué baile inventarías para celebrar que terminamos de ordenar?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-006",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué animal sería un excelente compañero para un juego familiar?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué animal sería un excelente compañero para un juego familiar?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-007",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué sombrero divertido diseñarías para una reunión?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué sombrero divertido diseñarías para una reunión?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-008",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué apodo pondrías a una planta de la casa?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué apodo pondrías a una planta de la casa?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia graciosa podemos contar sin hacer sentir mal a nadie?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué historia graciosa podemos contar sin hacer sentir mal a nadie?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-010",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué título tendría una película de un día divertido en familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué título tendría una película de un día divertido en familia?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué confusión de palabras terminó en una risa compartida?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué confusión de palabras terminó en una risa compartida?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué actividad familiar sería un deporte con reglas absurdas?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué actividad familiar sería un deporte con reglas absurdas?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-013",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué receta inventaron por accidente y quedó sorprendentemente bien?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué receta inventaron por accidente y quedó sorprendentemente bien?",
+        "conceptCluster": "comida_gustos"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué situación de un paseo terminó siendo más divertida de lo previsto?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué situación de un paseo terminó siendo más divertida de lo previsto?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase familiar sonaría cómica en una película de aventuras?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué frase familiar sonaría cómica en una película de aventuras?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué personaje de ficción sería el anfitrión más divertido de una reunión?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué personaje de ficción sería el anfitrión más divertido de una reunión?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-017",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué objeto de casa merece un anuncio exageradamente dramático?",
+        "conceptCluster": "lugares_entorno"
+      },
+      "after": {
+        "text": "¿Qué objeto de casa merece un anuncio exageradamente dramático?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué anécdota de escuela te gusta contar por lo inesperada que fue?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué anécdota de escuela te gusta contar por lo inesperada que fue?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tradición chistosa podríamos inventar sin molestar a nadie?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué tradición chistosa podríamos inventar sin molestar a nadie?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-020",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué imprevisto recuerdas con cariño porque todos se lo tomaron con humor?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué imprevisto recuerdas con cariño porque todos se lo tomaron con humor?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia de juventud cuentas hoy con una sonrisa?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué historia de juventud cuentas hoy con una sonrisa?",
+        "conceptCluster": "generaciones"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué error de organización acabó siendo una buena anécdota familiar?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué error de organización acabó siendo una buena anécdota familiar?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué moda antigua te divierte recordar sin burlarte de nadie?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué moda antigua te divierte recordar sin burlarte de nadie?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia cotidiana demuestra que no hace falta que todo salga perfecto?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué historia cotidiana demuestra que no hace falta que todo salga perfecto?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué broma amable se ha vuelto parte del lenguaje de tu familia?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué broma amable se ha vuelto parte del lenguaje de tu familia?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-026",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué anécdota de trabajo puedes contar sin revelar datos de otras personas?",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Qué anécdota divertida de una actividad diaria puedes contar sin mencionar detalles privados de otras personas?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-027",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué recuerdo te ayuda a tomar con humor tus propias pequeñas torpezas?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué pequeña equivocación propia te da risa recordar?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-risas-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué momento gracioso te enseñó a no exigirte tanto?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué momento gracioso te enseñó a no exigirte tanto?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-029",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de humor une a personas que tienen gustos distintos?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué tipo de humor une a personas que tienen gustos distintos?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-risas-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué historia te gustaría que siguiéramos contando porque nos hace reír juntos?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué historia te gustaría que siguiéramos contando porque nos hace reír juntos?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-001",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué saludo te gusta recibir cuando llegas a casa?",
+        "conceptCluster": "lugares_entorno"
+      },
+      "after": {
+        "text": "¿Qué saludo te gusta recibir cuando llegas a casa?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué actividad sencilla te hace sentir acompañado?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué actividad sencilla te hace sentir que tienes compañía?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto amable viste hoy?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué gesto amable viste hoy?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué comida te gusta compartir con alguien?",
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Qué comida te gusta compartir con alguien?",
+        "conceptCluster": "comida_gustos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto amable te gustaría hacer por alguien cuando tengas ganas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué gesto amable te gustaría hacer por alguien cuando tengas ganas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué juego elegirías para pasar un rato con alguien querido?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué juego elegirías para pasar un rato con alguien querido?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-007",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gusta que recuerden de tus gustos?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué detalle sobre tus gustos te alegra que recuerden?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-008",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué manera de decir gracias te hace sonreír?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué manera de decir gracias te hace sonreír?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle convierte un día normal en un día especial?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué detalle convierte un día normal en un día especial?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué plan harías para dar la bienvenida a alguien?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué plan harías para dar la bienvenida a alguien?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-011",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué costumbre de despedida te hace sentir querido?",
+        "conceptCluster": "duelo_ausencias"
+      },
+      "after": {
+        "text": "¿Qué forma de despedirse te hace sentir cariño?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-012",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué gesto de atención prefieres a un regalo?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué gesto de atención prefieres a un regalo?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tiempo compartido te gustaría proteger durante una semana ocupada?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué tiempo compartido te gustaría proteger durante una semana ocupada?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué actividad podemos disfrutar aunque tengamos gustos distintos?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué actividad podemos disfrutar aunque tengamos gustos distintos?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-015",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué muestra de afecto disfrutas y cuál prefieres no recibir?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué muestra de cariño te gusta recibir? Si quieres, puedes mencionar otra que prefieres no recibir.",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te hace sentir que tus intereses importan a tu familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir que tus intereses importan a tu familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tarea cotidiana podría convertirse en un momento agradable juntos?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué tarea cotidiana podría convertirse en un momento agradable juntos?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-018",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué tipo de reconocimiento te motiva sin compararte con otros?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué palabras de ánimo te gustan sin que te comparen con otras personas?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle agradeces de alguien que se ocupa de cosas pequeñas?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué detalle agradeces de alguien que se ocupa de cosas pequeñas?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ritual familiar podríamos iniciar para celebrar logros de todos?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "after": {
+        "text": "¿Qué ritual familiar podríamos iniciar para celebrar logros de todos?",
+        "conceptCluster": "pequenas_victorias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué forma de cariño has aprendido a reconocer con los años?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué forma de cariño has aprendido a reconocer con los años?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué maneras de mostrar afecto pueden convivir aunque sean distintas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué maneras de mostrar afecto pueden convivir aunque sean distintas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-023",
+      "status": "metadatos",
+      "before": {
+        "text": "¿En qué momentos prefieres que respetemos tu tiempo y tus propios planes?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿En qué momentos prefieres que respetemos tu tiempo y tus propios planes?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto de cuidado recibiste que no has tenido oportunidad de agradecer?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué gesto de cuidado recibiste que no has tenido oportunidad de agradecer?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-025",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo podemos expresar afecto sin confundirlo con controlar decisiones?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Cómo podemos expresar afecto sin confundirlo con controlar decisiones?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-026",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa pertenecer incluso cuando necesitas tu propio espacio?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué significa pertenecer incluso cuando necesitas tu propio espacio?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué costumbre de convivencia quieres conservar aunque cambien los hogares?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué costumbre de convivencia quieres conservar aunque cambien los hogares?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué parte del trabajo cotidiano de cuidado merece más reconocimiento?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Qué parte del trabajo cotidiano de cuidado merece más reconocimiento?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-querernos-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué pequeño gesto de cariño te gustaría que volviéramos a compartir cuando nos nazca?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué gesto de cariño te gustaría volver a compartir si a ambas personas les apetece?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-querernos-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué podemos hacer para que nuevas personas se sientan bienvenidas a nuestra familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué podemos hacer para que nuevas personas se sientan bienvenidas a nuestra familia?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué regla de un juego inventarías para que todos puedan participar?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué regla de un juego inventarías para que todos puedan participar?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo pedirías tu turno para hablar de forma amable?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Cómo pedirías tu turno para hablar de forma amable?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué hacemos si dos personas quieren jugar cosas diferentes?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué hacemos si dos personas quieren jugar cosas diferentes?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-004",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué palabra podemos usar para pedir un descanso?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué palabra podemos usar para pedir un descanso?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-005",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué ayuda a que todos escuchen una historia hasta el final?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué ayuda a que todos escuchen una historia hasta el final?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué idea propondrías para elegir una película juntos?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué idea propondrías para elegir una película juntos?",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-007",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo puedes decir que no quieres un abrazo? Los demás pueden practicar responder «está bien».",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "Imagina que alguien ofrece un abrazo y tú no quieres. ¿Cómo podrías decirlo? Quien quiera puede practicar responder «está bien».",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-008",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué podemos hacer cuando dos personas quieren usar el mismo objeto?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué podemos hacer cuando dos personas quieren usar el mismo objeto?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase amable usarías para decir que piensas diferente?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué frase amable usarías para decir que piensas diferente?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pequeña cosa podemos cambiar para que una reunión sea más cómoda?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué pequeña cosa podemos cambiar para que una reunión sea más cómoda?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pregunta te gustaría escuchar antes de que alguien suponga cómo piensas?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué pregunta te gustaría escuchar antes de que alguien suponga cómo piensas?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-012",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué acuerdo familiar te gustaría revisar porque has crecido?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué acuerdo familiar te gustaría conversar de nuevo porque tus necesidades han cambiado?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos escuchar una opinión sin interrumpirla?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo podemos escuchar una opinión sin interrumpirla?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de privacidad necesitas que respetemos?",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Qué tipo de privacidad necesitas que respetemos?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia hay entre pedir permiso y explicar una decisión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre pedir permiso y explicar una decisión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tono de voz te ayuda a mantener una conversación tranquila?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué tono de voz te ayuda a mantener una conversación tranquila?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué señal podemos acordar para pedir una pausa en una discusión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué señal podemos acordar para pedir una pausa en una discusión?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tema te gustaría poder conversar sin tener que convencer a nadie?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué tema te gustaría poder conversar sin tener que convencer a nadie?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-019",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué pequeño cambio ayudaría a repartir el tiempo de hablar?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué pequeño cambio ayudaría a repartir el tiempo de hablar?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos recibir una disculpa sin exigir que todo se arregle de inmediato?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Cómo podemos recibir una disculpa sin exigir que todo se arregle de inmediato?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué costumbre de comunicación familiar has decidido practicar de otra forma?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué costumbre de comunicación familiar has decidido practicar de otra forma?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-022",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia hay entre respeto y obediencia automática?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre respetar a alguien y hacer todo lo que esa persona pide?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos abordar un desacuerdo sin usar historias pasadas como reproche?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Cómo podemos abordar un desacuerdo sin usar historias pasadas como reproche?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué límite te gustaría que se entendiera como cuidado y no como rechazo?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué límite te gustaría que se entendiera como cuidado y no como rechazo?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te ayuda a aceptar que dos personas recuerden un hecho de manera distinta?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a aceptar que dos personas recuerden un hecho de manera distinta?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-026",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo podemos revisar un acuerdo cuando cambian las necesidades de alguien?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Cómo podemos revisar un acuerdo cuando cambian las necesidades de alguien?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué responsabilidad te gustaría negociar de una forma más justa?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué responsabilidad te gustaría negociar de una forma más justa?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-diferente-028",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué práctica podría ayudarnos a dejar de hablar por otras personas?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Cómo podemos preguntar qué piensa alguien en lugar de responder por esa persona?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-029",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo podemos reparar una conversación que terminó con palabras poco amables?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo podemos reparar una conversación que terminó con palabras poco amables?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-diferente-030",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué cambio pequeño estás dispuesto a intentar para mejorar nuestra escucha?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué cambio pequeño te gustaría intentar para escucharnos mejor?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué receta te gustaría enseñar algún día?",
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Qué receta te gustaría enseñar algún día?",
+        "conceptCluster": "comida_gustos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué historia quieres que otros niños conozcan?",
+        "conceptCluster": "infancia"
+      },
+      "after": {
+        "text": "¿Qué historia te gustaría que conociera alguien de otra edad?",
+        "conceptCluster": "infancia"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tradición nueva inventarías para esta familia?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué tradición nueva inventarías para esta familia?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-004",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué objeto guardarías en una cápsula del tiempo?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué objeto guardarías en una cápsula del tiempo?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué habilidad te gustaría compartir con alguien en el futuro?",
+        "conceptCluster": "metas_futuro"
+      },
+      "after": {
+        "text": "¿Qué habilidad te gustaría compartir con alguien en el futuro?",
+        "conceptCluster": "metas_futuro"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-006",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué árbol o planta elegirías para recordar un día especial?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué árbol o planta elegirías para recordar un día especial?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué canción dedicarías a quienes jugarán con nosotros otro día?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué canción dedicarías a quienes jugarán con nosotros otro día?",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra amable te gustaría que todos recordaran?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué palabra amable te gustaría que todos recordaran?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué dibujo harías para explicar lo que disfrutas de estar juntos?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué dibujo harías para explicar lo que disfrutas de estar juntos?",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué plan te gustaría repetir dentro de unos años?",
+        "conceptCluster": "metas_futuro"
+      },
+      "after": {
+        "text": "¿Qué plan te gustaría repetir dentro de unos años?",
+        "conceptCluster": "metas_futuro"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué costumbre te gustaría conservar al vivir de manera más independiente?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué costumbre te gustaría conservar al vivir de manera más independiente?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué valor aprendiste observando acciones en lugar de escuchar consejos?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué valor aprendiste observando acciones en lugar de escuchar consejos?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tradición cambiarías para incluir a personas con gustos distintos?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué tradición cambiarías para incluir a personas con gustos distintos?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-014",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué conocimiento familiar te gustaría conservar por escrito o en un audio, solo si quienes participan dan permiso?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué historia o conocimiento familiar te gustaría conservar? Si algún día deciden escribirlo o grabarlo, pidan permiso a quienes participan.",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué recuerdo quieres crear con alguien de otra edad?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué recuerdo quieres crear con alguien de otra edad?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-016",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué juego o receta enseñarías con tu propia versión?",
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Qué juego o receta enseñarías con tu propia versión?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué hábito de cuidado del entorno podríamos compartir?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué hábito de cuidado del entorno podríamos compartir?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ejemplo de generosidad te gustaría continuar por elección propia?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué ejemplo de generosidad te gustaría continuar por elección propia?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué nuevo ritual podría unirnos aunque vivamos lejos?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué nuevo ritual podría unirnos aunque vivamos lejos?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué aprendizaje de tu generación te gustaría transmitir?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué aprendizaje de tu generación te gustaría transmitir?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-021",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué parte del legado familiar eliges conservar y cuál prefieres transformar?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué costumbre o valor familiar quieres conservar y cuál te gustaría cambiar?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-022",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué historia de esfuerzo de tu familia quisieras contar tal como fue, incluyendo lo bueno y lo complicado?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "Si te apetece, ¿qué historia de esfuerzo de tu familia te gustaría recordar, sin necesidad de contar detalles difíciles?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué valores quieres transmitir mediante tus acciones cotidianas?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué valores quieres transmitir mediante tus acciones cotidianas?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría que la familia aprendiera de las decisiones que has tomado?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que la familia aprendiera de las decisiones que has tomado?",
+        "conceptCluster": "familia_origen"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-025",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué tradición podríamos preservar de una forma más inclusiva?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "after": {
+        "text": "¿Qué tradición podríamos adaptar para que más personas puedan disfrutarla?",
+        "conceptCluster": "tradiciones_rituales"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-026",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conocimiento práctico sería valioso compartir antes de que se pierda?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué conocimiento práctico sería valioso compartir antes de que se pierda?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ejemplo de libertad y respeto quisieras dejar a quienes vienen después?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué ejemplo de libertad y respeto quisieras dejar a quienes vienen después?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-legado-028",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te gustaría dejar a las próximas generaciones que no se pueda comprar?",
+        "conceptCluster": "generaciones"
+      },
+      "after": {
+        "text": "¿Qué te gustaría dejar a las próximas generaciones que no se pueda comprar?",
+        "conceptCluster": "valores_legado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto de cuidado te gustaría que continuara aunque tú no estuvieras presente?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué gesto de cuidado te gustaría que otras personas aprendieran de ti?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-legado-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué futuro de convivencia te gustaría construir con las personas que eliges como familia?",
+        "conceptCluster": "metas_futuro"
+      },
+      "after": {
+        "text": "¿Qué futuro de convivencia te gustaría construir con las personas que eliges como familia?",
+        "conceptCluster": "metas_futuro"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-033",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué guardaría una luna en su mochila?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Qué guardaría una luna en su mochila?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-034",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo sería un tren hecho de frutas?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Cómo sería un tren hecho de frutas?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-035",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué regalo inventarías para un dragón?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "after": {
+        "text": "¿Qué regalo inventarías para un dragón?",
+        "conceptCluster": "imaginacion_mundos"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-036",
+      "status": "reformular",
+      "before": {
+        "text": "Dibuja en el aire una casa para un caracol.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Imagina una casa para un caracol. Puedes dibujarla en el aire o describirla.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-037",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el sombrero más divertido del mundo.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Inventa el sombrero más divertido del mundo.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-038",
+      "status": "conservar",
+      "before": {
+        "text": "Elige un color para la puerta de un castillo.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "after": {
+        "text": "Elige un color para la puerta de un castillo.",
+        "conceptCluster": "creatividad_dibujo"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-039",
+      "status": "conservar",
+      "before": {
+        "text": "Imagina el sonido de una estrella dormida.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "Imagina el sonido de una estrella dormida.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-040",
+      "status": "reformular",
+      "before": {
+        "text": "Muestra cómo se mueve una flor con sueño.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "¿Cómo se movería una flor con sueño? Puedes mostrarlo o contarlo.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    },
+    {
+      "id": "fam-imaginacion-041",
+      "status": "conservar",
+      "before": {
+        "text": "Haz con las manos un animal imaginario, si quieres.",
+        "conceptCluster": "juego_expresion"
+      },
+      "after": {
+        "text": "Haz con las manos un animal imaginario, si quieres.",
+        "conceptCluster": "juego_expresion"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-042",
+      "status": "conservar",
+      "before": {
+        "text": "Completa: una rana abrió un paraguas y...",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Completa: una rana abrió un paraguas y...",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-043",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa qué dijo un zapato que aprendió a hablar.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Inventa qué dijo un zapato que aprendió a hablar.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Leída; sin ajuste prioritario de texto o cluster en esta pasada."
+    },
+    {
+      "id": "fam-imaginacion-044",
+      "status": "reformular",
+      "before": {
+        "text": "Entre todos, inventen el nombre de un cuento.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "after": {
+        "text": "Quien quiera propone una palabra. Con ellas, inventen el nombre de un cuento.",
+        "conceptCluster": "lenguaje_historias"
+      },
+      "note": "Ajuste de naturalidad, pertinencia temática, participación opcional o accesibilidad."
+    }
+  ]
+}
