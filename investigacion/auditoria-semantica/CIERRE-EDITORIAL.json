@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-03",
+  "branch": "semantic-audit-20261203",
+  "base": "84b9c1be59822eedb2022c1a1f66271f30336020",
+  "results": [
+    {
+      "path": "cards.js",
+      "count": 1266,
+      "changed": 486,
+      "sameIds": true,
+      "routingPreserved": true,
+      "nonCardDataPreserved": true,
+      "closingCount": 30,
+      "closingChanged": 15,
+      "blob": "55150aba39421e65dd686220d41a0fe79f1a2a24"
+    },
+    {
+      "path": "family.js",
+      "count": 344,
+      "changed": 111,
+      "sameIds": true,
+      "routingPreserved": true,
+      "nonCardDataPreserved": true,
+      "closingCount": 14,
+      "closingChanged": 8,
+      "blob": "8a8e24c36645c572b57210c7a6f4da0f0007f1c2"
+    },
+    {
+      "path": "special.js",
+      "count": 111,
+      "changed": 77,
+      "sameIds": true,
+      "routingPreserved": true,
+      "nonCardDataPreserved": true,
+      "closingCount": 0,
+      "closingChanged": 0,
+      "blob": "69c0240e4fef09c7860287691da910829dc967f1"
+    },
+    {
+      "path": "midnight-expansion.js",
+      "count": 108,
+      "changed": 53,
+      "sameIds": true,
+      "routingPreserved": true,
+      "nonCardDataPreserved": true,
+      "closingCount": 0,
+      "closingChanged": 0,
+      "blob": "65b64fbb67962fd7fc877bfe418e6f7385762396"
+    },
+    {
+      "path": "couple-zone.js",
+      "count": 36,
+      "changed": 28,
+      "sameIds": true,
+      "routingPreserved": true,
+      "nonCardDataPreserved": true,
+      "closingCount": 0,
+      "closingChanged": 0,
+      "blob": "18e8c9e7f67509a48d19c942e5a41299319f14dd"
+    }
+  ],
+  "counts": {
+    "total": 1865,
+    "uniqueIds": 1865,
+    "decks": 46,
+    "closings": 44,
+    "totalAudited": 1909,
+    "changed": 755,
+    "closingChanged": 23
+  },
+  "exactNormalizedDisplayGroups": [],
+  "incorrectSpecialOptionCount": [],
+  "nonSpecialDisplayDifferences": [],
+  "intentionalSpecialDisplayDifferences": 57,
+  "longVisiblePrompts": [],
+  "limits": [
+    "No browser or real player tests performed.",
+    "Dimensions, age bands and intensity ratings not fully recalibrated; existing eligibility fields intentionally retained.",
+    "Cross-deck duplicate search uses lexical heuristics and editorial adjudication, not exhaustive proof of semantic equivalence.",
+    "Editorial review only."
+  ]
+}
