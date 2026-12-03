@@ -1,0 +1,2897 @@
+{
+  "date": "2026-12-03",
+  "scope": "218 Medianoche cards in cards.js, text and cluster review, not empirical validation",
+  "sourceBlob": "33eba8fe8857a27f16a823bb882b3dcd8d74cccb",
+  "decks": {
+    "mid-chispa": {
+      "total": 30,
+      "conservar": 19,
+      "reformular": 5,
+      "metadatos": 6
+    },
+    "mid-confesiones": {
+      "total": 30,
+      "conservar": 20,
+      "reformular": 3,
+      "metadatos": 7
+    },
+    "mid-caos": {
+      "total": 30,
+      "conservar": 22,
+      "reformular": 5,
+      "metadatos": 3
+    },
+    "mid-dilemas": {
+      "total": 30,
+      "conservar": 15,
+      "reformular": 4,
+      "metadatos": 11
+    },
+    "mid-singuion": {
+      "total": 30,
+      "conservar": 17,
+      "reformular": 1,
+      "metadatos": 12
+    },
+    "mid-bajollave": {
+      "total": 30,
+      "conservar": 21,
+      "reformular": 2,
+      "metadatos": 7
+    },
+    "mid-retos": {
+      "total": 30,
+      "conservar": 15,
+      "reformular": 10,
+      "metadatos": 5
+    },
+    "mid-attraction": {
+      "total": 4,
+      "conservar": 3,
+      "reformular": 1,
+      "metadatos": 0
+    },
+    "mid-boundaries": {
+      "total": 4,
+      "conservar": 3,
+      "reformular": 1,
+      "metadatos": 0
+    }
+  },
+  "cards": [
+    {
+      "id": "mid-chispa-001",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué detalle inesperado despierta tu curiosidad por una persona?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué detalle inesperado despierta tu curiosidad por una persona?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Una conversación hasta el amanecer o una primera impresión que te deja pensando?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Una conversación hasta el amanecer o una primera impresión que te deja pensando?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-003",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué encanto te gana aunque no coincida con tus gustos habituales?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué rasgo de alguien te ha sorprendido por lo atractivo que te resulta?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-004",
+      "status": "conservar",
+      "before": {
+        "text": "Presenta tu alter ego de medianoche en tres palabras y un título de película.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Presenta tu alter ego de medianoche en tres palabras y un título de película.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Una cita espontánea con un plan absurdo o una noche elegante con un encuentro misterioso?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Una cita espontánea con un plan absurdo o una noche elegante con un encuentro misterioso?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-006",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto te parece más atractivo que una frase de conquista?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué gesto de interés te parece más encantador que una frase preparada?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-007",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el nombre de una fragancia inspirada en una noche inolvidable y su eslogan.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa el nombre de una fragancia inspirada en una noche inolvidable y su eslogan.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-008",
+      "status": "conservar",
+      "before": {
+        "text": "Si tu personalidad fuera un cóctel imaginario, ¿qué nombre tendría?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "Si tu personalidad fuera un cóctel imaginario, ¿qué nombre tendría?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Que alguien te sorprenda con su ingenio o con una habilidad inesperada?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "after": {
+        "text": "¿Que alguien te sorprenda con su ingenio o con una habilidad inesperada?",
+        "conceptCluster": "habilidades_aficiones"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-010",
+      "status": "reformular",
+      "before": {
+        "text": "Cuenta un gusto romántico poco convencional que te dé risa admitir, si quieres.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "Si quieres, comparte un gusto romántico poco convencional que te haga sonreír.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿En qué momento has notado una química inesperada en una amistad, si te apetece hablar de ello?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿En qué momento has notado una química inesperada en una amistad, si te apetece hablar de ello?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Una charla atrevida con alguien nuevo o descubrir una faceta desconocida de alguien cercano?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Una charla atrevida con alguien nuevo o descubrir una faceta desconocida de alguien cercano?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-013",
+      "status": "reformular",
+      "before": {
+        "text": "Cuenta cómo cambiaron tus gustos al conocer a una persona, sin nombres ni detalles privados.",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Si quieres, cuenta qué gusto nuevo descubriste al conocer a alguien. No hace falta dar nombres.",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-014",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te hace sentir confianza en tu propio encanto sin intentar impresionar?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir confianza en tu propio encanto sin intentar impresionar?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-015",
+      "status": "conservar",
+      "before": {
+        "text": "Imagina que una revista te entrevista sobre tu encanto personal. Inventa la pregunta y responde con humor.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Imagina que una revista te entrevista sobre tu encanto personal. Inventa la pregunta y responde con humor.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo distingues admiración y atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Cómo distingues admiración y atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Un cumplido ingenioso o una invitación clara y sencilla a una cita?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Un cumplido ingenioso o una invitación clara y sencilla a una cita?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-018",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Recuerdas una conversación que cambió tu primera impresión de alguien? Cuéntala si quieres, sin nombres.",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Recuerdas una conversación que cambió tu primera impresión de alguien? Cuéntala si quieres, sin nombres.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te resulta más interesante después de que pasa la primera impresión?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué te resulta más interesante después de que pasa la primera impresión?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-020",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa dos pistas de que un personaje de comedia romántica está perdiendo la compostura.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa dos pistas de que un personaje de comedia romántica está perdiendo la compostura.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-021",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo distingues la curiosidad por una amistad de las ganas de iniciar otro tipo de vínculo?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Cómo distingues la curiosidad por una amistad de las ganas de iniciar otro tipo de vínculo?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-022",
+      "status": "conservar",
+      "before": {
+        "text": "Si surgiera atracción inesperada, ¿preferirías conversar o darte tiempo para entenderla?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "Si surgiera atracción inesperada, ¿preferirías conversar o darte tiempo para entenderla?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-023",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué parte de tu individualidad te gusta conservar aunque exista química?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué parte de tu individualidad te gusta conservar aunque exista química?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-024",
+      "status": "conservar",
+      "before": {
+        "text": "Comparte, si quieres, cómo han cambiado tus preferencias en vínculos íntimos.",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "Comparte, si quieres, cómo han cambiado tus preferencias en vínculos íntimos.",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-025",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te permitiría expresar interés sin que nadie sintiera obligación de corresponder?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué te permitiría expresar interés sin que nadie sintiera obligación de corresponder?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-026",
+      "status": "reformular",
+      "before": {
+        "text": "¿Una conexión intensa y breve o una complicidad que crece despacio? Ambas o ninguna también valen.",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Una conexión intensa y breve o una complicidad que crece despacio? ¿Qué te atrae de cada posibilidad?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-chispa-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia hace saber que puedes decir que no sin consecuencias?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué diferencia hace saber que puedes decir que no sin consecuencias?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-028",
+      "status": "conservar",
+      "before": {
+        "text": "Completa si quieres: «Antes pensaba que la química era…, ahora creo que…».",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "Completa si quieres: «Antes pensaba que la química era…, ahora creo que…».",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-029",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué expectativa sobre la atracción prefieres no dar por sentada?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué expectativa sobre la atracción prefieres no dar por sentada?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-chispa-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría que se comprendiera de tu manera de vivir la cercanía sin etiquetas?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que se comprendiera de tu manera de vivir la cercanía sin etiquetas?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-001",
+      "status": "conservar",
+      "before": {
+        "text": "Cuenta la peor frase de conquista que hayas imaginado, aunque nunca la hayas usado.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Cuenta la peor frase de conquista que hayas imaginado, aunque nunca la hayas usado.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-002",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué película te hizo creer una idea del romance que luego te pareció absurda?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Qué película te hizo creer una idea del romance que luego te pareció absurda?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-003",
+      "status": "metadatos",
+      "before": {
+        "text": "Narra una ocasión en que intentaste parecer una persona sofisticada y un detalle arruinó el personaje.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Narra una ocasión en que intentaste parecer una persona sofisticada y un detalle arruinó el personaje.",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gusto musical te delata cuando llega tu lado sentimental?",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "¿Qué gusto musical te delata cuando llega tu lado sentimental?",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-005",
+      "status": "conservar",
+      "before": {
+        "text": "Describe una prenda que antes te parecía irresistible y hoy te causa ternura.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Describe una prenda que antes te parecía irresistible y hoy te causa ternura.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué hábito tuyo sería el giro cómico de una escena romántica?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué hábito tuyo sería el giro cómico de una escena romántica?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-007",
+      "status": "conservar",
+      "before": {
+        "text": "Cuenta una salida que terminó siendo otra cosa mucho más divertida.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Cuenta una salida que terminó siendo otra cosa mucho más divertida.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-008",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué moda de citas nunca entendiste?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué moda de citas de otra época te parece divertida vista desde hoy?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-009",
+      "status": "conservar",
+      "before": {
+        "text": "Completa: «Mi versión de hace años habría intentado impresionar con…».",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Completa: «Mi versión de hace años habría intentado impresionar con…».",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pequeña manía te hace gracia cuando conoces gente nueva?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "¿Qué pequeña manía te hace gracia cuando conoces gente nueva?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-011",
+      "status": "conservar",
+      "before": {
+        "text": "Cuenta, si quieres, un encuentro que esperabas que fuera aburrido y terminó siendo memorable.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Cuenta, si quieres, un encuentro que esperabas que fuera aburrido y terminó siendo memorable.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Alguna vez sentiste química en un contexto inesperado? Puedes contar solo el escenario.",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Alguna vez sentiste química en un contexto inesperado? Puedes contar solo el escenario.",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-013",
+      "status": "reformular",
+      "before": {
+        "text": "Comparte una ocasión en que te sorprendió la confianza que sentiste con alguien recién conocido.",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "Si quieres, cuenta qué detalle te hizo sentir confianza al conocer a alguien.",
+        "conceptCluster": "emociones"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué idea de las citas dejaste de tomar tan en serio?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué idea de las citas dejaste de tomar tan en serio?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-015",
+      "status": "conservar",
+      "before": {
+        "text": "Recuerda un momento divertido al descubrir gustos compartidos.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Recuerda un momento divertido al descubrir gustos compartidos.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-016",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué detalle te hizo cambiar una primera impresión equivocada?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué detalle te hizo cambiar una primera impresión equivocada?",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-017",
+      "status": "metadatos",
+      "before": {
+        "text": "Comparte una ocasión en que hablar con claridad evitó un malentendido afectivo.",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Comparte una ocasión en que hablar con claridad evitó un malentendido afectivo.",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-018",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te costaba reconocer de tu personalidad cuando sentías atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué rasgo tuyo se vuelve más evidente cuando alguien te atrae?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pequeña aventura espontánea repetirías en otro contexto?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué pequeña aventura espontánea repetirías en otro contexto?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-020",
+      "status": "metadatos",
+      "before": {
+        "text": "Si has tenido una amistad que no encajaba en las categorías habituales, ¿qué apreciabas de ella?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "Si has tenido una amistad que no encajaba en las categorías habituales, ¿qué apreciabas de ella?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué has descubierto sobre intimidad sin compromiso romántico, si es un tema que quieres compartir?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué has descubierto sobre intimidad sin compromiso romántico, si es un tema que quieres compartir?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa exclusividad para ti, si quieres hablar del tema? No es necesario revelar tus acuerdos actuales.",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Qué significa exclusividad para ti, si quieres hablar del tema? No es necesario revelar tus acuerdos actuales.",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te habría gustado saber antes de conversar sobre expectativas con alguien que te atraía?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te habría gustado saber antes de conversar sobre expectativas con alguien que te atraía?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tema de sexualidad te gustaría que pudiera conversarse con naturalidad, sin contar tu propia experiencia?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué tema de sexualidad te gustaría que pudiera conversarse con naturalidad, sin contar tu propia experiencia?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-025",
+      "status": "conservar",
+      "before": {
+        "text": "Si te apetece, comparte un aprendizaje sobre cuidar una amistad cuando cambian los sentimientos.",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "Si te apetece, comparte un aprendizaje sobre cuidar una amistad cuando cambian los sentimientos.",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-026",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué idea sobre las fantasías sexuales prefieres cuestionar sin revelar las tuyas?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué idea sobre las fantasías sexuales prefieres cuestionar sin revelar las tuyas?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-confesiones-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia entre afecto y deseo has descubierto con el tiempo?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué diferencia entre afecto y deseo has descubierto con el tiempo?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-028",
+      "status": "conservar",
+      "before": {
+        "text": "Completa para ti: «En mis vínculos tengo derecho a…». Comparte solo si quieres.",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "Completa para ti: «En mis vínculos tengo derecho a…». Comparte solo si quieres.",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-029",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conversación sobre privacidad has aprendido a valorar?",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Qué conversación sobre privacidad has aprendido a valorar?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-confesiones-030",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te gustaría que se respetara de tu vida íntima incluso entre amistades cercanas?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que se respetara de tu vida íntima incluso entre amistades cercanas?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-001",
+      "status": "metadatos",
+      "before": {
+        "text": "Vendan un objeto cercano como el accesorio imprescindible de una cita de lujo.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Vendan un objeto cercano como el accesorio imprescindible de una cita de lujo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-002",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen el título de una telenovela sobre una cita que salió de control. Cada persona aporta un giro gracioso.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen un título para una telenovela sobre una cita desastrosa. Quien quiera añade un giro gracioso.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-003",
+      "status": "conservar",
+      "before": {
+        "text": "Narra tu entrada imaginaria a una gala como si fuera un evento deportivo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Narra tu entrada imaginaria a una gala como si fuera un evento deportivo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-004",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el horóscopo de alguien que siempre tarda una eternidad en responder mensajes.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa el horóscopo de alguien que siempre tarda una eternidad en responder mensajes.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-005",
+      "status": "conservar",
+      "before": {
+        "text": "Completa el anuncio: «Perfume Medianoche: advertencia, puede provocar…».",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Completa el anuncio: «Perfume Medianoche: advertencia, puede provocar…».",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-006",
+      "status": "reformular",
+      "before": {
+        "text": "El grupo propone tres palabras absurdas; inventa un nombre de bar elegante con ellas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Quien quiera propone una palabra absurda; elijan hasta tres e inventen con ellas el nombre de un bar elegante.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-007",
+      "status": "reformular",
+      "before": {
+        "text": "Actúa como si llegaras a una cita y descubrieras que reservaste la mesa equivocada. ¿Cómo salvarías el momento?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Imagina que llegas a una cita y reservaste la mesa equivocada. ¿Qué frase divertida dirías para salvar el momento?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-008",
+      "status": "conservar",
+      "before": {
+        "text": "Diseña una invitación verbal a una fiesta cuyo código de vestimenta sea pijama de lujo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Diseña una invitación verbal a una fiesta cuyo código de vestimenta sea pijama de lujo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-009",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una excusa extravagante para llegar tarde a una boda ficticia.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa una excusa extravagante para llegar tarde a una boda ficticia.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-010",
+      "status": "metadatos",
+      "before": {
+        "text": "Improvisa un anuncio de radio que venda la cita más aburrida del mundo como un plan irresistible.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Improvisa un anuncio de radio que venda la cita más aburrida del mundo como un plan irresistible.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-011",
+      "status": "conservar",
+      "before": {
+        "text": "Con alguien que quiera improvisar, inventen una cita en el aeropuerto: anuncian un cambio de vuelo en el peor momento.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Con alguien que quiera improvisar, inventen una cita en el aeropuerto: anuncian un cambio de vuelo en el peor momento.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-012",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa un diálogo que confunda una invitación a tomar café con una entrevista de trabajo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un diálogo que confunda una invitación a tomar café con una entrevista de trabajo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-013",
+      "status": "conservar",
+      "before": {
+        "text": "Improvisa una frase de conquista usando únicamente expresiones que escucharías en una oficina.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa una frase de conquista usando únicamente expresiones que escucharías en una oficina.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-014",
+      "status": "conservar",
+      "before": {
+        "text": "Improvisa un brindis imaginario por las citas que acabaron en buenas anécdotas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa un brindis imaginario por las citas que acabaron en buenas anécdotas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-015",
+      "status": "conservar",
+      "before": {
+        "text": "Inventen el nombre y el eslogan de una aplicación de citas que encuentra parejas para plantas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen el nombre y el eslogan de una aplicación de citas que encuentra parejas para plantas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-016",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa tres nombres de platillos para un restaurante temático de comedias románticas. Presenta tu favorito.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa tres nombres de platillos para un restaurante temático de comedias románticas. Presenta tu favorito.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-017",
+      "status": "conservar",
+      "before": {
+        "text": "Presenta un premio imaginario a la peor primera impresión de película. Describe la escena sin señalar a nadie real.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Presenta un premio imaginario a la peor primera impresión de película. Describe la escena sin señalar a nadie real.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-018",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el nombre y el lema de un personaje especialista en salvar citas desastrosas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa el nombre y el lema de un personaje especialista en salvar citas desastrosas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-019",
+      "status": "reformular",
+      "before": {
+        "text": "Elijan una palabra cotidiana. Cada quien prueba una forma distinta de decirla como si fuera el final de una telenovela.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Elijan una palabra cotidiana. Quien quiera prueba una forma de decirla como si fuera el final de una telenovela.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-020",
+      "status": "conservar",
+      "before": {
+        "text": "Dos personas que quieran jugar inventan un encuentro de película. Alternen frases y añadan un giro inesperado.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Dos personas que quieran jugar inventan un encuentro de película. Alternen frases y añadan un giro inesperado.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-021",
+      "status": "conservar",
+      "before": {
+        "text": "Improvisa un anuncio formal de que dos personajes se gustan, como si presentaras los resultados de una empresa.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa un anuncio formal de que dos personajes se gustan, como si presentaras los resultados de una empresa.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-022",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una reseña de cinco estrellas sobre una cita de película: ¿qué la hizo tan divertida?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa una reseña de cinco estrellas sobre una cita de película: ¿qué la hizo tan divertida?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-023",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa dos finales para una primera cita de película: uno romántico y otro en el que se hacen amigos.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa dos finales para una primera cita de película: uno romántico y otro en el que se hacen amigos.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-024",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una frase de coqueteo con una salida amable si no hay interés.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa una frase de coqueteo con una salida amable si no hay interés.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-025",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el titular de una revista de humor sobre una idea absurda que la gente tiene de las citas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa el titular de una revista de humor sobre una idea absurda que la gente tiene de las citas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-026",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa un consejo breve y gracioso para alguien que intenta descifrar indirectas en una cita.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un consejo breve y gracioso para alguien que intenta descifrar indirectas en una cita.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-027",
+      "status": "metadatos",
+      "before": {
+        "text": "Inventa el tráiler de una comedia sobre tres amigos que organizan citas completamente distintas.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Inventa el tráiler de una comedia sobre tres amigos que organizan citas completamente distintas.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-028",
+      "status": "conservar",
+      "before": {
+        "text": "Improvisa cómo un personaje recibe un rechazo con elegancia y cambia de tema sin insistir.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa cómo un personaje recibe un rechazo con elegancia y cambia de tema sin insistir.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-caos-029",
+      "status": "reformular",
+      "before": {
+        "text": "El grupo propone una escena de película y tú inventas un desenlace inesperado.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Quien quiera propone una escena de película; otra persona puede inventar un desenlace inesperado.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-caos-030",
+      "status": "conservar",
+      "before": {
+        "text": "Inventen el lema de una fiesta donde cada quien puede cambiar de plan y seguir disfrutando.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen el lema de una fiesta donde cada quien puede cambiar de plan y seguir disfrutando.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿La frase perfecta para romper el hielo o una conversación que fluye aunque digas tonterías?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿La frase perfecta para romper el hielo o una conversación que fluye aunque digas tonterías?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Una cita en un museo vacío o en una feria nocturna llena de luces?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Una cita en un museo vacío o en una feria nocturna llena de luces?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-003",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Una playlist de clásicos románticos o canciones que nadie admite conocer?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Una playlist de clásicos románticos o canciones que nadie admite conocer?",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Un alter ego de elegancia impecable o de torpeza encantadora?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "after": {
+        "text": "¿Un alter ego de elegancia impecable o de torpeza encantadora?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Que alguien te conquiste con historias o con las mejores preguntas?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Que alguien te conquiste con historias o con las mejores preguntas?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-006",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Café que termina en karaoke o concierto que termina en tacos?",
+        "conceptCluster": "comida_gustos"
+      },
+      "after": {
+        "text": "¿Café que termina en karaoke o concierto que termina en tacos?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-007",
+      "status": "reformular",
+      "before": {
+        "text": "¿Inventar una primera cita de película o transformar una cita aburrida en aventura?",
+        "conceptCluster": "primer_amor"
+      },
+      "after": {
+        "text": "¿Una cita sorpresa planeada por alguien con mucho sentido del humor o una cita donde los dos improvisan cada paso?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Un cumplido inesperado o una anécdota que te haga reír durante días?",
+        "conceptCluster": "gratitud"
+      },
+      "after": {
+        "text": "¿Un cumplido inesperado o una anécdota que te haga reír durante días?",
+        "conceptCluster": "gratitud"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Un mensaje ingenioso de dos líneas o una llamada espontánea de una hora?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Un mensaje ingenioso de dos líneas o una llamada espontánea de una hora?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Un tren nocturno con amistades o una fiesta de máscaras ficticia?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Un tren nocturno con amistades o una fiesta de máscaras ficticia?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-011",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Una declaración directa de interés o una invitación a conocerse sin expectativas?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Una declaración directa de interés o una invitación a conocerse sin expectativas?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-012",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Una salida en la que se ríen de todo o una en la que descubren gustos inesperados?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Una salida en la que se ríen de todo o una en la que descubren gustos inesperados?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-013",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Conservar el misterio de algunos gustos o disfrutar que alguien los conozca poco a poco?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Conservar el misterio de algunos gustos o disfrutar que alguien los conozca poco a poco?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-014",
+      "status": "reformular",
+      "before": {
+        "text": "¿Compartir una anécdota vergonzosa propia o inventar una historia que parezca real?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Contar una anécdota propia que te dé risa o inventar una historia que parezca real?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-015",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Descubrir facetas nuevas de una amistad o conocer gente con gustos distintos?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Descubrir facetas nuevas de una amistad o conocer gente con gustos distintos?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Conversar sobre expectativas antes de una cita o cuando ya sabes si quieres repetirla?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Conversar sobre expectativas antes de una cita o cuando ya sabes si quieres repetirla?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-017",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Un plan privado tranquilo o una salida de grupo donde cada quien va a su ritmo?",
+        "conceptCluster": "emociones"
+      },
+      "after": {
+        "text": "¿Un plan privado tranquilo o una salida de grupo donde cada quien va a su ritmo?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Coqueteo con bromas o conversación directa con un toque de misterio?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Coqueteo con bromas o conversación directa con un toque de misterio?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-019",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Guardar una curiosidad romántica para ti o hablar de ella si ambas partes quieren?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Guardar una curiosidad romántica para ti o hablar de ella si ambas partes quieren?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Que recuerden tu gusto más peculiar o que descubran contigo un gusto nuevo?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Que recuerden tu gusto más peculiar o que descubran contigo un gusto nuevo?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Una amistad íntima con acuerdos claros o un vínculo romántico con mucha independencia? También vale ninguna.",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Una amistad íntima con acuerdos claros o un vínculo romántico con mucha independencia? También vale ninguna.",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-022",
+      "status": "metadatos",
+      "before": {
+        "text": "Si cambia una expectativa, ¿hablar en el momento o pedir tiempo y acordar cuándo retomarla?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "Si cambia una expectativa, ¿hablar en el momento o pedir tiempo y acordar cuándo retomarla?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Hablar directamente de un deseo o escribir primero tus ideas para ti?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Hablar directamente de un deseo o escribir primero tus ideas para ti?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-024",
+      "status": "reformular",
+      "before": {
+        "text": "¿Acordar la privacidad al principio de un vínculo o revisarla periódicamente? Pueden ser ambas.",
+        "conceptCluster": "privacidad"
+      },
+      "after": {
+        "text": "¿Qué prefieres hablar primero al conocer a alguien: los límites de privacidad o cómo revisarlos si cambian las circunstancias? Ambas conversaciones pueden ser necesarias.",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Un encuentro breve que recuerdas con cariño o una relación que evoluciona de formas inesperadas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Un encuentro breve que recuerdas con cariño o una relación que evoluciona de formas inesperadas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-026",
+      "status": "conservar",
+      "before": {
+        "text": "¿Conversar sobre sexualidad con humor o con mucha calma? ¿Depende del contexto?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Conversar sobre sexualidad con humor o con mucha calma? ¿Depende del contexto?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Prefieres reservar las fantasías para ti o hablar de algunas sin esperar realizarlas?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Prefieres reservar las fantasías para ti o hablar de algunas sin esperar realizarlas?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-dilemas-028",
+      "status": "reformular",
+      "before": {
+        "text": "¿Una conexión de mucha espontaneidad o una de acuerdos muy definidos? ¿Qué combinarías?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué prefieres planear antes de un encuentro y qué dejarías a la improvisación?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-029",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Decir que prefieres amistad o pedir tiempo para aclarar lo que sientes?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Decir que prefieres amistad o pedir tiempo para aclarar lo que sientes?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-dilemas-030",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Mantener una relación sin nombre o elegir una palabra que describa cómo la viven?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Mantener una relación sin nombre o elegir una palabra que describa cómo la viven?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué hace agradable una conexión aunque no tenga un nombre especial?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué hace agradable una conexión aunque no tenga un nombre especial?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo describirías una amistad ideal en el contexto de una noche divertida?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué plan te gustaría compartir con una amistad en una noche sin prisas?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué costumbre de las citas te gustaría reinventar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Qué costumbre de las citas te gustaría reinventar?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué plan entre personas cercanas merece una versión de lujo sin gastar mucho?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "after": {
+        "text": "¿Qué plan entre personas cercanas merece una versión de lujo sin gastar mucho?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-005",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué gesto transmite complicidad sin necesidad de palabras románticas?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué gesto transmite complicidad sin necesidad de palabras románticas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-006",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo te gusta que te inviten a compartir un plan improvisado?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "¿Cómo te gusta que te inviten a compartir un plan improvisado?",
+        "conceptCluster": "planes_aventuras"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-007",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué tipo de humor ayuda a romper el hielo en un grupo nuevo?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué tipo de humor ayuda a romper el hielo en un grupo nuevo?",
+        "conceptCluster": "humor_anecdotas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-008",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué disfrutas al conocer gente que piensa diferente de ti?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué disfrutas al conocer gente que piensa diferente de ti?",
+        "conceptCluster": "perspectivas_respetuosas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-009",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te hace sentir que una invitación es auténtica?",
+        "conceptCluster": "autoimagen_identidad"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir que una invitación es auténtica?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-010",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué actividad compartirías con personas que apenas se conocen?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué actividad compartirías con personas que apenas se conocen?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa para ti la confianza entre amistades adultas?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué significa para ti la confianza entre amistades adultas?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ideas sobre las relaciones te parecen demasiado rígidas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Qué ideas sobre las relaciones te parecen demasiado rígidas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-013",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo prefieres aclarar si una invitación es amistosa o romántica?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Cómo prefieres aclarar si una invitación es amistosa o romántica?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-014",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué hace que una persona se sienta libre de participar sin ser el centro de atención?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué hace que una persona se sienta libre de participar sin ser el centro de atención?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría que la gente dejara de asumir sobre tus vínculos?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que la gente dejara de asumir sobre tus vínculos?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo se puede demostrar afecto de formas distintas sin compararlas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "¿Cómo se puede demostrar afecto de formas distintas sin compararlas?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué acuerdo hace más fácil convivir cuando hay preferencias diferentes?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué acuerdo hace más fácil convivir cuando hay preferencias diferentes?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo disfrutar de un ambiente coqueto sin asumir que todas las personas buscan lo mismo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "¿Cómo disfrutar de un ambiente coqueto sin asumir que todas las personas buscan lo mismo?",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gusta conservar de una amistad cuando cambia el contexto?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué te gusta conservar de una amistad cuando cambia el contexto?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-020",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué palabra elegirías para describir una conexión que valoras?",
+        "conceptCluster": "valores_legado"
+      },
+      "after": {
+        "text": "¿Qué palabra elegirías para describir una conexión que valoras?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-021",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo conversarías sobre la posibilidad de que una amistad y una relación íntima coexistan?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo conversarías sobre la posibilidad de que una amistad y una relación íntima coexistan?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia hay entre un acuerdo elegido y una etiqueta impuesta?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre un acuerdo elegido y una etiqueta impuesta?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo abordarías expectativas distintas de exclusividad sin juzgar a nadie?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Cómo abordarías expectativas distintas de exclusividad sin juzgar a nadie?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-024",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa cuidar una conexión sin hacer promesas que no deseas cumplir?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué significa cuidar una conexión sin hacer promesas que no deseas cumplir?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo te gustaría que se hablara de cambios en la atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que se hablara de cambios en la atracción?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-026",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué límites de privacidad considerarías antes de compartir experiencias de una relación con otras personas?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué límites de privacidad considerarías antes de compartir experiencias de una relación con otras personas?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-027",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué preguntas sobre un vínculo preferirías que te hicieran en privado?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué preguntas sobre un vínculo preferirías que te hicieran en privado?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-singuion-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo puede alguien expresar que ya no desea continuar una relación íntima sin tener que justificarse?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Cómo puede alguien expresar que ya no desea continuar una relación íntima sin tener que justificarse?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-029",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa para ti la honestidad cuando diferentes personas tienen acuerdos diferentes?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "after": {
+        "text": "¿Qué significa para ti la honestidad cuando diferentes personas tienen acuerdos diferentes?",
+        "conceptCluster": "conflictos_acuerdos"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-singuion-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué parte de una conexión quieres poder decidir sin presión de las amistades?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Qué parte de una conexión quieres poder decidir sin presión de las amistades?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle hace que una conversación personal se sienta cómoda?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué detalle hace que una conversación personal se sienta cómoda?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-002",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué diferencia encuentras entre confianza y familiaridad?",
+        "conceptCluster": "familia_origen"
+      },
+      "after": {
+        "text": "¿Qué diferencia encuentras entre confianza y familiaridad?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de plática te ayuda a sentirte en libertad?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "after": {
+        "text": "¿Qué tipo de plática te ayuda a sentirte en libertad?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-004",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué palabra asocias con complicidad y por qué?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué palabra asocias con complicidad y por qué?",
+        "conceptCluster": "amor_vinculo"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-005",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué gesto te parece una muestra de atención genuina?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué gesto te parece una muestra de atención genuina?",
+        "conceptCluster": "apoyo_cuidado"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo prefieres que alguien te pregunte si te sientes a gusto?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo prefieres que alguien te pregunte si te sientes a gusto?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de ambiente facilita una conversación tranquila?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué tipo de ambiente facilita una conversación tranquila?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué disfrutas descubrir de una persona más allá de su apariencia?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "¿Qué disfrutas descubrir de una persona más allá de su apariencia?",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-009",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué frase usarías para cambiar de tema con elegancia?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué frase usarías para cambiar de tema con elegancia?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué es para ti una buena conversación privada?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué es para ti una buena conversación privada?",
+        "conceptCluster": "escucha_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia encuentras entre una conversación sensual y una conversación romántica?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué diferencia encuentras entre una conversación sensual y una conversación romántica?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te parece interesante de la diversidad de formas de vivir la intimidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te parece interesante de la diversidad de formas de vivir la intimidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué mito acerca del deseo te parece que merece dejarse atrás?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Qué mito acerca del deseo te parece que merece dejarse atrás?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-014",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué diferencia hay entre curiosidad y ganas de llevar algo a la práctica?",
+        "conceptCluster": "preferencias_cotidianas"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre curiosidad y ganas de llevar algo a la práctica?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué papel tiene el humor cuando se habla de temas íntimos?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué papel tiene el humor cuando se habla de temas íntimos?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-016",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo te gustaría que se respetara tu decisión de no hablar de una experiencia?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que se respetara tu decisión de no hablar de una experiencia?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-017",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te ayuda a conversar de sexualidad sin sentir que te están evaluando?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a conversar de sexualidad sin sentir que te están evaluando?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué suposición sobre la orientación o las preferencias de otra persona preferirías que nunca se hiciera?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué suposición sobre la orientación o las preferencias de otra persona preferirías que nunca se hiciera?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-019",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo diferencias el deseo propio de las expectativas de otras personas?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "after": {
+        "text": "¿Cómo diferencias el deseo propio de las expectativas de otras personas?",
+        "conceptCluster": "deseo_erotismo"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-020",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conversación sobre salud sexual debería resultar más natural entre adultos?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué conversación sobre salud sexual debería resultar más natural entre adultos?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-021",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa para ti disfrutar de una vida íntima sin compararla con la de nadie?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué significa para ti disfrutar de una vida íntima sin compararla con la de nadie?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-022",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo prefieres conversar sobre fantasías sin sentir que hay que cumplirlas?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Cómo prefieres conversar sobre fantasías sin sentir que hay que cumplirlas?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-023",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué condiciones hacen más fácil expresar una preferencia sexual con tranquilidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué condiciones hacen más fácil expresar una preferencia sexual con tranquilidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-024",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué diferencia hay entre compartir una inquietud íntima y tener que demostrar algo?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre compartir una inquietud íntima y tener que demostrar algo?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-025",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo te gustaría que una persona respondiera si cambias de opinión sobre una propuesta íntima?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que una persona respondiera si cambias de opinión sobre una propuesta íntima?",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-026",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué información de una relación íntima no tendría por qué conocer el grupo?",
+        "conceptCluster": "amistad_pertenencia"
+      },
+      "after": {
+        "text": "¿Qué acuerdos ayudan a proteger la privacidad de las relaciones cuando conversamos con amistades?",
+        "conceptCluster": "privacidad"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-027",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ideas sobre sexualidad has revisado al escuchar perspectivas diferentes?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué ideas sobre sexualidad has revisado al escuchar perspectivas diferentes?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-028",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo conversarías sobre cuidado sexual y acuerdos sin dar por hecho experiencias anteriores?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Cómo conversarías sobre cuidado sexual y acuerdos sin dar por hecho experiencias anteriores?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-bajollave-029",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué significa para ti que la intimidad no tenga que ajustarse a un guion de género?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "¿Qué expectativas de género te parece importante dejar fuera de la manera de vivir la intimidad?",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-bajollave-030",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría poder decir sobre tu vida íntima sin sentir que debes elegir una etiqueta?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué te gustaría poder decir sobre tu vida íntima sin sentir que debes elegir una etiqueta?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-001",
+      "status": "reformular",
+      "before": {
+        "text": "El grupo elige una palabra al azar. Con ella, inventa el nombre de una fiesta exclusiva.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Quien quiera propone una palabra al azar. Elijan una e inventen con ella el nombre de una fiesta exclusiva.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-002",
+      "status": "conservar",
+      "before": {
+        "text": "Describe tu estilo de conversación como si fuera una bebida de autor imaginaria.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Describe tu estilo de conversación como si fuera una bebida de autor imaginaria.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-003",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una línea de presentación para un personaje que llega a una fiesta sin conocer a nadie.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa una línea de presentación para un personaje que llega a una fiesta sin conocer a nadie.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-004",
+      "status": "metadatos",
+      "before": {
+        "text": "Imagina que ganas un premio a la cita más original de la historia. Improvisa tu discurso de agradecimiento.",
+        "conceptCluster": "coqueteo_citas"
+      },
+      "after": {
+        "text": "Imagina que ganas un premio a la cita más original de la historia. Improvisa tu discurso de agradecimiento.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-005",
+      "status": "metadatos",
+      "before": {
+        "text": "Inventen un saludo secreto para el grupo usando palabras o gestos, sin necesidad de tocarse.",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "Inventen un saludo secreto para el grupo usando palabras o gestos, sin necesidad de tocarse.",
+        "conceptCluster": "co_creacion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-006",
+      "status": "conservar",
+      "before": {
+        "text": "Cada persona que quiera elige una canción para la banda sonora de esta noche.",
+        "conceptCluster": "musica_arte"
+      },
+      "after": {
+        "text": "Cada persona que quiera elige una canción para la banda sonora de esta noche.",
+        "conceptCluster": "musica_arte"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-007",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa un nombre artístico para ti, con una historia completamente absurda.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un nombre artístico para ti, con una historia completamente absurda.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-008",
+      "status": "reformular",
+      "before": {
+        "text": "Describe una noche de fiesta en tres títulos de películas que tú inventes.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa tres títulos de películas que describan una fiesta: antes de llegar, durante el encuentro y al despedirte.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-009",
+      "status": "metadatos",
+      "before": {
+        "text": "Usa un objeto que tengas cerca como inspiración para inventar una comedia romántica en diez palabras.",
+        "conceptCluster": "amor_vinculo"
+      },
+      "after": {
+        "text": "Usa un objeto que tengas cerca como inspiración para inventar una comedia romántica en diez palabras.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-010",
+      "status": "reformular",
+      "before": {
+        "text": "El grupo te da dos palabras. Úsalas para improvisar una invitación que nadie esperaría.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Quien quiera propone una palabra. Elijan dos y úsalas para inventar una invitación inesperada.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-011",
+      "status": "conservar",
+      "before": {
+        "text": "Con quien quiera jugar, improvisen una escena en la que dos personajes intentan ganarse el cariño de un gato muy exigente.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Con quien quiera jugar, improvisen una escena en la que dos personajes intentan ganarse el cariño de un gato muy exigente.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-012",
+      "status": "conservar",
+      "before": {
+        "text": "Improvisa una declaración de admiración a un objeto absurdo con toda la elegancia posible.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Improvisa una declaración de admiración a un objeto absurdo con toda la elegancia posible.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-013",
+      "status": "reformular",
+      "before": {
+        "text": "Inventa una reseña de una cita de película, como si calificaras un restaurante: ambiente, conversación y momento más gracioso.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa una reseña de una cita de película como si calificaras un hotel: bienvenida, sorpresa y motivo para volver.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-014",
+      "status": "conservar",
+      "before": {
+        "text": "Quien quiera propone un título de película; otra persona inventa su final sorpresa.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Quien quiera propone un título de película; otra persona inventa su final sorpresa.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-015",
+      "status": "conservar",
+      "before": {
+        "text": "En una ronda rápida, cada persona que quiera dice una cualidad no física que le atrae.",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "after": {
+        "text": "En una ronda rápida, cada persona que quiera dice una cualidad no física que le atrae.",
+        "conceptCluster": "atraccion_fisica"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-016",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa una pregunta de entrevista para un personaje de comedia romántica y responde como ese personaje.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa una pregunta de entrevista para un personaje de comedia romántica y responde como ese personaje.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-017",
+      "status": "metadatos",
+      "before": {
+        "text": "Inventen tres palabras clave para una fiesta: una para sorpresa, una para risas y una para hacer una pausa.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen tres palabras clave para una fiesta: una para sorpresa, una para risas y una para hacer una pausa.",
+        "conceptCluster": "co_creacion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-018",
+      "status": "conservar",
+      "before": {
+        "text": "Imagina un producto absurdo para conquistar a un personaje de comedia. Inventa su eslogan.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Imagina un producto absurdo para conquistar a un personaje de comedia. Inventa su eslogan.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-019",
+      "status": "reformular",
+      "before": {
+        "text": "Digan una palabra que describa una noche memorable sin usar «fiesta» ni «romance».",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "after": {
+        "text": "Quien quiera dice una palabra que describa una noche memorable sin usar «fiesta» ni «romance».",
+        "conceptCluster": "recuerdos_anecdotas"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-020",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa el perfil de citas de un personaje de comedia: dos aficiones disparatadas y una virtud que te parezca atractiva.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa el perfil de citas de un personaje de comedia: dos aficiones disparatadas y una virtud que te parezca atractiva.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-021",
+      "status": "reformular",
+      "before": {
+        "text": "Con quien quiera improvisar, representen a dos personajes que prefieren planes distintos y encuentran una despedida divertida.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Con alguien que quiera jugar, inventen una escena breve: dos personajes quieren hacer planes distintos. ¿Cómo se despiden con humor y respeto?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-022",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa tres títulos de capítulos de una novela sobre dos amigos que desafían las etiquetas. Usa personajes inventados.",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "after": {
+        "text": "Inventa tres títulos de capítulos de una novela sobre dos amigos que desafían las etiquetas. Usa personajes inventados.",
+        "conceptCluster": "diversidad_relacional"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-023",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen una noche de fiesta imaginaria. Cada persona añade un giro inesperado hasta llegar a tres.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen una noche de fiesta imaginaria. Quien quiera añade un giro inesperado; intenten reunir tres.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-024",
+      "status": "reformular",
+      "before": {
+        "text": "Completa, si quieres: «Una conexión a mi manera sería como…». Elige una imagen o comparación que te represente.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Completa, si quieres: «Una conexión a mi manera sería como…». Puede ser un lugar, un objeto o una situación.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-025",
+      "status": "metadatos",
+      "before": {
+        "text": "Crea una frase ingeniosa para pedir más tiempo antes de responder una invitación.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Crea una frase ingeniosa para pedir más tiempo antes de responder una invitación.",
+        "conceptCluster": "consentimiento_limites"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-026",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa un dilema de coqueteo entre dos personajes de película. Los demás pueden proponer qué harían los personajes.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un dilema de coqueteo entre dos personajes de película. Los demás pueden proponer qué harían los personajes.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-027",
+      "status": "conservar",
+      "before": {
+        "text": "Inventa la última frase de una película sobre dos personas que se entienden sin tener que ponerle nombre a su vínculo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa la última frase de una película sobre dos personas que se entienden sin tener que ponerle nombre a su vínculo.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-028",
+      "status": "reformular",
+      "before": {
+        "text": "Improvisa un diálogo entre dos personajes que quieren cosas distintas de una relación y encuentran una despedida respetuosa.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventa un diálogo breve entre dos personajes que buscan cosas distintas en una relación. ¿Cómo pueden aclararlo con respeto sin prometer nada?",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-retos-029",
+      "status": "conservar",
+      "before": {
+        "text": "Inventen un nombre y un lema para un club imaginario donde cada quien pueda ser como es.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Inventen un nombre y un lema para un club imaginario donde cada quien pueda ser como es.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-retos-030",
+      "status": "reformular",
+      "before": {
+        "text": "Quienes quieran dicen una palabra que describa esta noche. Con ellas, inventen el título de su película.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "after": {
+        "text": "Quien quiera propone una palabra sobre esta noche. Combínenlas para inventar el título de una película.",
+        "conceptCluster": "improvisacion_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-attraction-013",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conversación te parece más atractiva: la que tiene ingenio, la que tiene misterio o la que tiene ternura?",
+        "conceptCluster": "coqueteo_preferencias"
+      },
+      "after": {
+        "text": "¿Qué conversación te parece más atractiva: la que tiene ingenio, la que tiene misterio o la que tiene ternura?",
+        "conceptCluster": "coqueteo_preferencias"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-attraction-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle de una cita de ficción te parece especialmente sugerente sin que haya contacto?",
+        "conceptCluster": "coqueteo_preferencias"
+      },
+      "after": {
+        "text": "¿Qué detalle de una cita de ficción te parece especialmente sugerente sin que haya contacto?",
+        "conceptCluster": "coqueteo_preferencias"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-attraction-015",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué frase de coqueteo inventarías para un personaje de una comedia romántica?",
+        "conceptCluster": "humor_ficcion"
+      },
+      "after": {
+        "text": "Inventa una frase de coqueteo para un personaje que siempre habla como detective de película.",
+        "conceptCluster": "humor_ficcion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-attraction-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué clase de complicidad te resulta interesante descubrir antes de acercarte más a alguien?",
+        "conceptCluster": "complicidad_adulta"
+      },
+      "after": {
+        "text": "¿Qué clase de complicidad te resulta interesante descubrir antes de acercarte más a alguien?",
+        "conceptCluster": "complicidad_adulta"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-boundaries-013",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo te gusta que alguien pregunte si prefieres seguir conversando o cambiar de tema?",
+        "conceptCluster": "limites_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué pregunta breve te gustaría escuchar cuando alguien nota que quieres cambiar de tema?",
+        "conceptCluster": "limites_comunicacion"
+      },
+      "note": "Ajuste de claridad, tema, variedad o participación voluntaria."
+    },
+    {
+      "id": "mid-boundaries-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia notas entre una invitación coqueta y una expectativa que te incomoda?",
+        "conceptCluster": "limites_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué diferencia notas entre una invitación coqueta y una expectativa que te incomoda?",
+        "conceptCluster": "limites_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-boundaries-015",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué respuesta amable darías si una persona cambia de idea en medio de una cita?",
+        "conceptCluster": "limites_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué respuesta amable darías si una persona cambia de idea en medio de una cita?",
+        "conceptCluster": "limites_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    },
+    {
+      "id": "mid-boundaries-016",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué ayuda a que hablar de una preferencia íntima no se convierta en una obligación de cumplirla?",
+        "conceptCluster": "limites_comunicacion"
+      },
+      "after": {
+        "text": "¿Qué ayuda a que hablar de una preferencia íntima no se convierta en una obligación de cumplirla?",
+        "conceptCluster": "limites_comunicacion"
+      },
+      "note": "Leída; sin cambio prioritario de texto/cluster."
+    }
+  ]
+}
