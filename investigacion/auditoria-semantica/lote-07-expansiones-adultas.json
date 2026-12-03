@@ -1,0 +1,2182 @@
+{
+  "date": "2026-12-03",
+  "scope": "144 expansion cards; text/cluster review and consent clarity, no empirical validation",
+  "files": {
+    "midnight-expansion.js": {
+      "sha": "5f08ee1aff31b332b94eeb6a3b7bafcee9953c30",
+      "total": 108,
+      "conservar": 55,
+      "reformular": 48,
+      "metadatos": 5
+    },
+    "couple-zone.js": {
+      "sha": "abd496acb0af994e63ff0c60fa39bcdb6bf042bd",
+      "total": 36,
+      "conservar": 8,
+      "reformular": 17,
+      "metadatos": 11
+    }
+  },
+  "cards": [
+    {
+      "id": "mid-attraction-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué detalle te hace mirar dos veces a alguien?",
+        "display": "¿Qué detalle te hace mirar dos veces a alguien?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué detalle te hace mirar dos veces a alguien?",
+        "display": "¿Qué detalle te hace mirar dos veces a alguien?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-attraction-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué forma de coquetear te resulta irresistible?",
+        "display": "¿Qué forma de coquetear te resulta irresistible?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué manera de mostrar interés te resulta especialmente atractiva?",
+        "display": "¿Qué manera de mostrar interés te resulta especialmente atractiva?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-attraction-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te atrae más: seguridad, humor o misterio?",
+        "display": "¿Qué te atrae más: seguridad, humor o misterio?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué te atrae más: seguridad, humor o misterio?",
+        "display": "¿Qué te atrae más: seguridad, humor o misterio?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-attraction-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cumplido sí te gustaría escuchar esta noche?",
+        "display": "¿Qué cumplido sí te gustaría escuchar esta noche?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué cumplido sí te gustaría escuchar esta noche?",
+        "display": "¿Qué cumplido sí te gustaría escuchar esta noche?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-attraction-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cuándo una conversación empieza a sentirse como coqueteo?",
+        "display": "¿Cuándo una conversación empieza a sentirse como coqueteo?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Cuándo una conversación empieza a sentirse como coqueteo?",
+        "display": "¿Cuándo una conversación empieza a sentirse como coqueteo?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-attraction-006",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué gesto pequeño puede encender tu interés?",
+        "display": "¿Qué gesto pequeño puede encender tu interés?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué gesto inesperado ha despertado tu interés por alguien?",
+        "display": "¿Qué gesto inesperado ha despertado tu interés por alguien?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-attraction-007",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia hay entre alguien guapo y alguien que te atrae?",
+        "display": "¿Qué diferencia hay entre alguien guapo y alguien que te atrae?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre encontrar a alguien físicamente atractivo y sentir atracción por esa persona?",
+        "display": "¿Qué diferencia hay entre encontrar a alguien físicamente atractivo y sentir atracción por esa persona?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-attraction-008",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gusta descubrir antes de dar el primer paso?",
+        "display": "¿Qué te gusta descubrir antes de dar el primer paso?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué te gusta descubrir de alguien antes de proponer una cita?",
+        "display": "¿Qué te gusta descubrir de alguien antes de proponer una cita?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-attraction-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te haría querer prolongar una primera cita?",
+        "display": "¿Qué te haría querer prolongar una primera cita?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué te haría querer prolongar una primera cita?",
+        "display": "¿Qué te haría querer prolongar una primera cita?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-attraction-010",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te hace perder el interés aunque exista atracción?",
+        "display": "¿Qué te hace perder el interés aunque exista atracción?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué actitud puede hacerte perder interés aunque exista atracción?",
+        "display": "¿Qué actitud puede hacerte perder interés aunque exista atracción?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-attraction-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te resulta más atractivo: una mirada o una buena conversación?",
+        "display": "¿Qué te resulta más atractivo: una mirada o una buena conversación?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Qué te resulta más atractivo: una mirada o una buena conversación?",
+        "display": "¿Qué te resulta más atractivo: una mirada o una buena conversación?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-attraction-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo notas que tú también estás coqueteando?",
+        "display": "¿Cómo notas que tú también estás coqueteando?",
+        "conceptCluster": "atraccion"
+      },
+      "after": {
+        "text": "¿Cómo notas que tú también estás coqueteando?",
+        "display": "¿Cómo notas que tú también estás coqueteando?",
+        "conceptCluster": "atraccion"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-voices-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te provoca más curiosidad: una voz suave o una risa contagiosa?",
+        "display": "¿Qué te provoca más curiosidad: una voz suave o una risa contagiosa?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué te provoca más curiosidad: una voz suave o una risa contagiosa?",
+        "display": "¿Qué te provoca más curiosidad: una voz suave o una risa contagiosa?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-voices-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Te gusta sostener la mirada o prefieres jugar a apartarla?",
+        "display": "¿Te gusta sostener la mirada o prefieres jugar a apartarla?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué te resulta más cómodo durante una conversación coqueta: mantener la mirada o apartarla de vez en cuando?",
+        "display": "¿Qué te resulta más cómodo durante una conversación coqueta: mantener la mirada o apartarla de vez en cuando?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-voices-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase sencilla puede sonar muy coqueta según cómo se diga?",
+        "display": "¿Qué frase sencilla puede sonar muy coqueta según cómo se diga?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué frase sencilla puede sonar muy coqueta según cómo se diga?",
+        "display": "¿Qué frase sencilla puede sonar muy coqueta según cómo se diga?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-voices-004",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gustaría que alguien te dijera al oído?",
+        "display": "¿Qué te gustaría que alguien te dijera al oído?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "Si quieres compartirlo, ¿qué tipo de palabras te gustaría escuchar en un momento de cercanía?",
+        "display": "Si quieres compartirlo, ¿qué tipo de palabras te gustaría escuchar en un momento de cercanía?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-voices-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tono de voz te parece más seductor?",
+        "display": "¿Qué tono de voz te parece más seductor?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué tono de voz te parece más seductor?",
+        "display": "¿Qué tono de voz te parece más seductor?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-voices-006",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo te das cuenta de que alguien quiere acercarse?",
+        "display": "¿Cómo te das cuenta de que alguien quiere acercarse?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Cómo preguntarías si alguien quiere acercarse, sin interpretar sus gestos como permiso?",
+        "display": "¿Cómo preguntarías si alguien quiere acercarse, sin interpretar sus gestos como permiso?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-voices-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué mirada te hace sonreír sin querer?",
+        "display": "¿Qué mirada te hace sonreír sin querer?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué mirada te hace sonreír sin querer?",
+        "display": "¿Qué mirada te hace sonreír sin querer?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-voices-008",
+      "status": "reformular",
+      "before": {
+        "text": "¿Prefieres que alguien sea directo o que deje pistas?",
+        "display": "¿Prefieres que alguien sea directo o que deje pistas?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Prefieres que alguien exprese interés directamente o que primero haya un poco de misterio?",
+        "display": "¿Prefieres que alguien exprese interés directamente o que primero haya un poco de misterio?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-voices-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué canción pondrías para cambiar el ambiente?",
+        "display": "¿Qué canción pondrías para cambiar el ambiente?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué canción pondrías para cambiar el ambiente?",
+        "display": "¿Qué canción pondrías para cambiar el ambiente?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-voices-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué silencio entre dos personas puede sentirse cómodo?",
+        "display": "¿Qué silencio entre dos personas puede sentirse cómodo?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué silencio entre dos personas puede sentirse cómodo?",
+        "display": "¿Qué silencio entre dos personas puede sentirse cómodo?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-voices-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué palabra te gusta escuchar de alguien que te atrae?",
+        "display": "¿Qué palabra te gusta escuchar de alguien que te atrae?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué palabra te gusta escuchar de alguien que te atrae?",
+        "display": "¿Qué palabra te gusta escuchar de alguien que te atrae?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-voices-012",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué señal te hace sentir que el coqueteo es mutuo?",
+        "display": "¿Qué señal te hace sentir que el coqueteo es mutuo?",
+        "conceptCluster": "voz_miradas"
+      },
+      "after": {
+        "text": "¿Qué pregunta te ayudaría a confirmar que el interés es mutuo?",
+        "display": "¿Qué pregunta te ayudaría a confirmar que el interés es mutuo?",
+        "conceptCluster": "voz_miradas"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-proximity-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tipo de abrazo te hace sentir especialmente bien?",
+        "display": "¿Qué tipo de abrazo te hace sentir especialmente bien?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Qué tipo de abrazo te hace sentir especialmente bien?",
+        "display": "¿Qué tipo de abrazo te hace sentir especialmente bien?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-proximity-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué contacto cotidiano puede sentirse íntimo contigo?",
+        "display": "¿Qué contacto cotidiano puede sentirse íntimo contigo?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Qué contacto cotidiano puede sentirse íntimo contigo?",
+        "display": "¿Qué contacto cotidiano puede sentirse íntimo contigo?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-proximity-003",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué parte de tu cuerpo prefieres que nadie toque sin preguntar?",
+        "display": "¿Qué parte de tu cuerpo prefieres que nadie toque sin preguntar?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que alguien preguntara antes de tocarte? No tienes que nombrar ninguna parte de tu cuerpo.",
+        "display": "¿Cómo te gustaría que alguien preguntara antes de tocarte? No tienes que nombrar ninguna parte de tu cuerpo.",
+        "conceptCluster": "cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-proximity-004",
+      "status": "reformular",
+      "before": {
+        "text": "¿Prefieres tomarse de la mano o un abrazo largo?",
+        "display": "¿Prefieres tomarse de la mano o un abrazo largo?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "Si te apetece el contacto, ¿prefieres tomar una mano o compartir un abrazo? También vale ninguna.",
+        "display": "Si te apetece el contacto, ¿prefieres tomar una mano o compartir un abrazo? También vale ninguna.",
+        "conceptCluster": "cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-proximity-005",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te hace sentir cómodo cuando alguien se acerca?",
+        "display": "¿Qué te hace sentir cómodo cuando alguien se acerca?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Qué te ayuda a sentir comodidad cuando alguien te propone acercarse?",
+        "display": "¿Qué te ayuda a sentir comodidad cuando alguien te propone acercarse?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-proximity-006",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gustaría preguntar antes de un primer beso?",
+        "display": "¿Qué te gustaría preguntar antes de un primer beso?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que alguien preguntara antes de un primer beso?",
+        "display": "¿Cómo te gustaría que alguien preguntara antes de un primer beso?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-proximity-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gesto de cuidado puede sentirse sensual?",
+        "display": "¿Qué gesto de cuidado puede sentirse sensual?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Qué gesto de cuidado puede sentirse sensual?",
+        "display": "¿Qué gesto de cuidado puede sentirse sensual?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-proximity-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia hay para ti entre cercanía y confianza?",
+        "display": "¿Qué diferencia hay para ti entre cercanía y confianza?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay para ti entre cercanía y confianza?",
+        "display": "¿Qué diferencia hay para ti entre cercanía y confianza?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-proximity-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué contacto te resulta agradable cuando ya hay confianza?",
+        "display": "¿Qué contacto te resulta agradable cuando ya hay confianza?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Qué contacto te resulta agradable cuando ya hay confianza?",
+        "display": "¿Qué contacto te resulta agradable cuando ya hay confianza?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-proximity-010",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué tipo de caricia prefieres evitar?",
+        "display": "¿Qué tipo de caricia prefieres evitar?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Cómo prefieres comunicar que no quieres un tipo de contacto?",
+        "display": "¿Cómo prefieres comunicar que no quieres un tipo de contacto?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-proximity-011",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué necesitas para sentirte seguro al explorar algo nuevo?",
+        "display": "¿Qué necesitas para sentirte seguro al explorar algo nuevo?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Qué necesitas para sentir seguridad al conversar sobre algo nuevo?",
+        "display": "¿Qué necesitas para sentir seguridad al conversar sobre algo nuevo?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-proximity-012",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te gusta más: acercarte lentamente o recibir una invitación clara?",
+        "display": "¿Qué te gusta más: acercarte lentamente o recibir una invitación clara?",
+        "conceptCluster": "cercania"
+      },
+      "after": {
+        "text": "¿Qué prefieres cuando existe interés mutuo: ir despacio o hablar claramente sobre lo que les apetece?",
+        "display": "¿Qué prefieres cuando existe interés mutuo: ir despacio o hablar claramente sobre lo que les apetece?",
+        "conceptCluster": "cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-fantasy-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia hay para ti entre una fantasía romántica y una fantasía sexual?",
+        "display": "¿Qué diferencia hay para ti entre una fantasía romántica y una fantasía sexual?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay para ti entre una fantasía romántica y una fantasía sexual?",
+        "display": "¿Qué diferencia hay para ti entre una fantasía romántica y una fantasía sexual?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-fantasy-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Tienes alguna fantasía que prefieras conservar solo en la imaginación?",
+        "display": "¿Tienes alguna fantasía que prefieras conservar solo en la imaginación?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué importancia tiene para ti poder conservar una fantasía en privado?",
+        "display": "¿Qué importancia tiene para ti poder conservar una fantasía en privado?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-fantasy-003",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia hay entre algo que te da curiosidad y algo que harías?",
+        "display": "¿Qué diferencia hay entre algo que te da curiosidad y algo que harías?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Cómo explicarías la diferencia entre sentir curiosidad por algo y decidir hacerlo?",
+        "display": "¿Cómo explicarías la diferencia entre sentir curiosidad por algo y decidir hacerlo?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-fantasy-004",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué ambiente te ayuda a conectar con el deseo?",
+        "display": "¿Qué ambiente te ayuda a conectar con el deseo?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué ambiente te ayuda a conectar con el deseo?",
+        "display": "¿Qué ambiente te ayuda a conectar con el deseo?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-fantasy-005",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué fantasía te daría curiosidad conversar sin comprometerte a realizarla?",
+        "display": "¿Qué fantasía te daría curiosidad conversar sin comprometerte a realizarla?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué condiciones te ayudarían a hablar de una fantasía sin comprometerte a realizarla?",
+        "display": "¿Qué condiciones te ayudarían a hablar de una fantasía sin comprometerte a realizarla?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-fantasy-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Crees que las fantasías sexuales necesitan tener un significado profundo?",
+        "display": "¿Crees que las fantasías sexuales necesitan tener un significado profundo?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Crees que las fantasías sexuales necesitan tener un significado profundo?",
+        "display": "¿Crees que las fantasías sexuales necesitan tener un significado profundo?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-fantasy-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te parece más estimulante: lo inesperado o lo planeado?",
+        "display": "¿Qué te parece más estimulante: lo inesperado o lo planeado?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué te parece más estimulante: lo inesperado o lo planeado?",
+        "display": "¿Qué te parece más estimulante: lo inesperado o lo planeado?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-fantasy-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Hay algo que antes te intrigaba y hoy ya no?",
+        "display": "¿Hay algo que antes te intrigaba y hoy ya no?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Hay algo que antes te intrigaba y hoy ya no?",
+        "display": "¿Hay algo que antes te intrigaba y hoy ya no?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-fantasy-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué opinas de la diversidad de intereses eróticos entre personas adultas?",
+        "display": "¿Qué opinas de la diversidad de intereses eróticos entre personas adultas?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué opinas de la diversidad de intereses eróticos entre personas adultas?",
+        "display": "¿Qué opinas de la diversidad de intereses eróticos entre personas adultas?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-fantasy-010",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te hace sentir deseado sin necesidad de contacto?",
+        "display": "¿Qué te hace sentir deseado sin necesidad de contacto?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué gesto o palabra te hace sentir que existe interés mutuo sin necesidad de contacto?",
+        "display": "¿Qué gesto o palabra te hace sentir que existe interés mutuo sin necesidad de contacto?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-fantasy-011",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué tema de sexualidad crees que debería poder conversarse sin vergüenza?",
+        "display": "¿Qué tema de sexualidad crees que debería poder conversarse sin vergüenza?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Qué tema de sexualidad crees que debería poder conversarse sin vergüenza?",
+        "display": "¿Qué tema de sexualidad crees que debería poder conversarse sin vergüenza?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-fantasy-012",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué fantasía de otra persona escucharías con curiosidad y sin juzgar?",
+        "display": "¿Qué fantasía de otra persona escucharías con curiosidad y sin juzgar?",
+        "conceptCluster": "fantasias"
+      },
+      "after": {
+        "text": "¿Cómo responderías con respeto si alguien comparte una fantasía que no coincide con tus intereses?",
+        "display": "¿Cómo responderías con respeto si alguien comparte una fantasía que no coincide con tus intereses?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-desire-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia encuentras entre atracción sexual, deseo y enamoramiento?",
+        "display": "¿Qué diferencia encuentras entre atracción sexual, deseo y enamoramiento?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Qué diferencia encuentras entre atracción sexual, deseo y enamoramiento?",
+        "display": "¿Qué diferencia encuentras entre atracción sexual, deseo y enamoramiento?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-desire-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué lo apaga aunque exista mucha atracción?",
+        "display": "¿Qué lo apaga aunque exista mucha atracción?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Qué puede apagar tu deseo aunque exista atracción?",
+        "display": "¿Qué puede apagar tu deseo aunque exista atracción?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-desire-003",
+      "status": "reformular",
+      "before": {
+        "text": "¿Te gusta que el coqueteo dure o prefieres ir al grano?",
+        "display": "¿Te gusta que el coqueteo dure o prefieres ir al grano?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Disfrutas más de un coqueteo que dura un rato o de hablar directamente sobre el interés mutuo?",
+        "display": "¿Disfrutas más de un coqueteo que dura un rato o de hablar directamente sobre el interés mutuo?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-desire-004",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué diferencia notas entre querer besar y querer conocer?",
+        "display": "¿Qué diferencia notas entre querer besar y querer conocer?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Qué diferencia notas entre sentir atracción y querer conocer mejor a alguien?",
+        "display": "¿Qué diferencia notas entre sentir atracción y querer conocer mejor a alguien?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-desire-005",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te hace sentir deseado de una forma agradable?",
+        "display": "¿Qué te hace sentir deseado de una forma agradable?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Qué muestra de interés te hace sentir que te desean sin presionarte?",
+        "display": "¿Qué muestra de interés te hace sentir que te desean sin presionarte?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-desire-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo ha cambiado tu manera de entender el placer sexual con el tiempo?",
+        "display": "¿Cómo ha cambiado tu manera de entender el placer sexual con el tiempo?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Cómo ha cambiado tu manera de entender el placer sexual con el tiempo?",
+        "display": "¿Cómo ha cambiado tu manera de entender el placer sexual con el tiempo?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-desire-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué necesitas para expresar lo que te gusta?",
+        "display": "¿Qué necesitas para expresar lo que te gusta?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Qué necesitas para expresar lo que te gusta?",
+        "display": "¿Qué necesitas para expresar lo que te gusta?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-desire-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cambia en tu deseo cuando hay confianza?",
+        "display": "¿Qué cambia en tu deseo cuando hay confianza?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Qué cambia en tu deseo cuando hay confianza?",
+        "display": "¿Qué cambia en tu deseo cuando hay confianza?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-desire-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué expectativa social sobre el desempeño sexual te parece absurda?",
+        "display": "¿Qué expectativa social sobre el desempeño sexual te parece absurda?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Qué expectativa social sobre el desempeño sexual te parece absurda?",
+        "display": "¿Qué expectativa social sobre el desempeño sexual te parece absurda?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-desire-010",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te gustaría que alguien preguntara antes de acercarse?",
+        "display": "¿Qué te gustaría que alguien preguntara antes de acercarse?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que alguien preguntara antes de acercarse?",
+        "display": "¿Qué te gustaría que alguien preguntara antes de acercarse?",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-desire-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Prefieres hablar de tus preferencias sexuales con humor o de manera directa?",
+        "display": "¿Prefieres hablar de tus preferencias sexuales con humor o de manera directa?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Prefieres hablar de tus preferencias sexuales con humor o de manera directa?",
+        "display": "¿Prefieres hablar de tus preferencias sexuales con humor o de manera directa?",
+        "conceptCluster": "deseo"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-desire-012",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cómo comunicas que hoy no tienes ganas sin lastimar a nadie?",
+        "display": "¿Cómo comunicas que hoy no tienes ganas sin lastimar a nadie?",
+        "conceptCluster": "deseo"
+      },
+      "after": {
+        "text": "¿Cómo prefieres expresar que hoy no tienes ganas, sin tener que justificarte?",
+        "display": "¿Cómo prefieres expresar que hoy no tienes ganas, sin tener que justificarte?",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-confess-001",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cuál ha sido tu coqueteo más torpe?",
+        "display": "¿Cuál ha sido tu coqueteo más torpe?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Hay alguna anécdota de coqueteo torpe que te dé risa recordar?",
+        "display": "¿Hay alguna anécdota de coqueteo torpe que te dé risa recordar?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-confess-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué mensaje atrevido escribiste y nunca enviaste?",
+        "display": "¿Qué mensaje atrevido escribiste y nunca enviaste?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "Si quieres, inventa o recuerda un mensaje coqueto que decidiste no enviar. No hace falta mostrar mensajes reales.",
+        "display": "Si quieres, inventa o recuerda un mensaje coqueto que decidiste no enviar. No hace falta mostrar mensajes reales.",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-confess-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cita empezó mal y terminó sorprendiéndote?",
+        "display": "¿Qué cita empezó mal y terminó sorprendiéndote?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué cita empezó mal y terminó sorprendiéndote?",
+        "display": "¿Qué cita empezó mal y terminó sorprendiéndote?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-confess-004",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué malentendido romántico ahora te da risa?",
+        "display": "¿Qué malentendido romántico ahora te da risa?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué malentendido romántico ahora te da risa?",
+        "display": "¿Qué malentendido romántico ahora te da risa?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-confess-005",
+      "status": "reformular",
+      "before": {
+        "text": "¿Alguna vez confundiste amabilidad con coqueteo?",
+        "display": "¿Alguna vez confundiste amabilidad con coqueteo?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué aprendiste de alguna señal de interés que interpretaste mal, si te apetece contarlo?",
+        "display": "¿Qué aprendiste de alguna señal de interés que interpretaste mal, si te apetece contarlo?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-confess-006",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué cumplido recuerdas años después?",
+        "display": "¿Qué cumplido recuerdas años después?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué cumplido recuerdas años después?",
+        "display": "¿Qué cumplido recuerdas años después?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-confess-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué gusto tuyo te daba pena admitir antes?",
+        "display": "¿Qué gusto tuyo te daba pena admitir antes?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué gusto tuyo te daba pena admitir antes?",
+        "display": "¿Qué gusto tuyo te daba pena admitir antes?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-confess-008",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué primera impresión tuya suele estar equivocada?",
+        "display": "¿Qué primera impresión tuya suele estar equivocada?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué detalle suele hacerte cambiar una primera impresión?",
+        "display": "¿Qué detalle suele hacerte cambiar una primera impresión?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-confess-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría que los demás entendieran de tu manera de ligar?",
+        "display": "¿Qué te gustaría que los demás entendieran de tu manera de ligar?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que los demás entendieran de tu manera de ligar?",
+        "display": "¿Qué te gustaría que los demás entendieran de tu manera de ligar?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-confess-010",
+      "status": "reformular",
+      "before": {
+        "text": "¿Cuál fue tu señal más evidente que nadie entendió?",
+        "display": "¿Cuál fue tu señal más evidente que nadie entendió?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Recuerdas una ocasión en que intentaste expresar interés y la otra persona no lo entendió? Puedes pasar.",
+        "display": "¿Recuerdas una ocasión en que intentaste expresar interés y la otra persona no lo entendió? Puedes pasar.",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-confess-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué conversación te hizo cambiar de opinión sobre alguien?",
+        "display": "¿Qué conversación te hizo cambiar de opinión sobre alguien?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué conversación te hizo cambiar de opinión sobre alguien?",
+        "display": "¿Qué conversación te hizo cambiar de opinión sobre alguien?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-confess-012",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué te atreves a decir hoy que antes callabas?",
+        "display": "¿Qué te atreves a decir hoy que antes callabas?",
+        "conceptCluster": "confesiones"
+      },
+      "after": {
+        "text": "¿Qué opinión sobre las citas te resulta más fácil expresar hoy que antes?",
+        "display": "¿Qué opinión sobre las citas te resulta más fácil expresar hoy que antes?",
+        "conceptCluster": "confesiones"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-boundaries-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué significa para ti un sí entusiasta?",
+        "display": "¿Qué significa para ti un sí entusiasta?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué significa para ti un sí entusiasta?",
+        "display": "¿Qué significa para ti un sí entusiasta?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-boundaries-002",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué frase usarías para pedir bajar la intensidad?",
+        "display": "¿Qué frase usarías para pedir bajar la intensidad?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué frase usarías para pedir bajar la intensidad?",
+        "display": "¿Qué frase usarías para pedir bajar la intensidad?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-boundaries-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué prefieres: preguntar antes de un beso o recibir la pregunta?",
+        "display": "¿Qué prefieres: preguntar antes de un beso o recibir la pregunta?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué prefieres: preguntar antes de un beso o recibir la pregunta?",
+        "display": "¿Qué prefieres: preguntar antes de un beso o recibir la pregunta?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-boundaries-004",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué tema íntimo prefieres reservar para una conversación privada?",
+        "display": "¿Qué tema íntimo prefieres reservar para una conversación privada?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Cómo prefieres indicar que un tema íntimo es privado, sin decir de qué tema se trata?",
+        "display": "¿Cómo prefieres indicar que un tema íntimo es privado, sin decir de qué tema se trata?",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-boundaries-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo te gusta que reaccionen cuando dices que no?",
+        "display": "¿Cómo te gusta que reaccionen cuando dices que no?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Cómo te gusta que reaccionen cuando dices que no?",
+        "display": "¿Cómo te gusta que reaccionen cuando dices que no?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-boundaries-006",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué señal te indica que conviene detener un reto?",
+        "display": "¿Qué señal te indica que conviene detener un reto?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Cómo podrías decir que quieres detener un reto, incluso si acabas de aceptar?",
+        "display": "¿Cómo podrías decir que quieres detener un reto, incluso si acabas de aceptar?",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-boundaries-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué necesitas saber antes de un encuentro con alguien nuevo?",
+        "display": "¿Qué necesitas saber antes de un encuentro con alguien nuevo?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué necesitas saber antes de un encuentro con alguien nuevo?",
+        "display": "¿Qué necesitas saber antes de un encuentro con alguien nuevo?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-boundaries-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué harías para que una persona nueva se sienta incluida?",
+        "display": "¿Qué harías para que una persona nueva se sienta incluida?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué harías para que una persona nueva se sienta incluida?",
+        "display": "¿Qué harías para que una persona nueva se sienta incluida?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-boundaries-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué diferencia hay entre un reto divertido y uno incómodo?",
+        "display": "¿Qué diferencia hay entre un reto divertido y uno incómodo?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay entre un reto divertido y uno incómodo?",
+        "display": "¿Qué diferencia hay entre un reto divertido y uno incómodo?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-boundaries-010",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué acuerdo ayuda a que un grupo juegue sin presión?",
+        "display": "¿Qué acuerdo ayuda a que un grupo juegue sin presión?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué acuerdo ayuda a que un grupo juegue sin presión?",
+        "display": "¿Qué acuerdo ayuda a que un grupo juegue sin presión?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-boundaries-011",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué pregunta te gustaría poder pasar sin explicaciones?",
+        "display": "¿Qué pregunta te gustaría poder pasar sin explicaciones?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué respuesta te gustaría escuchar cuando decides pasar una pregunta? No hace falta decir cuál.",
+        "display": "¿Qué respuesta te gustaría escuchar cuando decides pasar una pregunta? No hace falta decir cuál.",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-boundaries-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué es algo que nunca debería darse por hecho en una cita?",
+        "display": "¿Qué es algo que nunca debería darse por hecho en una cita?",
+        "conceptCluster": "limites"
+      },
+      "after": {
+        "text": "¿Qué es algo que nunca debería darse por hecho en una cita?",
+        "display": "¿Qué es algo que nunca debería darse por hecho en una cita?",
+        "conceptCluster": "limites"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-whisper-001",
+      "status": "reformular",
+      "before": {
+        "text": "Si ambos quieren, dile a alguien al oído un cumplido concreto.",
+        "display": "Si ambos quieren, dile a alguien al oído un cumplido concreto.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, comparte un cumplido concreto. Pueden decirlo en voz baja desde su lugar o elegir no hacerlo.",
+        "display": "Si ambas personas quieren, comparte un cumplido concreto. Pueden decirlo en voz baja desde su lugar o elegir no hacerlo.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-whisper-002",
+      "status": "reformular",
+      "before": {
+        "text": "Pide permiso y sostén la mirada de alguien durante cinco segundos; luego sonrían.",
+        "display": "Pide permiso y sostén la mirada de alguien durante cinco segundos; luego sonrían.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, intercambien una mirada breve. Pueden apartarla o parar en cualquier momento; también vale describir una mirada imaginaria.",
+        "display": "Si ambas personas quieren, intercambien una mirada breve. Pueden apartarla o parar en cualquier momento; también vale describir una mirada imaginaria.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-whisper-003",
+      "status": "conservar",
+      "before": {
+        "text": "Invita a alguien a inventar contigo una frase de ligue deliberadamente mala.",
+        "display": "Invita a alguien a inventar contigo una frase de ligue deliberadamente mala.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Invita a alguien a inventar contigo una frase de ligue deliberadamente mala.",
+        "display": "Invita a alguien a inventar contigo una frase de ligue deliberadamente mala.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-whisper-004",
+      "status": "reformular",
+      "before": {
+        "text": "Si la otra persona acepta, dile en voz baja qué te gustaría conocer de ella.",
+        "display": "Si la otra persona acepta, dile en voz baja qué te gustaría conocer de ella.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Pregunta si alguien quiere recibir una pregunta ligera sobre sus gustos. Si acepta, hazla en voz normal o baja, sin acercarte si no quiere.",
+        "display": "Pregunta si alguien quiere recibir una pregunta ligera sobre sus gustos. Si acepta, hazla en voz normal o baja, sin acercarte si no quiere.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-whisper-005",
+      "status": "conservar",
+      "before": {
+        "text": "Elige a alguien que quiera jugar y pregúntale qué tipo de coqueteo prefiere.",
+        "display": "Elige a alguien que quiera jugar y pregúntale qué tipo de coqueteo prefiere.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Elige a alguien que quiera jugar y pregúntale qué tipo de coqueteo prefiere.",
+        "display": "Elige a alguien que quiera jugar y pregúntale qué tipo de coqueteo prefiere.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-whisper-006",
+      "status": "reformular",
+      "before": {
+        "text": "Con permiso, siéntate junto a alguien y cuéntale una anécdota de una cita.",
+        "display": "Con permiso, siéntate junto a alguien y cuéntale una anécdota de una cita.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Invita a alguien a escuchar una anécdota de una cita. Si ambas personas quieren, pueden sentarse cerca; también pueden quedarse en sus lugares.",
+        "display": "Invita a alguien a escuchar una anécdota de una cita. Si ambas personas quieren, pueden sentarse cerca; también pueden quedarse en sus lugares.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-whisper-007",
+      "status": "reformular",
+      "before": {
+        "text": "Pide a alguien que elija: una pregunta atrevida o un cumplido sincero.",
+        "display": "Pide a alguien que elija: una pregunta atrevida o un cumplido sincero.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Invita a una persona voluntaria a elegir una pregunta coqueta, un cumplido o pasar. Puede cambiar de opción.",
+        "display": "Invita a una persona voluntaria a elegir una pregunta coqueta, un cumplido o pasar. Puede cambiar de opción.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-whisper-008",
+      "status": "conservar",
+      "before": {
+        "text": "Haz una invitación imaginaria a una cita sin mencionar restaurantes ni películas.",
+        "display": "Haz una invitación imaginaria a una cita sin mencionar restaurantes ni películas.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Haz una invitación imaginaria a una cita sin mencionar restaurantes ni películas.",
+        "display": "Haz una invitación imaginaria a una cita sin mencionar restaurantes ni películas.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-whisper-009",
+      "status": "reformular",
+      "before": {
+        "text": "Si ambos aceptan, acércate a su oído y susurra una pregunta que pueda responder o pasar.",
+        "display": "Si ambos aceptan, acércate a su oído y susurra una pregunta que pueda responder o pasar.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Si alguien quiere participar, inventa una pregunta coqueta que pueda responder o pasar. Pueden compartirla desde sus lugares.",
+        "display": "Si alguien quiere participar, inventa una pregunta coqueta que pueda responder o pasar. Pueden compartirla desde sus lugares.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-whisper-010",
+      "status": "reformular",
+      "before": {
+        "text": "Invita a alguien a intercambiar tres miradas: curiosidad, complicidad y humor.",
+        "display": "Invita a alguien a intercambiar tres miradas: curiosidad, complicidad y humor.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, representen o describan tres miradas imaginarias: curiosidad, complicidad y humor.",
+        "display": "Si ambas personas quieren, representen o describan tres miradas imaginarias: curiosidad, complicidad y humor.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-whisper-011",
+      "status": "reformular",
+      "before": {
+        "text": "Si ambos están de acuerdo, siéntate en su regazo y responde qué hace especial una conexión.",
+        "display": "Si ambos están de acuerdo, siéntate en su regazo y responde qué hace especial una conexión.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Invita a alguien que quiera participar a conversar sobre qué hace especial una conexión. Pueden elegir la distancia que les resulte cómoda.",
+        "display": "Invita a alguien que quiera participar a conversar sobre qué hace especial una conexión. Pueden elegir la distancia que les resulte cómoda.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-whisper-012",
+      "status": "reformular",
+      "before": {
+        "text": "Pide permiso para tomar una mano unos segundos y después di qué te hace sentir en confianza.",
+        "display": "Pide permiso para tomar una mano unos segundos y después di qué te hace sentir en confianza.",
+        "conceptCluster": "retos_cercania"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, pueden tomar sus manos unos segundos o quedarse sin contacto. Después, quien quiera dice qué le hace sentir confianza.",
+        "display": "Si ambas personas quieren, pueden tomar sus manos unos segundos o quedarse sin contacto. Después, quien quiera dice qué le hace sentir confianza.",
+        "conceptCluster": "retos_cercania"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-zone-001",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué importancia tiene el orgasmo en tu idea de una experiencia sexual satisfactoria?",
+        "display": "¿Qué importancia tiene el orgasmo en tu idea de una experiencia sexual satisfactoria?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué importancia tiene el orgasmo en tu idea de una experiencia sexual satisfactoria?",
+        "display": "¿Qué importancia tiene el orgasmo en tu idea de una experiencia sexual satisfactoria?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-zone-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Hay alguna fantasía sexual que prefieras disfrutar únicamente en tu imaginación?",
+        "display": "¿Hay alguna fantasía sexual que prefieras disfrutar únicamente en tu imaginación?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué te parece importante respetar cuando alguien decide conservar una fantasía solo en su imaginación?",
+        "display": "¿Qué te parece importante respetar cuando alguien decide conservar una fantasía solo en su imaginación?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-zone-003",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué opinión tienes sobre incorporar juguetes sexuales a una relación?",
+        "display": "¿Qué opinión tienes sobre incorporar juguetes sexuales a una relación?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué opinión tienes sobre incorporar juguetes sexuales a una relación?",
+        "display": "¿Qué opinión tienes sobre incorporar juguetes sexuales a una relación?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-zone-004",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te hace sentir que puedes decir que no sin consecuencias?",
+        "display": "¿Qué te hace sentir que puedes decir que no sin consecuencias?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué te hace sentir que puedes decir que no sin consecuencias?",
+        "display": "¿Qué te hace sentir que puedes decir que no sin consecuencias?",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-zone-005",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué preferencia sexual te gustaría poder expresar sin sentir vergüenza?",
+        "display": "¿Qué preferencia sexual te gustaría poder expresar sin sentir vergüenza?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué preferencia sexual te gustaría poder expresar sin sentir vergüenza?",
+        "display": "¿Qué preferencia sexual te gustaría poder expresar sin sentir vergüenza?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-zone-006",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué límites nunca deberían negociarse durante un juego?",
+        "display": "¿Qué límites nunca deberían negociarse durante un juego?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué regla debe cumplirse siempre cuando alguien cambia de opinión durante el juego?",
+        "display": "¿Qué regla debe cumplirse siempre cuando alguien cambia de opinión durante el juego?",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-zone-007",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué piensas sobre hablar de fetiches y BDSM sin dar por hecho que alguien quiera practicarlos?",
+        "display": "¿Qué piensas sobre hablar de fetiches y BDSM sin dar por hecho que alguien quiera practicarlos?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué piensas sobre hablar de fetiches y BDSM sin dar por hecho que alguien quiera practicarlos?",
+        "display": "¿Qué piensas sobre hablar de fetiches y BDSM sin dar por hecho que alguien quiera practicarlos?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-zone-008",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué diferencia hay para ti entre curiosidad y consentimiento?",
+        "display": "¿Qué diferencia hay para ti entre curiosidad y consentimiento?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué diferencia hay para ti entre curiosidad y consentimiento?",
+        "display": "¿Qué diferencia hay para ti entre curiosidad y consentimiento?",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-zone-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué mito sobre la masturbación te gustaría que dejara de repetirse?",
+        "display": "¿Qué mito sobre la masturbación te gustaría que dejara de repetirse?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué mito sobre la masturbación te gustaría que dejara de repetirse?",
+        "display": "¿Qué mito sobre la masturbación te gustaría que dejara de repetirse?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-zone-010",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué señales te hacen preferir detenerte, aunque al principio dijeras que sí?",
+        "display": "¿Qué señales te hacen preferir detenerte, aunque al principio dijeras que sí?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Cómo prefieres comunicar que quieres detener una interacción, aunque al principio dijeras que sí?",
+        "display": "¿Cómo prefieres comunicar que quieres detener una interacción, aunque al principio dijeras que sí?",
+        "conceptCluster": "limites"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "mid-zone-011",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué piensas sobre la exclusividad sexual y los acuerdos de no monogamia?",
+        "display": "¿Qué piensas sobre la exclusividad sexual y los acuerdos de no monogamia?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué piensas sobre la exclusividad sexual y los acuerdos de no monogamia?",
+        "display": "¿Qué piensas sobre la exclusividad sexual y los acuerdos de no monogamia?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "mid-zone-012",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué tabú sexual crees que dificulta hablar del placer con naturalidad?",
+        "display": "¿Qué tabú sexual crees que dificulta hablar del placer con naturalidad?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "after": {
+        "text": "¿Qué tabú sexual crees que dificulta hablar del placer con naturalidad?",
+        "display": "¿Qué tabú sexual crees que dificulta hablar del placer con naturalidad?",
+        "conceptCluster": "zona_prohibida"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "pareja-zone-001",
+      "status": "reformular",
+      "before": {
+        "text": "Si esta noche pudieras pedirme algo atrevido sin temor a que te juzgue, ¿qué sería?",
+        "display": "Si esta noche pudieras pedirme algo atrevido sin temor a que te juzgue, ¿qué sería?",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "Si quieres, ¿qué propuesta te gustaría poder conversar conmigo esta noche, sin esperar que la acepte?",
+        "display": "Si quieres, ¿qué propuesta te gustaría poder conversar conmigo esta noche, sin esperar que la acepte?",
+        "conceptCluster": "deseo_compartido"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-002",
+      "status": "reformular",
+      "before": {
+        "text": "¿Qué aspecto de nuestra vida sexual te gustaría conocer mejor del otro?",
+        "display": "¿Qué aspecto de nuestra vida sexual te gustaría conocer mejor del otro?",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "¿Qué te gustaría comprender mejor de nuestra manera de vivir la intimidad?",
+        "display": "¿Qué te gustaría comprender mejor de nuestra manera de vivir la intimidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-003",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué importancia tiene para ti el orgasmo cuando compartimos intimidad?",
+        "display": "¿Qué importancia tiene para ti el orgasmo cuando compartimos intimidad?",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "¿Qué importancia tiene para ti el orgasmo cuando compartimos intimidad?",
+        "display": "¿Qué importancia tiene para ti el orgasmo cuando compartimos intimidad?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-004",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cómo te gustaría hablar de nuestras preferencias sexuales sin convertirlas en obligaciones?",
+        "display": "¿Cómo te gustaría hablar de nuestras preferencias sexuales sin convertirlas en obligaciones?",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría hablar de nuestras preferencias sexuales sin convertirlas en obligaciones?",
+        "display": "¿Cómo te gustaría hablar de nuestras preferencias sexuales sin convertirlas en obligaciones?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-005",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué fantasía te gustaría contarme primero, sin sentir que tenemos que realizarla?",
+        "display": "¿Qué fantasía te gustaría contarme primero, sin sentir que tenemos que realizarla?",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "¿Qué fantasía te gustaría contarme primero, sin sentir que tenemos que realizarla?",
+        "display": "¿Qué fantasía te gustaría contarme primero, sin sentir que tenemos que realizarla?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-006",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué opinas sobre incorporar juguetes sexuales a nuestra vida íntima?",
+        "display": "¿Qué opinas sobre incorporar juguetes sexuales a nuestra vida íntima?",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "¿Qué opinas sobre incorporar juguetes sexuales a nuestra vida íntima?",
+        "display": "¿Qué opinas sobre incorporar juguetes sexuales a nuestra vida íntima?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-007",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te gustaría que te dijera al oído en un momento a solas?",
+        "display": "¿Qué te gustaría que te dijera al oído en un momento a solas?",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que te dijera al oído en un momento a solas?",
+        "display": "¿Qué te gustaría que te dijera al oído en un momento a solas?",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-008",
+      "status": "conservar",
+      "before": {
+        "text": "¿Cómo te gustaría que tomara la iniciativa alguna vez?",
+        "display": "¿Cómo te gustaría que tomara la iniciativa alguna vez?",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "¿Cómo te gustaría que tomara la iniciativa alguna vez?",
+        "display": "¿Cómo te gustaría que tomara la iniciativa alguna vez?",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "pareja-zone-009",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te gustaría que yo comprendiera sobre tu manera de experimentar el placer?",
+        "display": "¿Qué te gustaría que yo comprendiera sobre tu manera de experimentar el placer?",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que yo comprendiera sobre tu manera de experimentar el placer?",
+        "display": "¿Qué te gustaría que yo comprendiera sobre tu manera de experimentar el placer?",
+        "conceptCluster": "deseo_compartido"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "pareja-zone-010",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te gustaría explorar a tu ritmo y qué prefieres mantener solo en la imaginación?",
+        "display": "¿Qué te gustaría explorar a tu ritmo y qué prefieres mantener solo en la imaginación?",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "¿Qué te gustaría explorar a tu ritmo y qué prefieres mantener solo en la imaginación?",
+        "display": "¿Qué te gustaría explorar a tu ritmo y qué prefieres mantener solo en la imaginación?",
+        "conceptCluster": "fantasias"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-011",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué prejuicio sobre el sexo te gustaría dejar fuera de nuestra relación?",
+        "display": "¿Qué prejuicio sobre el sexo te gustaría dejar fuera de nuestra relación?",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "¿Qué prejuicio sobre el sexo te gustaría dejar fuera de nuestra relación?",
+        "display": "¿Qué prejuicio sobre el sexo te gustaría dejar fuera de nuestra relación?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-012",
+      "status": "conservar",
+      "before": {
+        "text": "Si tuvieras que diseñar una noche completamente nuestra, ¿con qué empezarías?",
+        "display": "Si tuvieras que diseñar una noche completamente nuestra, ¿con qué empezarías?",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "Si tuvieras que diseñar una noche completamente nuestra, ¿con qué empezarías?",
+        "display": "Si tuvieras que diseñar una noche completamente nuestra, ¿con qué empezarías?",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "pareja-zone-013",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué tipo de contacto te gusta cuando estamos a solas, y cuál prefieres evitar?",
+        "display": "¿Qué tipo de contacto te gusta cuando estamos a solas, y cuál prefieres evitar?",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "¿Qué tipo de contacto te gusta cuando estamos a solas, y cuál prefieres evitar?",
+        "display": "¿Qué tipo de contacto te gusta cuando estamos a solas, y cuál prefieres evitar?",
+        "conceptCluster": "limites_intimos"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-014",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué pregunta sobre tus deseos te gustaría que me atreviera a hacerte?",
+        "display": "¿Qué pregunta sobre tus deseos te gustaría que me atreviera a hacerte?",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "¿Qué pregunta sobre tus deseos te gustaría que me atreviera a hacerte?",
+        "display": "¿Qué pregunta sobre tus deseos te gustaría que me atreviera a hacerte?",
+        "conceptCluster": "tension_romantica"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "pareja-zone-015",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué opinión tienes sobre hablar de masturbación dentro de nuestra relación?",
+        "display": "¿Qué opinión tienes sobre hablar de masturbación dentro de nuestra relación?",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "¿Qué opinión tienes sobre hablar de masturbación dentro de nuestra relación?",
+        "display": "¿Qué opinión tienes sobre hablar de masturbación dentro de nuestra relación?",
+        "conceptCluster": "sexualidad_comunicacion"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-016",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Cuál es el límite que más tranquilidad te da saber que voy a respetar?",
+        "display": "¿Cuál es el límite que más tranquilidad te da saber que voy a respetar?",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "¿Cuál es el límite que más tranquilidad te da saber que voy a respetar?",
+        "display": "¿Cuál es el límite que más tranquilidad te da saber que voy a respetar?",
+        "conceptCluster": "limites_intimos"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-017",
+      "status": "metadatos",
+      "before": {
+        "text": "¿Qué te gustaría que supiera sobre tus intereses eróticos y tus límites?",
+        "display": "¿Qué te gustaría que supiera sobre tus intereses eróticos y tus límites?",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "¿Qué te gustaría que supiera sobre tus intereses eróticos y tus límites?",
+        "display": "¿Qué te gustaría que supiera sobre tus intereses eróticos y tus límites?",
+        "conceptCluster": "limites_intimos"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-018",
+      "status": "conservar",
+      "before": {
+        "text": "¿Qué te parece más tentador: una sorpresa acordada o anticipar juntos lo que vendrá?",
+        "display": "¿Qué te parece más tentador: una sorpresa acordada o anticipar juntos lo que vendrá?",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "¿Qué te parece más tentador: una sorpresa acordada o anticipar juntos lo que vendrá?",
+        "display": "¿Qué te parece más tentador: una sorpresa acordada o anticipar juntos lo que vendrá?",
+        "conceptCluster": "tension_romantica"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "pareja-zone-019",
+      "status": "reformular",
+      "before": {
+        "text": "Si ambos quieren, acérquense tanto como les resulte cómodo. Sin tocarse, digan qué les gustaría que pasara a continuación.",
+        "display": "Si ambos quieren, acérquense tanto como les resulte cómodo. Sin tocarse, digan qué les gustaría que pasara a continuación.",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, elijan una distancia cómoda. Quien quiera puede decir qué le gustaría hacer después, sin que sea un compromiso.",
+        "display": "Si ambas personas quieren, elijan una distancia cómoda. Quien quiera puede decir qué le gustaría hacer después, sin que sea un compromiso.",
+        "conceptCluster": "limites_intimos"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-020",
+      "status": "reformular",
+      "before": {
+        "text": "Propón un beso sin decir dónde. La otra persona decide si quiere, dónde y cuándo; también puede elegir solo una sonrisa.",
+        "display": "Propón un beso sin decir dónde. La otra persona decide si quiere, dónde y cuándo; también puede elegir solo una sonrisa.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "Si quieres, pregunta a tu pareja si le apetece un beso. Puede decir que no, elegir otro gesto o pasar. Solo háganlo si ambas personas quieren.",
+        "display": "Si quieres, pregunta a tu pareja si le apetece un beso. Puede decir que no, elegir otro gesto o pasar. Solo háganlo si ambas personas quieren.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-021",
+      "status": "reformular",
+      "before": {
+        "text": "Mírense durante diez segundos. Luego, cada uno completa: «Me dan ganas de acercarme cuando tú…».",
+        "display": "Mírense durante diez segundos. Luego, cada uno completa: «Me dan ganas de acercarme cuando tú…».",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, intercambien una mirada breve. Después, quien quiera completa: «Me gusta sentir cercanía cuando…». También pueden pasar.",
+        "display": "Si ambas personas quieren, intercambien una mirada breve. Después, quien quiera completa: «Me gusta sentir cercanía cuando…». También pueden pasar.",
+        "conceptCluster": "deseo_compartido"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-022",
+      "status": "conservar",
+      "before": {
+        "text": "Si ambos aceptan, bailen muy cerca una canción imaginaria. Quien quiera puede marcar la distancia; sin contacto también vale.",
+        "display": "Si ambos aceptan, bailen muy cerca una canción imaginaria. Quien quiera puede marcar la distancia; sin contacto también vale.",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "Si ambos aceptan, bailen muy cerca una canción imaginaria. Quien quiera puede marcar la distancia; sin contacto también vale.",
+        "display": "Si ambos aceptan, bailen muy cerca una canción imaginaria. Quien quiera puede marcar la distancia; sin contacto también vale.",
+        "conceptCluster": "tension_romantica"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "pareja-zone-023",
+      "status": "reformular",
+      "before": {
+        "text": "Dile al oído una invitación atrevida. Si no desean acercarse, escríbela o dilo en voz baja desde tu lugar.",
+        "display": "Dile al oído una invitación atrevida. Si no desean acercarse, escríbela o dilo en voz baja desde tu lugar.",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "Si tu pareja quiere escuchar una invitación romántica, compártela desde una distancia cómoda. No implica aceptar la propuesta.",
+        "display": "Si tu pareja quiere escuchar una invitación romántica, compártela desde una distancia cómoda. No implica aceptar la propuesta.",
+        "conceptCluster": "limites_intimos"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-024",
+      "status": "reformular",
+      "before": {
+        "text": "Invita a tu pareja a sentarse en tu regazo por unos segundos, solo si ambos quieren. Alternativa: siéntense frente a frente y mírense.",
+        "display": "Invita a tu pareja a sentarse en tu regazo por unos segundos, solo si ambos quieren. Alternativa: siéntense frente a frente y mírense.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, elijan cómo sentarse para compartir un momento de conversación. Pueden quedarse frente a frente o pasar.",
+        "display": "Si ambas personas quieren, elijan cómo sentarse para compartir un momento de conversación. Pueden quedarse frente a frente o pasar.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-025",
+      "status": "conservar",
+      "before": {
+        "text": "Pídele permiso para tomar su mano y guiarla en un baile de veinte segundos. Si prefiere no tocarse, improvisen a distancia.",
+        "display": "Pídele permiso para tomar su mano y guiarla en un baile de veinte segundos. Si prefiere no tocarse, improvisen a distancia.",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "Pídele permiso para tomar su mano y guiarla en un baile de veinte segundos. Si prefiere no tocarse, improvisen a distancia.",
+        "display": "Pídele permiso para tomar su mano y guiarla en un baile de veinte segundos. Si prefiere no tocarse, improvisen a distancia.",
+        "conceptCluster": "deseo_compartido"
+      },
+      "note": "Leída; sin cambio prioritario."
+    },
+    {
+      "id": "pareja-zone-026",
+      "status": "reformular",
+      "before": {
+        "text": "Inventen una palabra secreta para decir «quiero acercarme» y otra para decir «prefiero parar». Pruébenlas en una situación imaginaria.",
+        "display": "Inventen una palabra secreta para decir «quiero acercarme» y otra para decir «prefiero parar». Pruébenlas en una situación imaginaria.",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "Inventen una frase para invitar a acercarse y otra para pedir una pausa. Practiquen cómo responder a cualquiera con respeto.",
+        "display": "Inventen una frase para invitar a acercarse y otra para pedir una pausa. Practiquen cómo responder a cualquiera con respeto.",
+        "conceptCluster": "tension_romantica"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-027",
+      "status": "reformular",
+      "before": {
+        "text": "Por turnos, propongan un gesto romántico que les parezca audaz. El otro puede aceptarlo, cambiarlo o pasarlo.",
+        "display": "Por turnos, propongan un gesto romántico que les parezca audaz. El otro puede aceptarlo, cambiarlo o pasarlo.",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "Por turnos, si quieren, propongan un gesto romántico. La otra persona puede aceptarlo, proponer una alternativa o pasar. Solo se realiza con acuerdo de ambas.",
+        "display": "Por turnos, si quieren, propongan un gesto romántico. La otra persona puede aceptarlo, proponer una alternativa o pasar. Solo se realiza con acuerdo de ambas.",
+        "conceptCluster": "limites_intimos"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-028",
+      "status": "reformular",
+      "before": {
+        "text": "Si los dos quieren, compartan un abrazo largo. Después digan qué hizo que se sintieran cómodos; también pueden describir el abrazo ideal.",
+        "display": "Si los dos quieren, compartan un abrazo largo. Después digan qué hizo que se sintieran cómodos; también pueden describir el abrazo ideal.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, compartan un abrazo o descríbanlo sin contacto. Después, quien quiera cuenta qué le hace sentir comodidad.",
+        "display": "Si ambas personas quieren, compartan un abrazo o descríbanlo sin contacto. Después, quien quiera cuenta qué le hace sentir comodidad.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-029",
+      "status": "reformular",
+      "before": {
+        "text": "Susurra una frase de coqueteo que nunca hayas usado. Si a tu pareja le gusta, puede pedirte que la repitas.",
+        "display": "Susurra una frase de coqueteo que nunca hayas usado. Si a tu pareja le gusta, puede pedirte que la repitas.",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "Pregunta si tu pareja quiere escuchar una frase de coqueteo inventada. Si acepta, dila desde una distancia cómoda; también pueden pasar.",
+        "display": "Pregunta si tu pareja quiere escuchar una frase de coqueteo inventada. Si acepta, dila desde una distancia cómoda; también pueden pasar.",
+        "conceptCluster": "deseo_compartido"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-030",
+      "status": "reformular",
+      "before": {
+        "text": "Con la aprobación de ambos, dense un beso en el lugar no íntimo que elijan. También pueden limitarse a contar dónde habría sido.",
+        "display": "Con la aprobación de ambos, dense un beso en el lugar no íntimo que elijan. También pueden limitarse a contar dónde habría sido.",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, acuerden un beso o un gesto de cariño no íntimo. Pueden cambiar de idea o pasar en cualquier momento.",
+        "display": "Si ambas personas quieren, acuerden un beso o un gesto de cariño no íntimo. Pueden cambiar de idea o pasar en cualquier momento.",
+        "conceptCluster": "tension_romantica"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-031",
+      "status": "reformular",
+      "before": {
+        "text": "Elige entre decir «quiero que me beses» o «quiero besarte». La otra persona responde con un sí, un quizá o un no, sin presión.",
+        "display": "Elige entre decir «quiero que me beses» o «quiero besarte». La otra persona responde con un sí, un quizá o un no, sin presión.",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "Si quieres, pregunta si a tu pareja le apetece un beso. Un quizá significa esperar; un no se respeta sin insistir.",
+        "display": "Si quieres, pregunta si a tu pareja le apetece un beso. Un quizá significa esperar; un no se respeta sin insistir.",
+        "conceptCluster": "limites_intimos"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-032",
+      "status": "reformular",
+      "before": {
+        "text": "Acuerden un gesto que signifique «más cerca» y otro «así está bien». Ensayen cómo expresar el límite sin incomodidad.",
+        "display": "Acuerden un gesto que signifique «más cerca» y otro «así está bien». Ensayen cómo expresar el límite sin incomodidad.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "Acuerden cómo preguntar si quieren acercarse y cómo decir «hasta aquí». Un gesto no sustituye confirmar el consentimiento.",
+        "display": "Acuerden cómo preguntar si quieren acercarse y cómo decir «hasta aquí». Un gesto no sustituye confirmar el consentimiento.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-033",
+      "status": "reformular",
+      "before": {
+        "text": "Descríbele a tu pareja una escena romántica que te gustaría vivir juntos, pero deja que elija el desenlace.",
+        "display": "Descríbele a tu pareja una escena romántica que te gustaría vivir juntos, pero deja que elija el desenlace.",
+        "conceptCluster": "deseo_compartido"
+      },
+      "after": {
+        "text": "Si quieres, describe una escena romántica imaginaria. Tu pareja puede proponer un desenlace distinto o pasar.",
+        "display": "Si quieres, describe una escena romántica imaginaria. Tu pareja puede proponer un desenlace distinto o pasar.",
+        "conceptCluster": "deseo_compartido"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-034",
+      "status": "reformular",
+      "before": {
+        "text": "Por turnos, digan tres cosas: algo que desean, algo que les intriga y algo que hoy no quieren hacer.",
+        "display": "Por turnos, digan tres cosas: algo que desean, algo que les intriga y algo que hoy no quieren hacer.",
+        "conceptCluster": "tension_romantica"
+      },
+      "after": {
+        "text": "Por turnos, quien quiera comparte una idea que le gusta, algo que le da curiosidad o algo que hoy prefiere evitar. No hace falta responder las tres.",
+        "display": "Por turnos, quien quiera comparte una idea que le gusta, algo que le da curiosidad o algo que hoy prefiere evitar. No hace falta responder las tres.",
+        "conceptCluster": "tension_romantica"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-035",
+      "status": "reformular",
+      "before": {
+        "text": "Si ambos quieren, acerquen sus rostros sin llegar a besarse. La primera persona que lo desee puede detener el momento con una palabra.",
+        "display": "Si ambos quieren, acerquen sus rostros sin llegar a besarse. La primera persona que lo desee puede detener el momento con una palabra.",
+        "conceptCluster": "limites_intimos"
+      },
+      "after": {
+        "text": "Si ambas personas quieren, elijan una distancia cómoda para mirarse. Cualquiera puede apartarse o pedir una pausa en cualquier momento.",
+        "display": "Si ambas personas quieren, elijan una distancia cómoda para mirarse. Cualquiera puede apartarse o pedir una pausa en cualquier momento.",
+        "conceptCluster": "limites_intimos"
+      },
+      "note": "Claridad, privacidad, variedad o consentimiento concreto y reversible."
+    },
+    {
+      "id": "pareja-zone-036",
+      "status": "conservar",
+      "before": {
+        "text": "Elige una caricia no íntima que te guste y pregunta si tu pareja quiere compartirla. Si no, descríbanla en lugar de hacerla.",
+        "display": "Elige una caricia no íntima que te guste y pregunta si tu pareja quiere compartirla. Si no, descríbanla en lugar de hacerla.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "after": {
+        "text": "Elige una caricia no íntima que te guste y pregunta si tu pareja quiere compartirla. Si no, descríbanla en lugar de hacerla.",
+        "display": "Elige una caricia no íntima que te guste y pregunta si tu pareja quiere compartirla. Si no, descríbanla en lugar de hacerla.",
+        "conceptCluster": "coqueteo_privado"
+      },
+      "note": "Leída; sin cambio prioritario."
+    }
+  ]
+}
