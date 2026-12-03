@@ -87,3 +87,6 @@ Homologar códigos, ampliar bibliografía de 2020–2026, revisar individualment
 
 ## RC8.9.3 — auditoría editorial de cartas especiales
 - Se inspeccionaron las 111 cartas: se reescribieron 96 (8 tipos de dinámica); los 15 comodines conservan su función. Preguntas de Cómplices identifican a la persona protagonista, opciones paralelas y concretas; propuestas de Medianoche nivel 1 más sociales y apropiadas para adultos, sin cambiar permisos, niveles, IDs ni metadatos. Se sincronizó la entrada autónoma. No equivale a validación empírica de atractivo o comprensión.
+
+## RC8.9.4 — revisión transversal del catálogo
+- Se analizaron las 1,865 cartas de 46 bancos (43 temáticos y 3 especiales) con controles estructurales y búsqueda de duplicados normalizados. Se inspeccionaron muestras de todos los bancos, las consignas problemáticas y el contenido de Caos/Retos de Medianoche. 62 reformulaciones adicionales y 96 especiales de RC8.9.3; los 15 comodines conservan su mecánica. Identificadores, permisos, dimensiones y metadatos sin cambios. Se conserva el inventario. No equivale a validación humana exhaustiva de cada carta ni a prueba empírica de diversión. Auditoría con antes/después en RC8.9.4-AUDITORIA-EDITORIAL.json.

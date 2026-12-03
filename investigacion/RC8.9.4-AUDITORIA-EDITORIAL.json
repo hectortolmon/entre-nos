@@ -1,0 +1,383 @@
+{
+  "scope": {
+    "cards": 1865,
+    "deckCount": 46,
+    "method": "Automated full-catalog checks (identity, exact normalized duplication, form, length); editorial inspection of all deck samples, flagged items, and 60 Caos/Retos de Medianoche prompts. Not a card-by-card human validation.",
+    "specialRevision": 96,
+    "specialWildcardsUnchanged": 15
+  },
+  "changes": [
+    {
+      "id": "momentos-017",
+      "file": "cards.js",
+      "before": "Si estas fechas te recuerdan a alguien que extrañas, puedes contar un detalle bonito o elegir pasar.",
+      "after": "Si estas fechas te recuerdan a alguien que extrañas, ¿qué recuerdo bonito te gustaría compartir? También puedes pasar."
+    },
+    {
+      "id": "conexion-070",
+      "file": "cards.js",
+      "before": "Elige un gesto sencillo que podamos hacer para escucharnos mejor hoy.",
+      "after": "¿Qué gesto sencillo nos ayudaría a escucharnos mejor hoy?"
+    },
+    {
+      "id": "recuerdos-044",
+      "file": "cards.js",
+      "before": "Cuenta una vez que una regla inventada por ti hizo más divertido un juego.",
+      "after": "¿Recuerdas una vez en que inventaste una regla para hacer un juego más divertido?"
+    },
+    {
+      "id": "recuerdos-053",
+      "file": "cards.js",
+      "before": "Si te apetece, recuerda un gesto amable que recibiste durante un día triste.",
+      "after": "Si te apetece contarlo, ¿qué gesto amable te ayudó durante un día triste?"
+    },
+    {
+      "id": "humor-048",
+      "file": "cards.js",
+      "before": "Cuenta, si quieres, una confusión de chat sin leer mensajes reales ni identificar a otras personas.",
+      "after": "¿Recuerdas alguna confusión graciosa por chat que puedas contar sin revelar mensajes privados ni nombres?"
+    },
+    {
+      "id": "verdad-054",
+      "file": "cards.js",
+      "before": "Cada quien describe la diferencia entre un coqueteo divertido y uno incómodo.",
+      "after": "¿Qué distingue, para ti, un coqueteo divertido de uno incómodo?"
+    },
+    {
+      "id": "amistad-082",
+      "file": "cards.js",
+      "before": "Si alguien quiere compartir algo bonito de su día, otra persona puede celebrarlo sin hacer más preguntas.",
+      "after": "Quien quiera comparte algo bonito de su día. Los demás pueden celebrarlo con un gesto o una palabra amable, sin pedir explicaciones."
+    },
+    {
+      "id": "amistad-026",
+      "file": "cards.js",
+      "before": "Dile a alguien qué cualidad suya te inspira, sin convertirlo en broma.",
+      "after": "Dile a alguien qué cualidad suya admiras y, si quieres, cuenta cuándo la notaste."
+    },
+    {
+      "id": "retos-070",
+      "file": "cards.js",
+      "before": "Acuerden un pequeño plan para volver a conectar, sin que sea una obligación.",
+      "after": "Propongan un pequeño plan para volver a verse. Elijan uno que les entusiasme, sin compromiso."
+    },
+    {
+      "id": "futuro-036",
+      "file": "cards.js",
+      "before": "¿Qué tipo de jardín te gustaría tener?",
+      "after": "Si pudieras diseñar un rincón al aire libre para descansar, ¿cómo sería?"
+    },
+    {
+      "id": "futuro-070",
+      "file": "cards.js",
+      "before": "¿Qué sueño te gustaría compartir sin convertirlo aún en obligación?",
+      "after": "¿Qué sueño todavía no tienes decidido, pero disfrutas imaginar?"
+    },
+    {
+      "id": "momentos-028",
+      "file": "cards.js",
+      "before": "Cada persona puede compartir una intención realista para el próximo año.",
+      "after": "Quien quiera comparte algo que le gustaría hacer el próximo año."
+    },
+    {
+      "id": "momentos-070",
+      "file": "cards.js",
+      "before": "¿Qué deseo para nosotros te gustaría expresar sin convertirlo en promesa?",
+      "after": "¿Qué te ilusionaría vivir con nosotros, aunque todavía no haya un plan?"
+    },
+    {
+      "id": "verdad-018",
+      "file": "cards.js",
+      "before": "Si otra persona acepta expresamente, intercambien una mirada breve; cualquiera puede detenerse. También pueden inventar una escena ficticia.",
+      "after": "Si ambas personas quieren, intercambien una mirada breve. Pueden detenerse o inventar una escena en su lugar."
+    },
+    {
+      "id": "mid-chispa-015",
+      "file": "cards.js",
+      "before": "Improvisa una entrevista de revista a tu versión más carismática; responde una pregunta ficticia.",
+      "after": "Imagina que una revista te entrevista sobre tu encanto personal. Inventa la pregunta y responde con humor."
+    },
+    {
+      "id": "mid-chispa-018",
+      "file": "cards.js",
+      "before": "Si quieres, cuenta una conversación que te hizo cambiar una primera impresión, sin identificar a nadie.",
+      "after": "¿Recuerdas una conversación que cambió tu primera impresión de alguien? Cuéntala si quieres, sin nombres."
+    },
+    {
+      "id": "mid-caos-002",
+      "file": "cards.js",
+      "before": "Inventen una telenovela de tres episodios protagonizada por una botella de agua, una lámpara y una cita tardía.",
+      "after": "Inventen el título de una telenovela sobre una cita que salió de control. Cada persona aporta un giro gracioso."
+    },
+    {
+      "id": "mid-caos-004",
+      "file": "cards.js",
+      "before": "Haz el horóscopo ficticio de un personaje que siempre olvida responder mensajes.",
+      "after": "Inventa el horóscopo de alguien que siempre tarda una eternidad en responder mensajes."
+    },
+    {
+      "id": "mid-caos-007",
+      "file": "cards.js",
+      "before": "Interpreta a un personaje de película que descubre que reservó la mesa equivocada.",
+      "after": "Actúa como si llegaras a una cita y descubrieras que reservaste la mesa equivocada. ¿Cómo salvarías el momento?"
+    },
+    {
+      "id": "mid-caos-010",
+      "file": "cards.js",
+      "before": "Ponle voz de anuncio radiofónico a una receta para la cita más aburrida del mundo.",
+      "after": "Improvisa un anuncio de radio que venda la cita más aburrida del mundo como un plan irresistible."
+    },
+    {
+      "id": "mid-caos-011",
+      "file": "cards.js",
+      "before": "Con otra persona voluntaria, improvisen una cita ficticia interrumpida por un anuncio de aeropuerto.",
+      "after": "Con alguien que quiera improvisar, inventen una cita en el aeropuerto: anuncian un cambio de vuelo en el peor momento."
+    },
+    {
+      "id": "mid-caos-013",
+      "file": "cards.js",
+      "before": "Haz una audición ficticia para coquetear utilizando exclusivamente frases de oficina.",
+      "after": "Improvisa una frase de conquista usando únicamente expresiones que escucharías en una oficina."
+    },
+    {
+      "id": "mid-caos-015",
+      "file": "cards.js",
+      "before": "Inventen el título y la sinopsis de una comedia sobre una aplicación de citas que recomienda plantas.",
+      "after": "Inventen el nombre y el eslogan de una aplicación de citas que encuentra parejas para plantas."
+    },
+    {
+      "id": "mid-caos-016",
+      "file": "cards.js",
+      "before": "Crea un menú de tres platillos con nombres de personajes de telenovela.",
+      "after": "Inventa tres nombres de platillos para un restaurante temático de comedias románticas. Presenta tu favorito."
+    },
+    {
+      "id": "mid-caos-017",
+      "file": "cards.js",
+      "before": "Presenta el concurso ficticio «La peor primera impresión». No nomines a nadie presente.",
+      "after": "Presenta un premio imaginario a la peor primera impresión de película. Describe la escena sin señalar a nadie real."
+    },
+    {
+      "id": "mid-caos-018",
+      "file": "cards.js",
+      "before": "Inventa la biografía de un alter ego que resuelve desastres románticos.",
+      "after": "Inventa el nombre y el lema de un personaje especialista en salvar citas desastrosas."
+    },
+    {
+      "id": "mid-caos-019",
+      "file": "cards.js",
+      "before": "Elijan una palabra inocente e inventen tres maneras dramáticas de pronunciarla.",
+      "after": "Elijan una palabra cotidiana. Cada quien prueba una forma distinta de decirla como si fuera el final de una telenovela."
+    },
+    {
+      "id": "mid-caos-020",
+      "file": "cards.js",
+      "before": "Cuenten una escena de coqueteo ficticia alternando narradores; cada turno añade un giro.",
+      "after": "Dos personas que quieran jugar inventan un encuentro de película. Alternen frases y añadan un giro inesperado."
+    },
+    {
+      "id": "mid-caos-021",
+      "file": "cards.js",
+      "before": "Inventa un diálogo sobre atracción mutua con la formalidad de una junta de accionistas.",
+      "after": "Improvisa un anuncio formal de que dos personajes se gustan, como si presentaras los resultados de una empresa."
+    },
+    {
+      "id": "mid-caos-022",
+      "file": "cards.js",
+      "before": "Improvisa una reseña de cinco estrellas de una conexión ficticia sin etiquetas.",
+      "after": "Inventa una reseña de cinco estrellas sobre una cita de película: ¿qué la hizo tan divertida?"
+    },
+    {
+      "id": "mid-caos-023",
+      "file": "cards.js",
+      "before": "Narra dos finales alternativos para una cita ficticia: uno romántico y otro de amistad.",
+      "after": "Inventa dos finales para una primera cita de película: uno romántico y otro en el que se hacen amigos."
+    },
+    {
+      "id": "mid-caos-025",
+      "file": "cards.js",
+      "before": "Crea el titular gracioso de una revista ficticia sobre los mitos de las relaciones casuales.",
+      "after": "Inventa el titular de una revista de humor sobre una idea absurda que la gente tiene de las citas."
+    },
+    {
+      "id": "mid-caos-026",
+      "file": "cards.js",
+      "before": "Inventa el titular de una columna de consejos sobre citas cuyo mensaje sea que nadie tiene que interpretar señales confusas.",
+      "after": "Inventa un consejo breve y gracioso para alguien que intenta descifrar indirectas en una cita."
+    },
+    {
+      "id": "mid-caos-027",
+      "file": "cards.js",
+      "before": "Haz el tráiler de una comedia sobre tres amistades con ideas distintas de lo que es una cita.",
+      "after": "Inventa el tráiler de una comedia sobre tres amigos que organizan citas completamente distintas."
+    },
+    {
+      "id": "mid-caos-028",
+      "file": "cards.js",
+      "before": "En una escena ficticia, alguien recibe un «no» y responde con buen humor sin insistir.",
+      "after": "Improvisa cómo un personaje recibe un rechazo con elegancia y cambia de tema sin insistir."
+    },
+    {
+      "id": "mid-caos-030",
+      "file": "cards.js",
+      "before": "Inventen el lema de una fiesta en la que cualquiera puede cambiar de plan sin dar explicaciones.",
+      "after": "Inventen el lema de una fiesta donde cada quien puede cambiar de plan y seguir disfrutando."
+    },
+    {
+      "id": "mid-retos-001",
+      "file": "cards.js",
+      "before": "Elijan una palabra al azar y conviértanla en un nombre de evento VIP ficticio.",
+      "after": "El grupo elige una palabra al azar. Con ella, inventa el nombre de una fiesta exclusiva."
+    },
+    {
+      "id": "mid-retos-004",
+      "file": "cards.js",
+      "before": "Haz un discurso de aceptación de un premio a la cita más original que jamás ocurrió.",
+      "after": "Imagina que ganas un premio a la cita más original de la historia. Improvisa tu discurso de agradecimiento."
+    },
+    {
+      "id": "mid-retos-005",
+      "file": "cards.js",
+      "before": "Crea un saludo de club nocturno sin contacto físico ni necesidad de levantarse.",
+      "after": "Inventen un saludo secreto para el grupo usando palabras o gestos, sin necesidad de tocarse."
+    },
+    {
+      "id": "mid-retos-008",
+      "file": "cards.js",
+      "before": "Describe una noche de fiesta usando tres nombres de películas inventadas.",
+      "after": "Describe una noche de fiesta en tres títulos de películas que tú inventes."
+    },
+    {
+      "id": "mid-retos-009",
+      "file": "cards.js",
+      "before": "En diez palabras, crea el argumento de una comedia romántica con un objeto cercano.",
+      "after": "Usa un objeto que tengas cerca como inspiración para inventar una comedia romántica en diez palabras."
+    },
+    {
+      "id": "mid-retos-010",
+      "file": "cards.js",
+      "before": "El grupo aporta dos palabras; conviértelas en una invitación divertida a una reunión ficticia.",
+      "after": "El grupo te da dos palabras. Úsalas para improvisar una invitación que nadie esperaría."
+    },
+    {
+      "id": "mid-retos-011",
+      "file": "cards.js",
+      "before": "Si otra persona quiere participar, inventen un diálogo de dos personajes que intentan impresionar a un gato.",
+      "after": "Con quien quiera jugar, improvisen una escena en la que dos personajes intentan ganarse el cariño de un gato muy exigente."
+    },
+    {
+      "id": "mid-retos-013",
+      "file": "cards.js",
+      "before": "Haz una reseña de restaurante sobre una cita ficticia, calificando ambiente y sentido del humor.",
+      "after": "Inventa una reseña de una cita de película, como si calificaras un restaurante: ambiente, conversación y momento más gracioso."
+    },
+    {
+      "id": "mid-retos-014",
+      "file": "cards.js",
+      "before": "Una persona voluntaria inventa un título de película; otra puede improvisar el final.",
+      "after": "Quien quiera propone un título de película; otra persona inventa su final sorpresa."
+    },
+    {
+      "id": "mid-retos-016",
+      "file": "cards.js",
+      "before": "Propón una pregunta atrevida para un personaje ficticio y responde como ese personaje.",
+      "after": "Inventa una pregunta de entrevista para un personaje de comedia romántica y responde como ese personaje."
+    },
+    {
+      "id": "mid-retos-017",
+      "file": "cards.js",
+      "before": "Inventen un código de palabras para una fiesta imaginaria: una para sorpresa, otra para risas y otra para pausa.",
+      "after": "Inventen tres palabras clave para una fiesta: una para sorpresa, una para risas y una para hacer una pausa."
+    },
+    {
+      "id": "mid-retos-018",
+      "file": "cards.js",
+      "before": "Escribe mentalmente un eslogan coqueto para un producto absurdo y dilo si quieres.",
+      "after": "Imagina un producto absurdo para conquistar a un personaje de comedia. Inventa su eslogan."
+    },
+    {
+      "id": "mid-retos-020",
+      "file": "cards.js",
+      "before": "Inventa un perfil ficticio de citas que solo incluya aficiones absurdas y una virtud real.",
+      "after": "Inventa el perfil de citas de un personaje de comedia: dos aficiones disparatadas y una virtud que te parezca atractiva."
+    },
+    {
+      "id": "mid-retos-021",
+      "file": "cards.js",
+      "before": "Con una persona voluntaria, improvisen una conversación ficticia donde ambas eligen planes distintos y se despiden con estilo.",
+      "after": "Con quien quiera improvisar, representen a dos personajes que prefieren planes distintos y encuentran una despedida divertida."
+    },
+    {
+      "id": "mid-retos-022",
+      "file": "cards.js",
+      "before": "Presenta tres títulos de capítulos para una novela sobre una amistad sin etiquetas, sin relatar experiencias de nadie.",
+      "after": "Inventa tres títulos de capítulos de una novela sobre dos amigos que desafían las etiquetas. Usa personajes inventados."
+    },
+    {
+      "id": "mid-retos-023",
+      "file": "cards.js",
+      "before": "Inventen una historia de una noche de fiesta que cambia de rumbo tres veces, cada persona aporta un giro que no involucre a alguien real.",
+      "after": "Inventen una noche de fiesta imaginaria. Cada persona añade un giro inesperado hasta llegar a tres."
+    },
+    {
+      "id": "mid-retos-024",
+      "file": "cards.js",
+      "before": "Si quieren, cada persona completa «Una conexión a mi manera se sentiría como…» con una metáfora.",
+      "after": "Completa, si quieres: «Una conexión a mi manera sería como…». Elige una imagen o comparación que te represente."
+    },
+    {
+      "id": "mid-retos-026",
+      "file": "cards.js",
+      "before": "Cada persona que quiera inventa un dilema de coqueteo entre personajes de ficción; nadie tiene que responder por su vida real.",
+      "after": "Inventa un dilema de coqueteo entre dos personajes de película. Los demás pueden proponer qué harían los personajes."
+    },
+    {
+      "id": "mid-retos-027",
+      "file": "cards.js",
+      "before": "Con palabras solamente, inventa la escena final de una película sobre complicidad y libertad.",
+      "after": "Inventa la última frase de una película sobre dos personas que se entienden sin tener que ponerle nombre a su vínculo."
+    },
+    {
+      "id": "mid-retos-028",
+      "file": "cards.js",
+      "before": "Improvisa un diálogo en el que dos personajes descubren que desean tipos de vínculo diferentes y se tratan con respeto.",
+      "after": "Improvisa un diálogo entre dos personajes que quieren cosas distintas de una relación y encuentran una despedida respetuosa."
+    },
+    {
+      "id": "mid-retos-029",
+      "file": "cards.js",
+      "before": "Inventen una tarjeta de acceso a un club ficticio: el lema debe celebrar la diversidad y la libertad de elegir.",
+      "after": "Inventen un nombre y un lema para un club imaginario donde cada quien pueda ser como es."
+    },
+    {
+      "id": "mid-retos-030",
+      "file": "cards.js",
+      "before": "Cada persona voluntaria elige una palabra para cerrar una noche atrevida; entre todos inventen un título con ellas.",
+      "after": "Quienes quieran dicen una palabra que describa esta noche. Con ellas, inventen el título de su película."
+    },
+    {
+      "id": "fam-raices-001",
+      "file": "family.js",
+      "before": "¿Dónde vives ahora? Quienes quieran pueden contar dónde vivían cuando tenían tu edad.",
+      "after": "¿Qué te gusta del lugar donde vives? Quien quiera puede contar algo del lugar donde vivía a tu edad."
+    },
+    {
+      "id": "fam-generaciones-023",
+      "file": "family.js",
+      "before": "¿Cómo podemos hablar de valores distintos sin convertirlos en una discusión de autoridad?",
+      "after": "¿Cómo podemos conversar cuando dos generaciones ven las cosas de manera diferente?"
+    },
+    {
+      "id": "fam-sostiene-030",
+      "file": "family.js",
+      "before": "¿Qué esperanza realista te gustaría compartir cuando las circunstancias son inciertas?",
+      "after": "Cuando las cosas se ponen difíciles, ¿qué te ayuda a mirar hacia adelante con esperanza?"
+    },
+    {
+      "id": "fam-querernos-029",
+      "file": "family.js",
+      "before": "¿Qué gesto de cariño podríamos recuperar sin convertirlo en una obligación?",
+      "after": "¿Qué pequeño gesto de cariño te gustaría que volviéramos a compartir cuando nos nazca?"
+    }
+  ]
+}
