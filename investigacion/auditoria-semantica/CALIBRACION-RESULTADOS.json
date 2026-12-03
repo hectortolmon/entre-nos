@@ -1,0 +1,633 @@
+{
+  "date": "2026-12-03",
+  "scope": "Editorial calibration of all structured cards and 44 closing prompts; not a psychometric instrument",
+  "base": "8b748c9b9cb1d95d11039de4a36ca0ccab629477",
+  "counts": {
+    "cards": 1865,
+    "closing": 44,
+    "total": 1909,
+    "uniqueIds": 1909,
+    "changedDimensions": 1702,
+    "increasedIntensity": 576,
+    "decreasedIntensity": 442,
+    "unchangedIntensityWithPrior": 887,
+    "newlyRated": 4
+  },
+  "distribution": {
+    "1": 561,
+    "2": 680,
+    "3": 544,
+    "4": 119,
+    "5": 5
+  },
+  "beforeDistributionIncludingUnratedDefault": {
+    "1": 789,
+    "2": 528,
+    "3": 345,
+    "4": 197,
+    "5": 50
+  },
+  "invalidDimensions": [],
+  "nonDimensionChanges": [],
+  "deckStats": {
+    "hielo": {
+      "total": 70,
+      "counts": [
+        52,
+        18,
+        0,
+        0,
+        0
+      ]
+    },
+    "amistad": {
+      "total": 82,
+      "counts": [
+        13,
+        29,
+        39,
+        1,
+        0
+      ]
+    },
+    "conexion": {
+      "total": 70,
+      "counts": [
+        4,
+        22,
+        44,
+        0,
+        0
+      ]
+    },
+    "vulnerabilidad": {
+      "total": 70,
+      "counts": [
+        0,
+        12,
+        24,
+        32,
+        2
+      ]
+    },
+    "recuerdos": {
+      "total": 70,
+      "counts": [
+        6,
+        41,
+        17,
+        5,
+        1
+      ]
+    },
+    "amor": {
+      "total": 70,
+      "counts": [
+        11,
+        23,
+        36,
+        0,
+        0
+      ]
+    },
+    "futuro": {
+      "total": 70,
+      "counts": [
+        16,
+        32,
+        22,
+        0,
+        0
+      ]
+    },
+    "dilemas": {
+      "total": 70,
+      "counts": [
+        13,
+        43,
+        14,
+        0,
+        0
+      ]
+    },
+    "humor": {
+      "total": 82,
+      "counts": [
+        32,
+        26,
+        24,
+        0,
+        0
+      ]
+    },
+    "retos": {
+      "total": 70,
+      "counts": [
+        13,
+        55,
+        1,
+        1,
+        0
+      ]
+    },
+    "afterdark": {
+      "total": 74,
+      "counts": [
+        27,
+        16,
+        31,
+        0,
+        0
+      ]
+    },
+    "sinverguenza": {
+      "total": 70,
+      "counts": [
+        41,
+        0,
+        29,
+        0,
+        0
+      ]
+    },
+    "verdad": {
+      "total": 70,
+      "counts": [
+        37,
+        17,
+        15,
+        1,
+        0
+      ]
+    },
+    "momentos": {
+      "total": 70,
+      "counts": [
+        17,
+        45,
+        6,
+        2,
+        0
+      ]
+    },
+    "puertacerrada": {
+      "total": 40,
+      "counts": [
+        0,
+        2,
+        19,
+        18,
+        1
+      ]
+    },
+    "mid-chispa": {
+      "total": 30,
+      "counts": [
+        13,
+        4,
+        13,
+        0,
+        0
+      ]
+    },
+    "mid-confesiones": {
+      "total": 30,
+      "counts": [
+        1,
+        11,
+        14,
+        4,
+        0
+      ]
+    },
+    "mid-caos": {
+      "total": 30,
+      "counts": [
+        20,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    "mid-dilemas": {
+      "total": 30,
+      "counts": [
+        16,
+        0,
+        11,
+        3,
+        0
+      ]
+    },
+    "mid-singuion": {
+      "total": 30,
+      "counts": [
+        5,
+        6,
+        18,
+        1,
+        0
+      ]
+    },
+    "mid-bajollave": {
+      "total": 30,
+      "counts": [
+        0,
+        8,
+        13,
+        9,
+        0
+      ]
+    },
+    "mid-retos": {
+      "total": 30,
+      "counts": [
+        13,
+        16,
+        1,
+        0,
+        0
+      ]
+    },
+    "mid-attraction": {
+      "total": 16,
+      "counts": [
+        11,
+        5,
+        0,
+        0,
+        0
+      ]
+    },
+    "mid-boundaries": {
+      "total": 16,
+      "counts": [
+        0,
+        1,
+        15,
+        0,
+        0
+      ]
+    },
+    "mid-voices": {
+      "total": 12,
+      "counts": [
+        6,
+        4,
+        2,
+        0,
+        0
+      ]
+    },
+    "mid-proximity": {
+      "total": 12,
+      "counts": [
+        0,
+        7,
+        5,
+        0,
+        0
+      ]
+    },
+    "mid-fantasy": {
+      "total": 12,
+      "counts": [
+        0,
+        0,
+        4,
+        8,
+        0
+      ]
+    },
+    "mid-desire": {
+      "total": 12,
+      "counts": [
+        0,
+        0,
+        7,
+        5,
+        0
+      ]
+    },
+    "mid-confess": {
+      "total": 12,
+      "counts": [
+        0,
+        7,
+        5,
+        0,
+        0
+      ]
+    },
+    "mid-whisper": {
+      "total": 12,
+      "counts": [
+        0,
+        8,
+        4,
+        0,
+        0
+      ]
+    },
+    "mid-zone": {
+      "total": 12,
+      "counts": [
+        0,
+        0,
+        4,
+        8,
+        0
+      ]
+    },
+    "pareja-zone": {
+      "total": 36,
+      "counts": [
+        0,
+        3,
+        20,
+        12,
+        1
+      ]
+    },
+    "fam-imaginacion": {
+      "total": 44,
+      "counts": [
+        44,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "fam-raices": {
+      "total": 30,
+      "counts": [
+        11,
+        11,
+        8,
+        0,
+        0
+      ]
+    },
+    "fam-infancia": {
+      "total": 30,
+      "counts": [
+        11,
+        14,
+        4,
+        1,
+        0
+      ]
+    },
+    "fam-album": {
+      "total": 30,
+      "counts": [
+        9,
+        13,
+        4,
+        4,
+        0
+      ]
+    },
+    "fam-generaciones": {
+      "total": 30,
+      "counts": [
+        12,
+        9,
+        9,
+        0,
+        0
+      ]
+    },
+    "fam-sostiene": {
+      "total": 30,
+      "counts": [
+        6,
+        11,
+        11,
+        2,
+        0
+      ]
+    },
+    "fam-sentimos": {
+      "total": 30,
+      "counts": [
+        4,
+        13,
+        12,
+        1,
+        0
+      ]
+    },
+    "fam-risas": {
+      "total": 30,
+      "counts": [
+        23,
+        6,
+        1,
+        0,
+        0
+      ]
+    },
+    "fam-querernos": {
+      "total": 30,
+      "counts": [
+        7,
+        17,
+        6,
+        0,
+        0
+      ]
+    },
+    "fam-diferente": {
+      "total": 30,
+      "counts": [
+        5,
+        3,
+        22,
+        0,
+        0
+      ]
+    },
+    "fam-legado": {
+      "total": 30,
+      "counts": [
+        12,
+        14,
+        3,
+        1,
+        0
+      ]
+    },
+    "special-general": {
+      "total": 47,
+      "counts": [
+        17,
+        30,
+        0,
+        0,
+        0
+      ]
+    },
+    "special-family": {
+      "total": 32,
+      "counts": [
+        10,
+        22,
+        0,
+        0,
+        0
+      ]
+    },
+    "special-midnight": {
+      "total": 32,
+      "counts": [
+        11,
+        21,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "engineTests": {
+    "runs": 825,
+    "checkedCards": 15975,
+    "failures": [],
+    "adjacentWithAlternative": 0,
+    "highOnlyFallback": 0,
+    "closeTests": [
+      {
+        "name": "general",
+        "cap": 1,
+        "available": 0,
+        "index": -1
+      },
+      {
+        "name": "general",
+        "cap": 2,
+        "available": 15,
+        "index": 18
+      },
+      {
+        "name": "general",
+        "cap": 3,
+        "available": 20,
+        "index": 18
+      },
+      {
+        "name": "general",
+        "cap": 4,
+        "available": 20,
+        "index": 18
+      },
+      {
+        "name": "general",
+        "cap": 5,
+        "available": 20,
+        "index": 18
+      },
+      {
+        "name": "midnight",
+        "cap": 1,
+        "available": 0,
+        "index": -1
+      },
+      {
+        "name": "midnight",
+        "cap": 2,
+        "available": 8,
+        "index": 9
+      },
+      {
+        "name": "midnight",
+        "cap": 3,
+        "available": 10,
+        "index": 9
+      },
+      {
+        "name": "midnight",
+        "cap": 4,
+        "available": 10,
+        "index": 9
+      },
+      {
+        "name": "midnight",
+        "cap": 5,
+        "available": 10,
+        "index": 9
+      },
+      {
+        "name": "family",
+        "cap": 1,
+        "available": 8,
+        "index": 9
+      },
+      {
+        "name": "family",
+        "cap": 2,
+        "available": 10,
+        "index": 9
+      },
+      {
+        "name": "family",
+        "cap": 3,
+        "available": 10,
+        "index": 9
+      },
+      {
+        "name": "family",
+        "cap": 4,
+        "available": 10,
+        "index": 9
+      },
+      {
+        "name": "family",
+        "cap": 5,
+        "available": 10,
+        "index": 9
+      },
+      {
+        "name": "little",
+        "cap": 1,
+        "available": 4,
+        "index": 3
+      },
+      {
+        "name": "little",
+        "cap": 2,
+        "available": 4,
+        "index": 3
+      },
+      {
+        "name": "little",
+        "cap": 3,
+        "available": 4,
+        "index": 3
+      },
+      {
+        "name": "little",
+        "cap": 4,
+        "available": 4,
+        "index": 3
+      },
+      {
+        "name": "little",
+        "cap": 5,
+        "available": 4,
+        "index": 3
+      }
+    ]
+  },
+  "earlyYears": {
+    "count": 44,
+    "above1": []
+  },
+  "limitations": [
+    "Engine-only simulated card orders with synthetic mode pools; does not exercise browser eligibility, onboarding, special insertion or live interaction.",
+    "High-only decks can require a pause; existing UI pause protection unchanged.",
+    "Editorial ratings are not validated with players or independent judges.",
+    "Existing age bands, adult access tiers and level fields are not recalibrated."
+  ]
+}
